@@ -1,0 +1,865 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AlgorithmTypeOption" devLabel="Algorithm" translation="Алгоритм" />
+	<label commandName="AlgorithmTypeOptionToolTip" devLabel="Select the algorithm to use for the combine operation." translation="Выберите алгоритм, который будет использоваться для операции объединения." />
+	<label commandName="AttractDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="AttractDensitySlider" devLabel="" translation="" />
+	<label commandName="AttractDensityToolTip" devLabel="Controls how precisely the selection follows the reference mesh. Higher values produce more triangles." translation="Управляет тем, насколько точно выделение следует за эталонной сеткой. Более высокие значения создают больше треугольников." />
+	<label commandName="AttractEditBody" devLabel="Selection" translation="Выбор" />
+	<label commandName="AttractEditBodyToolTip" devLabel="Select a mesh body, face groups or faces to attract to the reference mesh." translation="Выберите тело сетки, группы граней или грани, которые необходимо привлечь к опорной сетке." />
+	<label commandName="AttractFindSharpEdges" devLabel="Find Sharp Edges" translation="Найдите острые рёбра" />
+	<label commandName="AttractFindSharpEdgesToolTip" devLabel="Attempts to retain sharp edges on the modified mesh." translation="Пытается сохранить острые рёбра модифицированной сетки." />
+	<label commandName="AttractOffset" devLabel="Offset" translation="Смещение" />
+	<label commandName="AttractOffsetSlider" devLabel="" translation="" />
+	<label commandName="AttractOffsetToolTip" devLabel="Offset distance relative to the reference mesh." translation="Расстояние смещения относительно опорной сетки." />
+	<label commandName="AttractPreserveGroupBoundaries" devLabel="Preserve Group Boundaries" translation="Сохраняйте границы группы" />
+	<label commandName="AttractPreserveGroupBoundariesToolTip" devLabel="Preserves face group boundaries when modifying the edit mesh." translation="Сохраняет границы группы граней при изменении сетки редактирования." />
+	<label commandName="AttractPreserveMeshBoundaries" devLabel="Preserve Mesh Boundaries" translation="Сохранять границы сетки" />
+	<label commandName="AttractPreserveMeshBoundariesToolTip" devLabel="Preserves mesh boundaries when modifying the edit mesh." translation="Сохраняет границы сетки при изменении сетки редактирования." />
+	<label commandName="AttractPreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="AttractPreviewInputToolTip" devLabel="Displays a preview of the attract result in the canvas." translation="Отображает предварительный просмотр результата привлечения на холсте." />
+	<label commandName="AttractReferenceBody" devLabel="Reference Mesh" translation="Эталонная сетка" />
+	<label commandName="AttractReferenceBodyToolTip" devLabel="Select the reference mesh body to attract towards." translation="Выберите тело эталонной сетки, к которому необходимо притянуться." />
+	<label commandName="AttractSelectEditBody" devLabel="Select a mesh body, face groups or faces to attract" translation="Выберите тело сетки, группы граней или грани для привлечения." />
+	<label commandName="AttractSelectReferenceBody" devLabel="Select the reference mesh body" translation="Выберите тело эталонной сетки" />
+	<label commandName="AttractSmooth" devLabel="Smoothness" translation="Гладкость" />
+	<label commandName="AttractSmoothSlider" devLabel="" translation="" />
+	<label commandName="AttractSmoothToolTip" devLabel="Controls the regularity of the modified triangles. Higher values produce more regular triangles." translation="Управляет регулярностью измененных треугольников. Более высокие значения создают более правильные треугольники." />
+	<label commandName="Before / After No of Defects" devLabel="Before / After" translation="До/После" />
+	<label commandName="BlackDisplacement" devLabel="Black Point" translation="Блэк Пойнт" />
+	<label commandName="BlackDisplacementToolTip" devLabel="Specify the maximum distance to set the height or depth for black areas in the texture image. Enter a positive value to extrude away from the selected geometry or a negative value to cut into it." translation="Укажите максимальное расстояние, чтобы задать высоту или глубину черных областей изображения текстуры. Введите положительное значение, чтобы выдавить из выбранной геометрии, или отрицательное значение, чтобы врезаться в нее." />
+	<label commandName="BodyToBridge" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToBridgeDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToBridgeDMToolTip" devLabel="Select face groups or faces to bridge. You need two separated selections, each of which has boundary edges." translation="Выберите группы лиц или грани для соединения. Вам нужны два отдельных выделения, каждое из которых имеет граничные рёбра." />
+	<label commandName="BodyToBridgePM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToBridgePMToolTip" devLabel="Select a mesh body or face groups to bridge." translation="Выберите тело-сетку или группы граней для соединения." />
+	<label commandName="BodyToBridgeToolTip" devLabel="Select a mesh body or face groups to bridge." translation="Выберите тело-сетку или группы граней для соединения." />
+	<label commandName="BodyToCalculateFaceGroups" devLabel="Bodies/Face Groups" translation="Тела/группы граней" />
+	<label commandName="BodyToCalculateFaceGroupsToolTip" devLabel="Select mesh bodies or face groups to generate new face groups." translation="Выберите тела сетки или группы граней, чтобы создать новые группы граней." />
+	<label commandName="BodyToCloseCracks" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToCloseCracksDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToCloseCracksDMToolTip" devLabel="Select a mesh body to close cracks." translation="Выберите сетчатое тело, чтобы закрыть трещины." />
+	<label commandName="BodyToCloseCracksPM" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToCloseCracksPMToolTip" devLabel="Select a mesh body to close cracks." translation="Выберите сетчатое тело, чтобы закрыть трещины." />
+	<label commandName="BodyToCloseCracksToolTip" devLabel="Select a mesh body to close cracks." translation="Выберите сетчатое тело, чтобы закрыть трещины." />
+	<label commandName="BodyToEdit" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToEditToolTip" devLabel="Select a mesh body to edit directly" translation="Выберите тело-сетку для непосредственного редактирования." />
+	<label commandName="BodyToExtractFrom" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToExtractFromToolTip" devLabel="Select mesh body to separate." translation="Выберите тело сетки для разделения." />
+	<label commandName="BodyToHollow" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToHollowToolTip" devLabel="Select a mesh body to shell." translation="Выберите тело-сетку для оболочки." />
+	<label commandName="BodyToPlanarSection" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToPlanarSectionToolTip" devLabel="Select a mesh body to generate the section line from." translation="Выберите тело-сетку, на основе которого будет создана линия сечения." />
+	<label commandName="BodyToPlaneCut" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToPlaneCutToolTip" devLabel="Select mesh body to cut." translation="Выберите тело сетки для вырезания." />
+	<label commandName="BodyToPosition" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToPositionToolTip" devLabel="" translation="" />
+	<label commandName="BodyToQuadMesh" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToQuadMeshToolTip" devLabel="" translation="" />
+	<label commandName="BodyToReduce" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToReduceDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToReduceDMToolTip" devLabel="Select a mesh body, face groups or faces to reduce." translation="Выберите тело-сетку, группы граней или грани для уменьшения." />
+	<label commandName="BodyToReducePM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToReducePMToolTip" devLabel="Select a mesh body or face groups to reduce." translation="Выберите тело-сетку или группы граней для уменьшения." />
+	<label commandName="BodyToReduceToolTip" devLabel="Select mesh body or face groups to reduce." translation="Выберите тело сетки или группы граней для уменьшения." />
+	<label commandName="BodyToRemesh" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToRemeshDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToRemeshDMToolTip" devLabel="Select a mesh body, face groups or faces to remesh." translation="Выберите тело-сетку, группы граней или грани для повторного создания сетки." />
+	<label commandName="BodyToRemeshPM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToRemeshPMToolTip" devLabel="Select a mesh body or face groups to remesh." translation="Выберите тело-сетку или группы граней для повторного создания сетки." />
+	<label commandName="BodyToRemeshToolTip" devLabel="Select a mesh body or face groups to remesh." translation="Выберите тело-сетку или группы граней для повторного создания сетки." />
+	<label commandName="BodyToRemove" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToRemoveToolTip" devLabel="Select a mesh body to remove" translation="Выберите тело-сетку для удаления" />
+	<label commandName="BodyToSmooth" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToSmoothBoundary" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToSmoothBoundaryDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToSmoothBoundaryDMToolTip" devLabel="Select face groups or faces to smooth boundary." translation="Выберите группы граней или грани, чтобы сгладить границу." />
+	<label commandName="BodyToSmoothBoundaryPM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToSmoothBoundaryPMToolTip" devLabel="Select face groups to smooth boundary." translation="Выберите группы граней, чтобы сгладить границу." />
+	<label commandName="BodyToSmoothBoundaryToolTip" devLabel="Select face groups or faces to smooth boundary." translation="Выберите группы граней или грани, чтобы сгладить границу." />
+	<label commandName="BodyToSmoothDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToSmoothDMToolTip" devLabel="Select a mesh body, face groups or faces to smooth." translation="Выберите тело-сетку, группы граней или грани для сглаживания." />
+	<label commandName="BodyToSmoothPM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToSmoothPMToolTip" devLabel="Select a mesh body or face groups to smooth." translation="Выберите тело сетки или группы граней для сглаживания." />
+	<label commandName="BodyToSmoothToolTip" devLabel="Select a mesh body or face groups to smooth." translation="Выберите тело сетки или группы граней для сглаживания." />
+	<label commandName="BodyToTessellate" devLabel="Body" translation="Тело" />
+	<label commandName="BodyToTessellateToolTip" devLabel="Select a solid or surface body to tessellate." translation="Выберите твердое тело или тело-поверхность для мозаики." />
+	<label commandName="BodyToTexture" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToTextureDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="BodyToTextureDMToolTip" devLabel="Select a mesh body, faces, or face groups to add texture to." translation="Выберите тело сетки, грани или группы граней, к которым нужно добавить текстуру." />
+	<label commandName="BodyToTexturePM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="BodyToTexturePMToolTip" devLabel="Select a mesh body or face groups to add texture to." translation="Выберите тело сетки или группы граней, к которым нужно добавить текстуру." />
+	<label commandName="BodyToTextureToolTip" devLabel="Select a mesh body or face groups to add texture to." translation="Выберите тело сетки или группы граней, к которым нужно добавить текстуру." />
+	<label commandName="BoundaryTypeFixed" devLabel="Fixed" translation="Зафиксированный" />
+	<label commandName="BoundaryTypeFixedToolTip" devLabel="Mesh boundary vertices are always locked in place. If the entire selection boundary lies on the mesh boundary, the tool effectively cannot change anything." translation="Вершины границ сетки всегда зафиксированы на месте. Если вся граница выделения лежит на границе сетки, инструмент фактически не сможет ничего изменить." />
+	<label commandName="BoundaryTypeFixedUnlessComplete" devLabel="Fixed Unless Complete" translation="Исправлено, если не завершено" />
+	<label commandName="BoundaryTypeFixedUnlessCompleteToolTip" devLabel="Mesh boundary is locked unless the selection boundary lies entirely on the mesh boundary. In that case the boundary is freed." translation="Граница сетки блокируется, если граница выделения полностью не лежит на границе сетки. В этом случае граница освобождается." />
+	<label commandName="BoundaryTypeFree" devLabel="Free" translation="Бесплатно" />
+	<label commandName="BoundaryTypeFreeToolTip" devLabel="Mesh boundary vertices are free to move. May produce unexpected deformation at the mesh edge." translation="Граничные вершины сетки могут свободно перемещаться. Может привести к неожиданной деформации рёбра сетки." />
+	<label commandName="BridgeAllowFaceGroupCreationInput" devLabel="Allow Face Group Creation" translation="Разрешить создание группы лиц" />
+	<label commandName="BridgeAllowFaceGroupCreationInputToolTip" devLabel="Allow creation of new face groups during the bridge operation." translation="Разрешить создание новых групп лиц во время работы моста." />
+	<label commandName="BridgeDensityInput" devLabel="" translation="" />
+	<label commandName="BridgePreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="BridgePreviewInputToolTip" devLabel="Displays a preview of the bridged mesh body in the canvas." translation="Отображает предварительный просмотр тела мостовой сетки на холсте." />
+	<label commandName="BridgeSelectTargetAll" devLabel="Select two groups of faces with open edges to bridge." translation="Выберите две группы граней с открытыми рёбрами для соединения." />
+	<label commandName="BridgeSelectTargetBody" devLabel="Select two face groups with open edges to bridge." translation="Выберите две группы граней с открытыми рёбрами для соединения." />
+	<label commandName="BridgeSelectTargetBodyFaces" devLabel="Select two group of faces with open edges to bridge." translation="Выберите две группы граней с открытыми рёбрами для соединения." />
+	<label commandName="BridgeSelectedTargetBody" devLabel="Adjust density" translation="Отрегулируйте плотность" />
+	<label commandName="BrushSize" devLabel="Brush Size" translation="Размер кисти" />
+	<label commandName="BrushSizeToolTip" devLabel="Adjust the brush size for paint selection." translation="Отрегулируйте размер кисти для выбора краски." />
+	<label commandName="CalculateFacegroupsSelectTargetBody" devLabel="Select mesh body" translation="Выберите тело сетки" />
+	<label commandName="CalculateFacegroupsSelectedTargetBody" devLabel="Select type and adjust settings" translation="Выберите тип и настройте параметры." />
+	<label commandName="CenterTransform" devLabel="Center" translation="Центр" />
+	<label commandName="CenterTransformToolTip" devLabel="Centers the mesh body on the origin of the active component." translation="Центрирует тело сетки в начале координат активного компонента." />
+	<label commandName="CloseCracksSelectTargetBody" devLabel="Select a mesh body to close cracks" translation="Выберите тело-сетку, чтобы закрыть трещины" />
+	<label commandName="CmMKS" devLabel="Centimeter" translation="Сантиметр" />
+	<label commandName="CmMKSToolTip" devLabel="One unit from the original file equals one centimeter." translation="Одна единица исходного файла равна одному сантиметру." />
+	<label commandName="ConvertMeshAdjustConversionSettings" devLabel="Adjust conversion settings" translation="Настройте параметры конвертации" />
+	<label commandName="ConvertMeshBaseFeature" devLabel="Base Feature" translation="Базовая функция" />
+	<label commandName="ConvertMeshBaseFeatureToolTip" devLabel="Creates a base feature or T-Spline form in the timeline that does not maintain any upstream parametric relationships." translation="Создает базовый объект или форму Т-сплайна на временной шкале, которая не поддерживает никаких восходящих параметрических связей." />
+	<label commandName="ConvertMeshOperation" devLabel="Operation" translation="Операция" />
+	<label commandName="ConvertMeshOperationBaseFeatureToolTipDescription" devLabel="Converts the mesh body to a T-Spline form and opens the Form contextual environment. You can edit the form before completing the conversion." translation="Преобразует тело сетки в форму Т-сплайна и открывает контекстную среду формы. Вы можете отредактировать форму перед завершением преобразования." />
+	<label commandName="ConvertMeshOperationParametricToolTipDescription" devLabel="Converts the mesh body to an organically shaped solid or surface body. You cannot edit the form before completing the conversion. If this method fails, try the Base Feature operation and select the Organic method." translation="Преобразует тело-сетку в твердое тело или поверхностное тело органической формы. Вы не можете редактировать форму до завершения преобразования. Если этот метод не сработал, попробуйте операцию «Базовая функция» и выберите «Органический метод»." />
+	<label commandName="ConvertMeshParametric" devLabel="Parametric" translation="Параметрический" />
+	<label commandName="ConvertMeshParametricToolTip" devLabel="Creates a feature in the timeline that maintains its upstream parametric relationships." translation="Создает объект на временной шкале, который сохраняет восходящие параметрические связи." />
+	<label commandName="ConvertMeshSelectTargetBody" devLabel="Select mesh body to convert" translation="Выберите тело сетки для преобразования" />
+	<label commandName="ConvertOrganicTargetType" devLabel="Resolution" translation="Разрешение" />
+	<label commandName="ConvertSmoothBoundary" devLabel="Preprocess Holes" translation="Предварительная обработка отверстий" />
+	<label commandName="ConvertSmoothBoundaryToolTip" devLabel="Smooths the boundaries of open holes in the mesh body.&lt;br/&gt;&lt;br/&gt;Improves the chance of successful conversion by refining the shape of holes that will remain open." translation="Сглаживает границы открытых отверстий в теле сетки. &lt;br/&gt; &lt;br/&gt; Повышает вероятность успешного преобразования за счет уточнения формы отверстий, которые останутся открытыми." />
+	<label commandName="ConvertTargetFaceNumberInput" devLabel="" translation="" />
+	<label commandName="ConvertTargetOrganicAccuracy" devLabel="Accuracy" translation="Точность" />
+	<label commandName="CreateFaceGroupInput" devLabel="Faces" translation="Грани" />
+	<label commandName="CreateFaceGroupInputToolTip" devLabel="Select faces to include in the face group." translation="Выберите грани, которые нужно включить в группу лиц." />
+	<label commandName="CreateFacegroupTriangleWarning" devLabel="&lt;b&gt;Warning&lt;/b&gt;: The selection has more than 5000 Faces. Calculation will take a considerable amount of time. Consider performing the Fast Method or only selecting a subset of the Face Groups currently selected." translation="&lt;b&gt; Предупреждение &lt;/b&gt;: В списке имеется более 5000 лиц. Расчет займет значительное количество времени. Рассмотрите возможность использования быстрого метода или выбора только подмножества выбранных в данный момент групп лиц." />
+	<label commandName="CustomRefinementOption" devLabel="Custom" translation="Пользовательский" />
+	<label commandName="CustomRefinementOptionToolTip" devLabel="Applies custom refinement settings to tessellate the body." translation="Применяет пользовательские настройки уточнения для мозаичного изображения тела." />
+	<label commandName="Cut" devLabel="Cut" translation="Вырезать" />
+	<label commandName="CutSelectTargetBody" devLabel="Select mesh body to cut" translation="Выберите тело сетки для вырезания" />
+	<label commandName="CutToolTip" devLabel="Removes overlapping areas from target body." translation="Удаляет перекрывающиеся области целевого тела." />
+	<label commandName="Defect Type" devLabel="Issue Type" translation="Тип проблемы" />
+	<label commandName="Defect TypeToolTip" devLabel="" translation="" />
+	<label commandName="DefectTable" devLabel="Defect Table" translation="Таблица дефектов" />
+	<label commandName="DefectTableToolTip" devLabel="" translation="" />
+	<label commandName="DefectTypeTitle" devLabel="Issue Type" translation="Тип проблемы" />
+	<label commandName="DefectTypeTitleToolTip" devLabel="" translation="" />
+	<label commandName="DegenerateEdge" devLabel="Degenerate Edges" translation="Вырожденные рёбра" />
+	<label commandName="DegenerateThreshold" devLabel="Degenerate Threshold" translation="Вырожденный порог" />
+	<label commandName="DegenerateThresholdToolTip" devLabel="Specify the maximum size of degenerate edges and faces to repair." translation="Укажите максимальный размер вырожденных ребер и граней для исправления." />
+	<label commandName="DegenerateTriangle" devLabel="Degenerate Faces" translation="Вырожденные грани" />
+	<label commandName="DensityTolInput" devLabel="" translation="" />
+	<label commandName="DirectEditSelectTargetBody" devLabel="Select a mesh body to edit directly" translation="Выберите тело-сетку для непосредственного редактирования." />
+	<label commandName="EnableDefect" devLabel="" translation="" />
+	<label commandName="EnhancedAlgorithm" devLabel="Enhanced" translation="Улучшенный" />
+	<label commandName="EnhancedAlgorithmToolTip" devLabel="Uses the enhanced combine algorithm. Uses a new multi-threaded algorithm for mesh boolean operations, which produces meshes with less triangles than the legacy type. " translation="Использует улучшенный алгоритм объединения. Использует новый многопоточный алгоритм для логических операций с сетками, который создает сетки с меньшим количеством треугольников, чем в устаревшем типе." />
+	<label commandName="EnterIntoCreateMeshEnvironment" devLabel="You have entered into Mesh Direct Edit." translation="Вы вошли в прямое редактирование сетки." />
+	<label commandName="EraseAndFillDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="EraseAndFillDensityToolTip" devLabel="Specify density to control the number of faces created." translation="Укажите плотность, чтобы контролировать количество создаваемых граней." />
+	<label commandName="EraseAndFillInput" devLabel="Selection" translation="Выбор" />
+	<label commandName="EraseAndFillInputToolTip" devLabel="Select faces around a hole to fill or faces of a region to repair on a mesh body." translation="Выберите грани вокруг отверстия для заполнения или грани области для восстановления на сетчатом теле." />
+	<label commandName="EraseAndFillMeshingType" devLabel="Type" translation="Тип" />
+	<label commandName="EraseAndFillMeshingTypeToolTip" devLabel="" translation="" />
+	<label commandName="EraseAndFillMinimalType" devLabel="Minimal" translation="Минимальный" />
+	<label commandName="EraseAndFillMinimalTypeToolTip" devLabel="Fills the selected region with the minimum number of faces, typically resulting in long, thin triangles." translation="Заполняет выбранную область минимальным количеством граней, что обычно приводит к образованию длинных и тонких треугольников." />
+	<label commandName="EraseAndFillScale" devLabel="Scale" translation="Масштаб" />
+	<label commandName="EraseAndFillScaleToolTip" devLabel="Specify weight to control the influence of surrounding faces on the new faces." translation="Укажите вес, чтобы контролировать влияние окружающих граней на новые грани." />
+	<label commandName="EraseAndFillSmoothType" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="EraseAndFillSmoothTypeToolTip" devLabel="Fills the selected region with the very smoothly with triangles and tries to keep the shape of the model." translation="Заполняет выделенную область очень плавно треугольниками и старается сохранить форму модели." />
+	<label commandName="EraseAndFillUniformType" devLabel="Uniform" translation="Униформа" />
+	<label commandName="EraseAndFillUniformTypeToolTip" devLabel="Fills the selected region with regular-shaped triangles." translation="Заполняет выбранную область треугольниками правильной формы." />
+	<label commandName="EraseDensitySlider" devLabel="" translation="" />
+	<label commandName="EraseDensitySliderToolTip" devLabel="" translation="" />
+	<label commandName="EraseScaleSlider" devLabel="" translation="" />
+	<label commandName="EraseScaleSliderToolTip" devLabel="" translation="" />
+	<label commandName="ExitMeshPanel" devLabel="Close" translation="Закрыть" />
+	<label commandName="ExpandToConnectedSel" devLabel="Expand to Connected" translation="Развернуть до Подключено" />
+	<label commandName="ExpandToConnectedSelToolTip" devLabel="Expand face selection to all faces connected to the current selection." translation="Расширить выбор грани до всех лиц, связанных с текущим выделением." />
+	<label commandName="ExpandToGroupSel" devLabel="Expand to Face Group" translation="Развернуть до группы лиц" />
+	<label commandName="ExpandToGroupSelToolTip" devLabel="Expand face selection to include all faces in the same face group." translation="Расширьте выбор лиц, чтобы включить все грани в одну группу лиц." />
+	<label commandName="ExtrudeFlipColor" devLabel="Flip" translation="Обратить" />
+	<label commandName="ExtrudeFlipColorToolTip" devLabel="Flips the black and white extrude direction." translation="Меняет направление черно-белой вытяжки." />
+	<label commandName="ExtrudeGroup" devLabel="Extrude" translation="Выдавливание" />
+	<label commandName="ExtrudeGroupToolTip" devLabel="" translation="" />
+	<label commandName="ExtrudePreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="ExtrudePreviewInputToolTip" devLabel="Displays a preview of extruded texture in the canvas." translation="Отображает предварительный просмотр выдавленной текстуры на холсте." />
+	<label commandName="FaceGroupCount" devLabel="Face Group Count" translation="Количество групп лиц" />
+	<label commandName="FaceGroupCountToolTip" devLabel="" translation="" />
+	<label commandName="FaceGroupPreviewCalculation" devLabel="Preview Calculation" translation="Предварительный расчет" />
+	<label commandName="FaceGroupPreviewCalculationToolTip" devLabel="Displays a preview of the face groups on the mesh body in the canvas." translation="Отображает предварительный просмотр групп граней тела сетки на холсте." />
+	<label commandName="FaceGroupPreviewGroup" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="FaceGroupPreviewGroupToolTip" devLabel="" translation="" />
+	<label commandName="FaceGroupsToMerge" devLabel="Face Groups" translation="Группы лиц" />
+	<label commandName="FaceGroupsToMergeToolTip" devLabel="Select two or more adjacent face groups on a mesh body to combine them." translation="Выберите две или более смежные группы граней на сетчатом теле, чтобы объединить их." />
+	<label commandName="FacesToReverse" devLabel="Body/Face Group" translation="Группа «Тело/Грань»" />
+	<label commandName="FacesToReverseDM" devLabel="Selection" translation="Выбор" />
+	<label commandName="FacesToReverseDMToolTip" devLabel="Select a mesh body, face groups or faces to reverse." translation="Выберите тело-сетку, группы граней или грани для реверса." />
+	<label commandName="FacesToReversePM" devLabel="Body/Face Groups" translation="Группы тела/грани" />
+	<label commandName="FacesToReversePMToolTip" devLabel="Select a mesh body or face groups to reverse." translation="Выберите тело-сетку или группы граней для реверса." />
+	<label commandName="FacesToReverseToolTip" devLabel="Select a mesh body or face groups to reverse." translation="Выберите тело-сетку или группы граней для реверса." />
+	<label commandName="FacetCount" devLabel="Facet Count" translation="Количество граней" />
+	<label commandName="FastSegmentAreaInput" devLabel="" translation="" />
+	<label commandName="FinishMeshPanel" devLabel="Finish Direct Editing" translation="Завершить прямое редактирование" />
+	<label commandName="GridAspectRatio" devLabel="Aspect Ratio" translation="Соотношение сторон" />
+	<label commandName="GridAspectRatioSlider" devLabel="" translation="" />
+	<label commandName="GridAspectRatioSliderToolTip" devLabel="" translation="" />
+	<label commandName="GridAspectRatioToolTip" devLabel="Specify ratio between the height and width of each face on the mesh body." translation="Укажите соотношение между высотой и шириной каждой грани тела сетки." />
+	<label commandName="GroundTransform" devLabel="Move To Ground" translation="Переместиться на землю" />
+	<label commandName="GroundTransformToolTip" devLabel="Positions the bottom of the mesh body to rest on the ground plane of the active component." translation="Располагает нижнюю часть тела сетки так, чтобы она опиралась на заземленную плоскость активного компонента." />
+	<label commandName="GrowMeshSel" devLabel="Grow Selection" translation="Расширить выбор" />
+	<label commandName="GrowMeshSelToolTip" devLabel="Increases the boundary of the selection set." translation="Увеличивает границу набора объектов." />
+	<label commandName="HighRefinementOption" devLabel="High" translation="Высокий" />
+	<label commandName="HighRefinementOptionToolTip" devLabel="Applies a preset with high refinement settings to tessellate the body." translation="Применяет набор настроек с высокими настройками детализации для мозаичного изображения тела." />
+	<label commandName="HollowSelectTargetBody" devLabel="Select mesh body to shell" translation="Выберите тело-сетку для оболочки" />
+	<label commandName="HollowSelectedTargetBody" devLabel="Adjust direction and thickness" translation="Отрегулируйте направление и толщину" />
+	<label commandName="Imperial" devLabel="Foot" translation="Ступня" />
+	<label commandName="ImperialToolTip" devLabel="One unit from the original file equals one foot." translation="Одна единица исходного файла равна одному футу." />
+	<label commandName="InchImperial" devLabel="Inch" translation="Дюйм" />
+	<label commandName="InchImperialToolTip" devLabel="One unit from the original file equals one inch." translation="Одна единица исходного файла равна одному дюйму." />
+	<label commandName="InfoPreview" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="InfoPreviewToolTip" devLabel="Displays a preview of the shelled mesh body in the canvas." translation="Отображает предварительный просмотр тела сетки с оболочкой на холсте." />
+	<label commandName="InsertMesh" devLabel="Insert" translation="Вставка" />
+	<label commandName="InsideThicknessInput" devLabel="" translation="" />
+	<label commandName="InspectDefects" devLabel="Detailed Analysis" translation="Детальный анализ" />
+	<label commandName="InspectDefectsToolTip" devLabel="Check to see a granular analysis of specific issues." translation="Проверьте, чтобы увидеть детальный анализ конкретных проблем." />
+	<label commandName="Intersect" devLabel="Intersect" translation="Пересечение" />
+	<label commandName="IntersectToolTip" devLabel="Combines overlapping areas into a mesh body." translation="Объединяет перекрывающиеся области в сетчатое тело." />
+	<label commandName="InvertMeshSel" devLabel="Invert Selection" translation="Инвертировать выбор" />
+	<label commandName="InvertMeshSelToolTip" devLabel="Selects all faces that were previously not selected and deselects all faces that were previously selected." translation="Выбирает все грани, которые ранее не были выбраны, и отменяет выбор всех ранее выбранных граней." />
+	<label commandName="Join" devLabel="Join" translation="Объединение" />
+	<label commandName="JoinToolTip" devLabel="Combines multiple mesh bodies into a single mesh body by enclosing their volumes." translation="Объединяет несколько сетчатых тел в одно сетчатое тело, заключая их объемы." />
+	<label commandName="KeepToolBodiesOption" devLabel="Keep Tools" translation="Храните инструменты" />
+	<label commandName="KeepToolBodiesOptionToolTip" devLabel="Preserves a copy of each tool body." translation="Сохраняет копию каждого корпуса инструмента." />
+	<label commandName="LegacyAlgorithm" devLabel="Standard" translation="Стандартный" />
+	<label commandName="LegacyAlgorithmToolTip" devLabel="Uses the legacy combine algorithm. Produces the well known results, but produces additional triangulation, which may be not needed. " translation="Использует устаревший алгоритм объединения. Дает хорошо известные результаты, но производит дополнительную триангуляцию, которая может не понадобиться." />
+	<label commandName="LoadMeshFilter" devLabel="Mesh Files (*.3mf *.obj *.stl);;STL File (*.stl);;3MF File (*.3mf);;OBJ File (*.obj)" translation="Файлы сеток (*.3mf *.obj *.stl);;Файл STL (*.stl);;Файл 3MF (*.3mf);;Файл OBJ (*.obj)" />
+	<label commandName="LowRefinementOption" devLabel="Low" translation="Низкий" />
+	<label commandName="LowRefinementOptionToolTip" devLabel="Applies a preset with low refinement settings to tessellate the body" translation="Применяет набор настроек с низкими настройками детализации для мозаичного изображения тела." />
+	<label commandName="MESH_MANY_TRIANGLE_WARNING" devLabel="This mesh has more than 10000 Triangles. Calculation will take a considerable amount of time." translation="Эта сетка имеет более 10000 треугольников. Расчет займет значительное количество времени." />
+	<label commandName="MMKS" devLabel="Meter" translation="Метр" />
+	<label commandName="MMKSToolTip" devLabel="One unit from the original file equals one meter." translation="Одна единица исходного файла равна одному метру." />
+	<label commandName="MakeSolid" devLabel="Rebuild" translation="Восстановить" />
+	<label commandName="MakeSolidToolTip" devLabel="Reconstructs the mesh body using one of 4 rebuild types. All inner structures are destroyed. (Slowest)" translation="Реконструирует тело сетки, используя один из 4 типов перестройки. Все внутренние структуры разрушены. (Самый медленный)" />
+	<label commandName="MaxEdgeLengthSlider" devLabel="" translation="" />
+	<label commandName="MaxEdgeLengthSliderToolTip" devLabel="" translation="" />
+	<label commandName="MaximumEdgeLength" devLabel="Maximum Edge Length" translation="Максимальная длина кромки" />
+	<label commandName="MaximumEdgeLengthToolTip" devLabel="Specify maximum length of any face edge on the mesh body." translation="Укажите максимальную длину любого рёбра грани тела сетки." />
+	<label commandName="MediumRefinementOption" devLabel="Medium" translation="Средний" />
+	<label commandName="MediumRefinementOptionToolTip" devLabel="Applies a preset with medium refinement settings to tessellate the body." translation="Применяет набор настроек со средними настройками детализации для мозаичного изображения тела." />
+	<label commandName="Merge" devLabel="Merge" translation="Объединить" />
+	<label commandName="MergeFaceGroupsSelectTargetBody" devLabel="Select two or more adjacent face groups" translation="Выберите две или более смежные группы лиц." />
+	<label commandName="MergeToolTip" devLabel="Combines multiple mesh bodies into a single mesh body without altering the faces of the original mesh bodies." translation="Объединяет несколько тел-сеток в одно тело-сетку без изменения граней исходных тел-сеток." />
+	<label commandName="Mesh" devLabel="Mesh" translation="Сетка" />
+	<label commandName="MeshAlignFlip" devLabel="Flip" translation="Обратить" />
+	<label commandName="MeshAlignFlipToolTip" devLabel="Flips the aligned body." translation="Переворачивает выровненное тело." />
+	<label commandName="MeshAlignPreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="MeshAlignPreviewInputToolTip" devLabel="Displays a preview of the aligned mesh body in the canvas." translation="Отображает предварительный просмотр выровненного тела сетки на холсте." />
+	<label commandName="MeshAligninfoInputFrom" devLabel="From" translation="От" />
+	<label commandName="MeshAligninfoInputFromToolTip" devLabel="Select a face on a mesh body to align." translation="Выберите грань на сетчатом теле для выравнивания." />
+	<label commandName="MeshAligninfoInputTo" devLabel="To" translation="До" />
+	<label commandName="MeshAligninfoInputToToolTip" devLabel="Select a plane to align the body to." translation="Выберите плоскость, по которой нужно выровнять тело." />
+	<label commandName="MeshBodyPrompt" devLabel="Select mesh body" translation="Выберите тело сетки" />
+	<label commandName="MeshCombineOperation" devLabel="Operation" translation="Операция" />
+	<label commandName="MeshCombineOperationToolTip" devLabel="Select mesh bodies to combine with the target body." translation="Выберите сетчатые тела для объединения с целевым телом." />
+	<label commandName="MeshCutSplitFaces" devLabel="Split Faces" translation="Разделенные грани" />
+	<label commandName="MeshCutSplitFacesToolTip" devLabel="Splits mesh faces along the cut plane and maintains a single mesh body." translation="Разделяет грани сетки вдоль плоскости сечения и сохраняет одно тело сетки." />
+	<label commandName="MeshDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="MeshDensityToolTip" devLabel="Increase or decrease density of triangles in mesh body." translation="Увеличьте или уменьшите плотность треугольников в сетчатом теле." />
+	<label commandName="MeshDistance" devLabel="Offset" translation="Смещение" />
+	<label commandName="MeshDistanceToolTip" devLabel="Specify distance to offset repaired mesh from original mesh body." translation="Укажите расстояние смещения отремонтированной сетки от исходного тела сетки." />
+	<label commandName="MeshErrorLoadImageMessage" devLabel="Cannot insert %1% It may be corrupt, damaged, or in an unsupported file format." translation="Невозможно вставить %1% Возможно, он поврежден, поврежден или имеет неподдерживаемый формат файла." />
+	<label commandName="MeshErrorLoadImageTitle" devLabel="Cannot insert image" translation="Не могу вставить изображение" />
+	<label commandName="MeshExtractAllFaceGroupsOption" devLabel="All Face Groups" translation="Все группы лиц" />
+	<label commandName="MeshExtractAllFaceGroupsOptionToolTip" devLabel="Separates all face groups into independent mesh bodies." translation="Разделяет все группы граней на независимые сетчатые тела." />
+	<label commandName="MeshExtractAsSeparateBodies" devLabel="Multiple Bodies" translation="Несколько тел" />
+	<label commandName="MeshExtractAsSeparateBodiesToolTip" devLabel="Separates each face group into an independent mesh body." translation="Разделяет каждую группу граней на независимое тело-сетку." />
+	<label commandName="MeshExtractPreserveSourceBody" devLabel="Keep Body" translation="Сохранить тело" />
+	<label commandName="MeshExtractPreserveSourceBodyToolTip" devLabel="Preserves a copy of the original mesh body." translation="Сохраняет копию исходного тела сетки." />
+	<label commandName="MeshExtractSelectedFaceGroups" devLabel="Face Groups" translation="Группы лиц" />
+	<label commandName="MeshExtractSelectedFaceGroupsOption" devLabel="Select Face Groups" translation="Выберите группы лиц" />
+	<label commandName="MeshExtractSelectedFaceGroupsOptionToolTip" devLabel="Separates a selection of face groups into one ore more independent mesh bodies." translation="Разделяет выбранные группы граней на одно или несколько независимых сетчатых тел." />
+	<label commandName="MeshExtractSelectedFaceGroupsToolTip" devLabel="Select face groups on mesh body to separate." translation="Выберите группы граней на теле-сетке для разделения." />
+	<label commandName="MeshExtractSelectedFaces" devLabel="Faces" translation="Грани" />
+	<label commandName="MeshExtractSelectedFacesOption" devLabel="Select Faces" translation="Выберите грани" />
+	<label commandName="MeshExtractSelectedFacesOptionToolTip" devLabel="Separates a selection of faces into an independent mesh body." translation="Разделяет выбранные грани в независимое тело-сетку." />
+	<label commandName="MeshExtractSelectedFacesToolTip" devLabel="Select face groups on mesh body to separate." translation="Выберите группы граней на теле-сетке для разделения." />
+	<label commandName="MeshExtractShellsOption" devLabel="Mesh Shells" translation="Сетчатые оболочки" />
+	<label commandName="MeshExtractShellsOptionToolTip" devLabel="Separates all mesh shells into independent mesh bodies." translation="Разделяет все сетчатые оболочки на независимые сетчатые тела." />
+	<label commandName="MeshExtractTypeInput" devLabel="Type" translation="Тип" />
+	<label commandName="MeshExtractTypeInputToolTip" devLabel="" translation="" />
+	<label commandName="MeshMeshAlignSelectPlanePrompt" devLabel="Select a plane" translation="Выберите самолет" />
+	<label commandName="MeshModifyBridgeDensityInput" devLabel="Density" translation="Плотность" />
+	<label commandName="MeshModifyBridgeDensityInputToolTip" devLabel="Specify the density of the bridging geometry." translation="Укажите плотность геометрии моста." />
+	<label commandName="MeshModifyFastSegmentAreaInput" devLabel="Minimum Face Group Size" translation="Минимальный размер группы лиц" />
+	<label commandName="MeshModifyFastSegmentAreaInputToolTip" devLabel="Specify percentage of the overall mesh area to determine smallest face group." translation="Укажите процент от общей площади сетки, чтобы определить наименьшую группу граней." />
+	<label commandName="MeshModifyInsideThicknessInput" devLabel="Thickness" translation="Толщина" />
+	<label commandName="MeshModifyInsideThicknessInputToolTip" devLabel="Specify the distance to offset the mesh body." translation="Укажите расстояние смещения тела сетки." />
+	<label commandName="MeshModifyOpeningAngleInput" devLabel="Angle Threshold" translation="Угловой порог" />
+	<label commandName="MeshModifyOpeningAngleInputToolTip" devLabel="Specify normal angle threshold between faces to determine face group boundaries." translation="Укажите порог нормального угла между гранями, чтобы определить границы группы граней." />
+	<label commandName="MeshModifySegmentToleranceInput" devLabel="Boundary Tolerance" translation="Граничный допуск" />
+	<label commandName="MeshModifySegmentToleranceInputToolTip" devLabel="Specify tolerance to define face group boundaries, as a proportion of the largest distance value on the mesh body." translation="Укажите допуск, чтобы определить границы группы граней, как долю наибольшего значения расстояния на теле сетки." />
+	<label commandName="MeshModifySmoothnessInput" devLabel="Smoothness" translation="Гладкость" />
+	<label commandName="MeshModifySmoothnessInputToolTip" devLabel="Specify the degree of smoothness to apply to the mesh body." translation="Укажите степень гладкости, которую следует применить к телу-сетке." />
+	<label commandName="MeshPlanarSectionPlaneSel" devLabel="Section Plane" translation="Плоскость сечения" />
+	<label commandName="MeshPlanarSectionPlaneSelToolTip" devLabel="Select a plane to intersect the mesh body." translation="Выберите плоскость для пересечения тела сетки." />
+	<label commandName="MeshPlanarSectionTransfPlane" devLabel="Transform Plane" translation="Трансформировать самолет" />
+	<label commandName="MeshPlanarSectionTransfPlaneToolTip" devLabel="" translation="" />
+	<label commandName="MeshPlaneCutFillMinimal" devLabel="Minimal" translation="Минимальный" />
+	<label commandName="MeshPlaneCutFillMinimalToolTip" devLabel="Adds a minimal number of mesh faces to close mesh body." translation="Добавляет минимальное количество граней сетки для закрытия тела сетки." />
+	<label commandName="MeshPlaneCutFillNone" devLabel="No Fill" translation="Нет заполнения" />
+	<label commandName="MeshPlaneCutFillNoneToolTip" devLabel="Does not add mesh faces to close mesh body." translation="Не добавляет грани сетки для закрытия тела сетки." />
+	<label commandName="MeshPlaneCutFillType" devLabel="Fill Type" translation="Тип заливки" />
+	<label commandName="MeshPlaneCutFillTypeToolTip" devLabel="" translation="" />
+	<label commandName="MeshPlaneCutFillUniform" devLabel="Uniform" translation="Униформа" />
+	<label commandName="MeshPlaneCutFillUniformToolTip" devLabel="Adds a uniform set of mesh faces to close mesh body." translation="Добавляет однородный набор граней сетки для закрытия тела сетки." />
+	<label commandName="MeshPlaneCutFlipTrimDir" devLabel="Flip" translation="Обратить" />
+	<label commandName="MeshPlaneCutFlipTrimDirToolTip" devLabel="Flips side of mesh body to trim relative to cut plane." translation="Переворачивает сторону сетчатого тела для обрезки относительно плоскости сечения." />
+	<label commandName="MeshPlaneCutPlanePrompt" devLabel="Select section plane" translation="Выберите плоскость сечения" />
+	<label commandName="MeshPlaneCutPlaneSel" devLabel="Cut Plane" translation="Разрезанная плоскость" />
+	<label commandName="MeshPlaneCutPlaneSelToolTip" devLabel="Select plane to cut through mesh body." translation="Выберите плоскость для разрезания сетчатого тела." />
+	<label commandName="MeshPlaneCutSelectPlanePrompt" devLabel="Select a cut plane" translation="Выберите плоскость сечения" />
+	<label commandName="MeshPlaneCutSelectTransformPlanePrompt" devLabel="Position cut plane or select cut type and fill type" translation="Расположите плоскость разреза или выберите тип разреза и тип заполнения." />
+	<label commandName="MeshPlaneCutSplitBody" devLabel="Split Body" translation="Разделить тело" />
+	<label commandName="MeshPlaneCutSplitBodyToolTip" devLabel="Splits mesh faces along the cut plane, then separates the mesh body into two mesh bodies." translation="Разделяет грани сетки вдоль плоскости сечения, затем разделяет тело сетки на два тела сетки." />
+	<label commandName="MeshPlaneCutTransfPlane" devLabel="Transform Plane" translation="Трансформировать самолет" />
+	<label commandName="MeshPlaneCutTransfPlaneToolTip" devLabel="Select plane to cut through mesh body." translation="Выберите плоскость для разрезания сетчатого тела." />
+	<label commandName="MeshPlaneCutTransformPlanePrompt" devLabel="Adjust distance and angles to orient section plane" translation="Отрегулируйте расстояние и углы для ориентации плоскости сечения." />
+	<label commandName="MeshPlaneCutTrim" devLabel="Trim" translation="Обрезать" />
+	<label commandName="MeshPlaneCutTrimToolTip" devLabel="Splits mesh faces along the cut plane, then removes one side of the mesh body." translation="Разделяет грани сетки вдоль плоскости сечения, затем удаляет одну сторону тела сетки." />
+	<label commandName="MeshPlaneCutType" devLabel="Type" translation="Тип" />
+	<label commandName="MeshPlaneCutTypeToolTip" devLabel="" translation="" />
+	<label commandName="MeshRepairRebuildInput" devLabel="Rebuild Type" translation="Тип восстановления" />
+	<label commandName="MeshRepairRebuildInputToolTip" devLabel="" translation="" />
+	<label commandName="MeshRepairTypeInput" devLabel="Repair Type" translation="Тип ремонта" />
+	<label commandName="MeshRepairTypeInputToolTip" devLabel="" translation="" />
+	<label commandName="MeshSanityCheck" devLabel="Quick Analysis" translation="Быстрый анализ" />
+	<label commandName="MeshSanityCheckToolTip" devLabel="" translation="" />
+	<label commandName="MeshToAdopt" devLabel="Mesh To Adopt" translation="Сетка для принятия" />
+	<label commandName="MeshToAdoptToolTip" devLabel="" translation="" />
+	<label commandName="MeshToBREPAlgorithmInput" devLabel="Method" translation="Метод" />
+	<label commandName="MeshToToBREP" devLabel="Body" translation="Тело" />
+	<label commandName="MeshToToBREPToolTip" devLabel="Select a mesh body to convert." translation="Выберите тело-сетку для преобразования." />
+	<label commandName="MeshToolTip" devLabel="" translation="" />
+	<label commandName="MeshingTypeOption_1" devLabel="Remesh Type" translation="Тип сетки" />
+	<label commandName="MeshingTypeOption_1ToolTip" devLabel="" translation="" />
+	<label commandName="MmMKS" devLabel="Millimeter" translation="Миллиметр" />
+	<label commandName="MmMKSToolTip" devLabel="One unit from the original file equals one millimeter." translation="Одна единица исходного файла равна одному миллиметру." />
+	<label commandName="ModelOpacity" devLabel="Opacity" translation="Непрозрачность" />
+	<label commandName="ModelOpacityToolTip" devLabel="Adjust the opacity of the mesh body to investigate issues more easily." translation="Отрегулируйте непрозрачность тела сетки, чтобы упростить исследование проблем." />
+	<label commandName="NDefectsTitle" devLabel="Number of Defects" translation="Количество дефектов" />
+	<label commandName="NDefectsTitleToolTip" devLabel="" translation="" />
+	<label commandName="Ndefects" devLabel="Number of Defects" translation="Количество дефектов" />
+	<label commandName="NdefectsToolTip" devLabel="" translation="" />
+	<label commandName="NewComponentOption" devLabel="New Component" translation="Новый компонент" />
+	<label commandName="NewComponentOptionToolTip" devLabel="Creates a new component to contain combined mesh bodies." translation="Создает новый компонент, содержащий комбинированные сетчатые тела." />
+	<label commandName="No" devLabel="No" translation="Нет" />
+	<label commandName="No of Defects" devLabel="Number" translation="Номер" />
+	<label commandName="NonManifold" devLabel="Non-Manifold Edges" translation="Немногообразные рёбра" />
+	<label commandName="NormalThresholdInput" devLabel="" translation="" />
+	<label commandName="NormalTolSlider" devLabel="" translation="" />
+	<label commandName="NormalTolSliderToolTip" devLabel="" translation="" />
+	<label commandName="NormalTolerance" devLabel="Normal Deviation" translation="Нормальное отклонение" />
+	<label commandName="NormalToleranceToolTip" devLabel="Specify maximum angle between the normal vectors of each face on the mesh body." translation="Укажите максимальный угол между векторами нормалей каждой грани на теле сетки." />
+	<label commandName="NumericalInputsGroup" devLabel="Numerical Inputs" translation="Числовые входы" />
+	<label commandName="NumericalInputsGroupToolTip" devLabel="" translation="" />
+	<label commandName="Ok" devLabel="OK" translation="ОК" />
+	<label commandName="OneTouchFix" devLabel="One Touch Fix" translation="Исправление в одно касание" />
+	<label commandName="OneTouchFixToolTip" devLabel="Using various repair types to repair the mesh in one try. (Average)" translation="Использование различных типов ремонта для ремонта сетки за одну попытку. (Средний)" />
+	<label commandName="OpenBoundary" devLabel="Open Boundaries" translation="Открытые границы" />
+	<label commandName="Organic Conversion" devLabel="Organic conversion" translation="Органическая конверсия" />
+	<label commandName="ParaMEshMeshEditText" devLabel="Directly editing this mesh body will create a copy of the original up to this point in history.
+
+Preserve the history of the original body?" translation="Непосредственное редактирование этого тела сетки создаст копию оригинала до этого момента истории.
+
+Сохранить историю исходного тела?" />
+	<label commandName="ParaMesh" devLabel="Mesh" translation="Сетка" />
+	<label commandName="ParaMesh Environment" devLabel="ParaMesh" translation="ПараМеш" />
+	<label commandName="ParaMeshAdoptCommand" devLabel="Convert Mesh body to Parametric Mesh" translation="Преобразование тела сетки в параметрическую сетку" />
+	<label commandName="ParaMeshAlignCommand" devLabel="Mesh Align" translation="Выравнивание сетки" />
+	<label commandName="ParaMeshAlignSelectPrompt" devLabel="Select one face to align the body to a plane" translation="Выберите одну грань, чтобы выровнять тело по плоскости." />
+	<label commandName="ParaMeshAttractToReferenceCommand" devLabel="Attract to Reference" translation="Привлечь к ссылке" />
+	<label commandName="ParaMeshBaseFeatureActivateCommand" devLabel="Edit" translation="Правка" />
+	<label commandName="ParaMeshBaseFeatureCreateCommand" devLabel="Direct Edit" translation="Прямое редактирование" />
+	<label commandName="ParaMeshBaseFeatureStopCommand" devLabel="Finish Direct Edit" translation="Завершить прямое редактирование" />
+	<label commandName="ParaMeshBridgeCommand" devLabel="Bridge" translation="Мост" />
+	<label commandName="ParaMeshCalculateFaceGroupsCommand" devLabel="Generate Face Groups" translation="Создать группы граней" />
+	<label commandName="ParaMeshCloseCracksCommand" devLabel="Close Cracks" translation="Закрыть трещины" />
+	<label commandName="ParaMeshCombineCommand" devLabel="Combine" translation="Объединить" />
+	<label commandName="ParaMeshConvertCommand" devLabel="Convert Mesh" translation="Преобразовать сетку" />
+	<label commandName="ParaMeshCreateFaceGroupCommand" devLabel="Create Face Group" translation="Создать группу лиц" />
+	<label commandName="ParaMeshCreateFaceGroupSelectPrompt" devLabel="Select faces on mesh body" translation="Выбор граней на теле сетки" />
+	<label commandName="ParaMeshDcBridgeEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcCalculateFaceGroupsEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcCombineEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcConvertEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcConvertEditCommandRestricted" devLabel="Convert Mesh, Cannot be edited" translation="Конвертировать сетку, нельзя редактировать" />
+	<label commandName="ParaMeshDcExtractEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcHollowEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcMergeFaceGroupsEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcMoveEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcPlanarSectionEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcPlaneCutEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcReduceEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcRemeshEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcRepairEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcReverseNormalsEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcScaleEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcSmoothBoundaryEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcSmoothEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcTessellateEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcTextureEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshDcToQuadMeshEditCommand" devLabel="Edit Feature" translation="Редактировать элемент" />
+	<label commandName="ParaMeshEmptyBaseFeatureCommand" devLabel="Create Base Mesh Feature" translation="Создать элемент базовой сетки" />
+	<label commandName="ParaMeshEraseAndFillCommand" devLabel="Erase And Fill" translation="Стереть и заполнить" />
+	<label commandName="ParaMeshEraseAndFillSelectPrompt" devLabel="Select faces to repair or double-click a face at the edge of a hole to fill" translation="Выберите грани для восстановления или дважды щелкните грань на краю отверстия, чтобы заполнить ее." />
+	<label commandName="ParaMeshExtractCommand" devLabel="Separate" translation="Отдельный" />
+	<label commandName="ParaMeshFaceGroup" devLabel="Face Group on Parametric Mesh" translation="Группа лиц на параметрической сетке" />
+	<label commandName="ParaMeshFlatMeshShading" devLabel="Flat Shaded" translation="Плоский затененный" />
+	<label commandName="ParaMeshHollowCommand" devLabel="Shell" translation="Оболочка" />
+	<label commandName="ParaMeshInsertAlignCommand" devLabel="Insert Mesh" translation="Вставить сетку" />
+	<label commandName="ParaMeshInsertCommand" devLabel="Insert Mesh" translation="Вставить сетку" />
+	<label commandName="ParaMeshMergeFaceGroupsCommand" devLabel="Combine Face Groups" translation="Объединить группы лиц" />
+	<label commandName="ParaMeshMeshEditTitle" devLabel="Direct mesh editing" translation="Прямое редактирование сетки" />
+	<label commandName="ParaMeshPlanarSectionCommand" devLabel="Create Mesh Section Sketch" translation="Создать эскиз сечения сетки" />
+	<label commandName="ParaMeshPlaneCutCommand" devLabel="Plane Cut" translation="Обрезка плоскостью" />
+	<label commandName="ParaMeshPositionCommand" devLabel="Insert Mesh" translation="Вставить сетку" />
+	<label commandName="ParaMeshPropAppearance" devLabel="Appearance" translation="Внешний вид" />
+	<label commandName="ParaMeshPropArea" devLabel="Area" translation="Область" />
+	<label commandName="ParaMeshPropBody" devLabel="Body" translation="Тело" />
+	<label commandName="ParaMeshPropDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="ParaMeshPropFaceGroupCount" devLabel="Face Group Count" translation="Количество групп лиц" />
+	<label commandName="ParaMeshPropFacetCount" devLabel="Facet Count" translation="Количество граней" />
+	<label commandName="ParaMeshPropHasColor" devLabel="Color" translation="Цвет" />
+	<label commandName="ParaMeshPropHasPositiveVolume" devLabel="Mesh has Positive Volume" translation="Сетка имеет положительный объем" />
+	<label commandName="ParaMeshPropHasTextures" devLabel="Texture Count" translation="Количество текстур" />
+	<label commandName="ParaMeshPropIsClosed" devLabel="Mesh is Closed" translation="Сетка закрыта" />
+	<label commandName="ParaMeshPropIsOriented" devLabel="Mesh is Oriented" translation="Сетка ориентирована" />
+	<label commandName="ParaMeshPropMass" devLabel="Mass" translation="Масса" />
+	<label commandName="ParaMeshPropMaterial" devLabel="Physical Material" translation="Физический материал" />
+	<label commandName="ParaMeshPropMesh" devLabel="Mesh" translation="Сетка" />
+	<label commandName="ParaMeshPropMeshAnalysis" devLabel="Mesh Analysis" translation="Анализ сетки" />
+	<label commandName="ParaMeshPropShellCount" devLabel="Shell Count" translation="Количество снарядов" />
+	<label commandName="ParaMeshPropVertexCount" devLabel="Vertex Count" translation="Количество вершин" />
+	<label commandName="ParaMeshPropVolume" devLabel="Volume" translation="Объем" />
+	<label commandName="ParaMeshReduceCommand" devLabel="Reduce" translation="Упростить" />
+	<label commandName="ParaMeshRemeshCommand" devLabel="Remesh" translation="Перестроить сетку" />
+	<label commandName="ParaMeshRemoveCommand" devLabel="Remove" translation="Удалить" />
+	<label commandName="ParaMeshRepairCommand" devLabel="Repair" translation="Исправить" />
+	<label commandName="ParaMeshReverseNormalsCommand" devLabel="Reverse Normal" translation="Обратный нормальный" />
+	<label commandName="ParaMeshScaleCommand" devLabel="Scale Mesh" translation="Масштабная сетка" />
+	<label commandName="ParaMeshSelectionPalette" devLabel="Mesh Selection Palette" translation="Палитра выбора сетки" />
+	<label commandName="ParaMeshShowSelectionPanel" devLabel="Mesh Palette" translation="Сетчатая палитра" />
+	<label commandName="ParaMeshSmoothBoundaryCommand" devLabel="Smooth Boundary" translation="Гладкая граница" />
+	<label commandName="ParaMeshSmoothCommand" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="ParaMeshSmoothMeshShading" devLabel="Smooth Shaded" translation="Гладкая затененная" />
+	<label commandName="ParaMeshStatusClosed" devLabel="Mesh is closed." translation="Сетка закрыта." />
+	<label commandName="ParaMeshStatusEmptyMesh" devLabel="Mesh is empty." translation="Сетка пуста." />
+	<label commandName="ParaMeshStatusNegativeVolume" devLabel="Mesh does not have positive volume." translation="Сетка не имеет положительного объема." />
+	<label commandName="ParaMeshStatusNotClosed" devLabel="Mesh is not closed." translation="Сетка не закрыта." />
+	<label commandName="ParaMeshStatusNotOriented" devLabel="Mesh is not oriented." translation="Сетка не ориентирована." />
+	<label commandName="ParaMeshStatusOriented" devLabel="Mesh is oriented." translation="Сетка ориентирована." />
+	<label commandName="ParaMeshStatusPositiveVolume" devLabel="Mesh has a positive volume." translation="Сетка имеет положительный объем." />
+	<label commandName="ParaMeshTessellateCommand" devLabel="Tessellate" translation="Мозаика" />
+	<label commandName="ParaMeshTextureCommand" devLabel="Texture Extrude" translation="Выдавливание текстуры" />
+	<label commandName="ParaMeshToQuadMeshCommand" devLabel="Convert To Quad Mesh" translation="Преобразовать в квадратную сетку" />
+	<label commandName="PositionInputsGroup" devLabel="Position" translation="Позиция" />
+	<label commandName="PositionInputsGroupToolTip" devLabel="" translation="" />
+	<label commandName="PositionMeshTransformInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="PositionMeshTransformInputToolTip" devLabel="" translation="" />
+	<label commandName="PreserveEdgesOption" devLabel="Preserve edges" translation="Сохранить рёбра" />
+	<label commandName="PreserveEdgesOptionToolTip" devLabel="Preserve sharp edges during the recreation of the body." translation="Сохраните острые рёбра во время воссоздания тела." />
+	<label commandName="PreviewCalculation" devLabel="Preview Calculation" translation="Предварительный расчет" />
+	<label commandName="PreviewCalculationToolTip" devLabel="Displays a preview of the new mesh body over the original solid or surface body in the canvas." translation="Отображает предварительный просмотр нового тела сетки поверх исходного твердого тела или тела поверхности на холсте." />
+	<label commandName="PreviewGroupStart" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="PreviewGroupStartToolTip" devLabel="Displays a preview of the new mesh body over the original solid or surface body in the canvas." translation="Отображает предварительный просмотр нового тела сетки поверх исходного твердого тела или тела поверхности на холсте." />
+	<label commandName="PreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="PreviewInputToolTip" devLabel="Displays a preview of the combined mesh bodies in the canvas." translation="Отображает предварительный просмотр объединенных тел сетки на холсте." />
+	<label commandName="Prismatic Conversion" devLabel="Prismatic conversion" translation="Призматическое преобразование" />
+	<label commandName="Prismatic Restricted Message" devLabel="Turn a mesh body into a prismatic solid body so that you can design parametric features." translation="Превратите сетчатое тело в призматическое твердое тело, чтобы можно было создавать параметрические элементы." />
+	<label commandName="Prismatic Restricted Title" devLabel="Prismatic" translation="Призматический" />
+	<label commandName="QuadCount" devLabel="Quad Count" translation="Четверной счет" />
+	<label commandName="QuadCountToolTip" devLabel="Displays the total number of quads that will be created on the new mesh body." translation="Отображает общее количество четырехугольников, которые будут созданы на новом теле-сетке." />
+	<label commandName="QuadMeshModifyPreserveBoundaries" devLabel="Preserve Boundaries" translation="Сохраняйте границы" />
+	<label commandName="QuadMeshModifyPreserveBoundariesToolTip" devLabel="" translation="" />
+	<label commandName="QuadMeshModifyPreserveSharpEdges" devLabel="Preserve Sharp Edges" translation="Сохранить острые рёбра" />
+	<label commandName="QuadMeshModifyPreserveSharpEdgesToolTip" devLabel="" translation="" />
+	<label commandName="QuadMeshModifyTargetEdgeLengthInput" devLabel="Target Edge Length" translation="Целевая длина рёбра" />
+	<label commandName="QuadMeshModifyTargetEdgeLengthInputToolTip" devLabel="" translation="" />
+	<label commandName="QuadMeshOutputType" devLabel="Output type" translation="Тип выхода" />
+	<label commandName="QuadMeshOutputTypeToolTip" devLabel="" translation="" />
+	<label commandName="ReduceFacetCount" devLabel="Face Count" translation="Количество лиц" />
+	<label commandName="ReduceFacetCountToolTip" devLabel="Specify the number of faces to include in the reduced mesh." translation="Укажите количество граней, которые будут включены в уменьшенную сетку." />
+	<label commandName="ReduceFacetsInput" devLabel="" translation="" />
+	<label commandName="ReduceMaxDeviationInput" devLabel="" translation="" />
+	<label commandName="ReducePreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="ReducePreviewInputToolTip" devLabel="Displays a preview of the reduced mesh body in the canvas." translation="Отображает предварительный просмотр уменьшенного тела сетки на холсте." />
+	<label commandName="ReduceProportion" devLabel="Proportion" translation="Пропорция" />
+	<label commandName="ReduceProportionInput" devLabel="" translation="" />
+	<label commandName="ReduceProportionToolTip" devLabel="Specify a percentage of the original number of faces to include in the reduced mesh." translation="Укажите процент исходного количества граней, которые будут включены в уменьшенную сетку." />
+	<label commandName="ReduceSelectTargetBody" devLabel="Select mesh body or face groups to reduce" translation="Выберите тело сетки или группы граней для уменьшения" />
+	<label commandName="ReduceSelectTargetBodyFaces" devLabel="Select parts of mesh body to reduce" translation="Выберите части тела сетки для уменьшения" />
+	<label commandName="ReduceSelectedTargetBody" devLabel="Adjust reduce type and settings" translation="Настройте тип и настройки уменьшения" />
+	<label commandName="ReduceType" devLabel="Type" translation="Тип" />
+	<label commandName="ReduceTypeProportion" devLabel="Proportion" translation="Пропорция" />
+	<label commandName="ReduceTypeProportionToolTip" devLabel="Reduces mesh to a proportion of the number of faces on the original mesh." translation="Уменьшает сетку до пропорционального количества граней исходной сетки." />
+	<label commandName="ReduceTypeToolTip" devLabel="" translation="" />
+	<label commandName="ReduceTypetolerance" devLabel="Tolerance" translation="Толерантность" />
+	<label commandName="ReduceTypetoleranceToolTip" devLabel="Reduces mesh by merging faces within a maximum deviation from the original mesh shape." translation="Уменьшает сетку путем объединения граней в пределах максимального отклонения от исходной формы сетки." />
+	<label commandName="RefinementGroup" devLabel="Refinement Settings" translation="Настройки уточнения" />
+	<label commandName="RefinementGroupToolTip" devLabel="" translation="" />
+	<label commandName="RefinementOptionsInput" devLabel="Refinement" translation="Уточнение" />
+	<label commandName="RefinementOptionsInputToolTip" devLabel="" translation="" />
+	<label commandName="RemeshBoundaryOption" devLabel="Preserve Boundaries" translation="Сохраняйте границы" />
+	<label commandName="RemeshBoundaryOptionToolTip" devLabel="Preserves the shape of any open boundary edges from the original mesh." translation="Сохраняет форму любых открытых рёбер исходной сетки." />
+	<label commandName="RemeshDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="RemeshDensityToolTip" devLabel="Specify density to control the number of faces created." translation="Укажите плотность, чтобы контролировать количество создаваемых граней." />
+	<label commandName="RemeshNormalThreshold" devLabel="Shape Preservation" translation="Сохранение формы" />
+	<label commandName="RemeshNormalThresholdToolTip" devLabel="Specify how much of the original mesh shape to preserve." translation="Укажите, какую часть исходной формы сетки следует сохранить." />
+	<label commandName="RemeshPreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="RemeshPreviewInputToolTip" devLabel="Displays a preview of the remeshed mesh body in the canvas." translation="Отображает предварительный просмотр тела сетки с измененной сеткой на холсте." />
+	<label commandName="RemeshSelectTargetBody" devLabel="Select mesh body or face groups to remesh" translation="Выберите тело сетки или группы граней для повторного создания сетки." />
+	<label commandName="RemeshSelectTargetBodyFaces" devLabel="Select parts of mesh body to remesh" translation="Выберите части тела сетки для повторного создания сетки." />
+	<label commandName="RemeshSelectedTargetBody" devLabel="Adjust remesh type and settings" translation="Настройте тип и настройки сетки" />
+	<label commandName="RemeshSharpOption" devLabel="Preserve Sharp Edges" translation="Сохранить острые рёбра" />
+	<label commandName="RemeshSharpOptionToolTip" devLabel="Preserves sharp edges from the original mesh." translation="Сохраняет острые рёбра исходной сетки." />
+	<label commandName="RemeshTargetEdgeLength" devLabel="Target Edge Length" translation="Целевая длина рёбра" />
+	<label commandName="RemeshTargetEdgeLengthToolTip" devLabel="Specify the target edge length for remeshing." translation="Укажите целевую длину ребра для повторного создания сетки." />
+	<label commandName="RemoveMeshSelectTargetBody" devLabel="Select a mesh body to remove" translation="Выберите тело-сетку для удаления" />
+	<label commandName="RepairAdjustAccurate" devLabel="Adjust repair type, rebuild type, density, or offset" translation="Настройте тип ремонта, тип восстановления, плотность или смещение." />
+	<label commandName="RepairAdjustNotAccurate" devLabel="Adjust repair type, rebuild type, or density" translation="Настройка типа ремонта, типа восстановления или плотности" />
+	<label commandName="RepairAdjustType" devLabel="Adjust repair type" translation="Изменить тип ремонта" />
+	<label commandName="RepairBodyToRepair" devLabel="Body" translation="Тело" />
+	<label commandName="RepairBodyToRepairToolTip" devLabel="Select mesh body to repair." translation="Выберите сетчатое тело для ремонта." />
+	<label commandName="RepairDensityInput" devLabel="" translation="" />
+	<label commandName="RepairSelect" devLabel="Select mesh body to repair" translation="Выберите сетчатое тело для ремонта" />
+	<label commandName="RepairSolidAccurate" devLabel="Accurate" translation="Точный" />
+	<label commandName="RepairSolidAccurateToolTip" devLabel="Rebuilds mesh body as accurately as possible." translation="Восстанавливает сетчатое тело максимально точно." />
+	<label commandName="RepairSolidAdaptive" devLabel="Adaptive" translation="Адаптивный" />
+	<label commandName="RepairSolidAdaptiveToolTip" devLabel="Rebuilds mesh body using an adaptive hierachical volume structure." translation="Перестраивает тело сетки, используя адаптивную иерархическую структуру объема." />
+	<label commandName="RepairSolidBlocky" devLabel="Blocky" translation="Блочный" />
+	<label commandName="RepairSolidBlockyToolTip" devLabel="Rebuilds mesh body in a blocky style." translation="Перестраивает сетчатое тело в блочном стиле." />
+	<label commandName="RepairSolidPreserveSharpEdges" devLabel="Preserve Sharp Edges" translation="Сохранить острые рёбра" />
+	<label commandName="RepairSolidPreserveSharpEdgesToolTip" devLabel="Rebuilds mesh body while preserving sharp edges." translation="Восстанавливает сетчатое тело, сохраняя острые рёбра." />
+	<label commandName="RepairSolidTypeFast" devLabel="Fast" translation="Быстрый" />
+	<label commandName="RepairSolidTypeFastToolTip" devLabel="Rebuilds mesh body quickly, but not accurately." translation="Восстанавливает сетчатое тело быстро, но не точно." />
+	<label commandName="RepairTypeDefault" devLabel="Stitch and Remove" translation="Сшить и удалить" />
+	<label commandName="RepairTypeDefaultToolTip" devLabel="Makes the same changes as Close Holes, and also stitches triangles, removes double triangles, removes degenerated faces, and removes tiny shells. (Fast)" translation="Вносит те же изменения, что и «Закрыть отверстия», а также сшивает треугольники, удаляет двойные треугольники, удаляет вырожденные грани и удаляет крошечные оболочки. (Быстро)" />
+	<label commandName="RepairTypeExtended" devLabel="Wrap" translation="Сворачивать" />
+	<label commandName="RepairTypeExtendedToolTip" devLabel="Makes the same changes as Stitch and Remove, and also wraps the surface of the mesh body. All inner structures are destroyed. (Average)" translation="Вносит те же изменения, что и Stitch and Remove, а также оборачивает поверхность тела сетки. Все внутренние структуры разрушены. (Средний)" />
+	<label commandName="RepairTypeSimple" devLabel="Close Holes" translation="Закрыть отверстия" />
+	<label commandName="RepairTypeSimpleToolTip" devLabel="Makes the fewest number of changes to the mesh body. Fixes flipped triangles and closes holes. (Fastest)" translation="Вносит наименьшее количество изменений в тело сетки. Исправляет перевернутые треугольники и закрывает дыры. (самый быстрый)" />
+	<label commandName="ResetTransform" devLabel="Reset" translation="Сбросить" />
+	<label commandName="ResetTransformToolTip" devLabel="Resets the default position settings for the mesh body." translation="Сбрасывает настройки положения по умолчанию для тела-сетки." />
+	<label commandName="ReverseNormalsSelectTargetBody" devLabel="Select a mesh body, face groups or faces to reverse" translation="Выберите тело-сетку, группы граней или грани для реверса." />
+	<label commandName="SegmentationMethod" devLabel="Type" translation="Тип" />
+	<label commandName="SegmentationMethodAccurate" devLabel="Accurate" translation="Точный" />
+	<label commandName="SegmentationMethodAccurateToolTip" devLabel="Generates face groups by matching mesh faces to simple geometric primitives. Prioritizes accuracy over speed." translation="Создает группы граней путем сопоставления граней сетки с простыми геометрическими примитивами. Отдает предпочтение точности, а не скорости." />
+	<label commandName="SegmentationMethodFast" devLabel="Fast" translation="Быстрый" />
+	<label commandName="SegmentationMethodFastToolTip" devLabel="Generates face groups based on an angle threshold between faces. Prioritizes speed over accuracy." translation="Создает группы граней на основе порогового значения угла между гранями. Скорость важнее точности." />
+	<label commandName="SegmentationMethodToolTip" devLabel="" translation="" />
+	<label commandName="SelectBodiesToRemove" devLabel="Select bodies to remove" translation="Выберите тела для удаления" />
+	<label commandName="SelectTargetBody" devLabel="Select target body" translation="Выберите целевое тело" />
+	<label commandName="SelectToolBodies" devLabel="Select bodies to combine with target body" translation="Выберите тела для объединения с целевым телом" />
+	<label commandName="SelectedBodiesToRemove" devLabel="Adjust selection set" translation="Настроить набор выбора" />
+	<label commandName="SelectedToolBodies" devLabel="Adjust operation or selection set" translation="Отрегулируйте операцию или набор выбора" />
+	<label commandName="SelectionFilter" devLabel="Selection Filter" translation="Фильтр выбора" />
+	<label commandName="SelectionFilterToolTip" devLabel="Choose a geometry type to filter your selections in the canvas by type." translation="Выберите тип геометрии, чтобы отфильтровать выбранные объекты на холсте по типу." />
+	<label commandName="SelectionType" devLabel="Selection Type" translation="Тип выбора" />
+	<label commandName="SelectionTypeToolTip" devLabel="Choose a selection method." translation="Выберите метод выбора." />
+	<label commandName="SelfIntersection" devLabel="Self Intersections" translation="Самопересечения" />
+	<label commandName="SeperateTargetBody" devLabel="Select mesh body to separate" translation="Выберите тело сетки для разделения" />
+	<label commandName="SeperateTargetFacegroups" devLabel="Select mesh face groups to separate" translation="Выберите группы граней сетки для разделения" />
+	<label commandName="SeperateTargetFaces" devLabel="Select mesh faces to separate" translation="Выберите грани сетки для разделения" />
+	<label commandName="ShrinkMeshSel" devLabel="Shrink Selection" translation="Сжать выделение" />
+	<label commandName="ShrinkMeshSelToolTip" devLabel="Decreases the boundary of the selection set." translation="Уменьшает границу набора объектов." />
+	<label commandName="SmallComponentThreshold" devLabel="Small Shell Threshold" translation="Малый порог оболочки" />
+	<label commandName="SmallComponentThresholdToolTip" devLabel="Specify the maximum size of small shells to repair." translation="Укажите максимальный размер мелких оболочек для ремонта." />
+	<label commandName="SmallShell" devLabel="Small Shells" translation="Маленькие ракушки" />
+	<label commandName="SmoothBoundaryBoundaryTypeInput" devLabel="Boundary Type" translation="Тип границы" />
+	<label commandName="SmoothBoundaryBoundaryTypeInputToolTip" devLabel="Controls the tool's behavior when the selection boundary touches an open edge of the mesh (as opposed to an interior edge)." translation="Управляет поведением инструмента, когда граница выделения касается открытого рёбра сетки (в отличие от внутреннего рёбра)." />
+	<label commandName="SmoothBoundaryChangeTopologyInput" devLabel="Change Topology Near Boundary" translation="Изменить топологию вблизи границы" />
+	<label commandName="SmoothBoundaryChangeTopologyInputToolTip" devLabel="When enabled, allows topology changes near the boundary during smoothing." translation="Если этот параметр включен, позволяет изменять топологию вблизи границы во время сглаживания." />
+	<label commandName="SmoothBoundaryIterationsInput" devLabel="Iterations" translation="Итерации" />
+	<label commandName="SmoothBoundaryIterationsInputToolTip" devLabel="Number of smoothing iterations to apply." translation="Количество применяемых итераций сглаживания." />
+	<label commandName="SmoothBoundaryIterationsSliderInput" devLabel="" translation="" />
+	<label commandName="SmoothBoundaryNumberOfRingsInput" devLabel="Number of Rings" translation="Количество колец" />
+	<label commandName="SmoothBoundaryNumberOfRingsInputToolTip" devLabel="Region of influence - number of triangle rings around the boundary to affect." translation="Область влияния — количество треугольных колец вокруг границы, на которую будет воздействоваться." />
+	<label commandName="SmoothBoundaryNumberOfRingsSliderInput" devLabel="" translation="" />
+	<label commandName="SmoothBoundaryPreserveOrigSurfaceInput" devLabel="Preserve Original Surface" translation="Сохранить исходную поверхность" />
+	<label commandName="SmoothBoundaryPreserveOrigSurfaceInputToolTip" devLabel="When enabled, preserves the original surface during smoothing." translation="Если этот параметр включен, во время сглаживания сохраняется исходная поверхность." />
+	<label commandName="SmoothBoundaryPreserveShapeInput" devLabel="Preserve Shape" translation="Сохранить форму" />
+	<label commandName="SmoothBoundaryPreserveShapeInputToolTip" devLabel="Controls how much the original shape is preserved during smoothing (0 = no preservation, 1 = full preservation)." translation="Управляет степенью сохранения исходной формы во время сглаживания (0 = без сохранения, 1 = полное сохранение)." />
+	<label commandName="SmoothBoundaryPreserveShapeSliderInput" devLabel="" translation="" />
+	<label commandName="SmoothBoundaryPreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="SmoothBoundaryPreviewInputToolTip" devLabel="Displays a preview of the smoothed boundary mesh body in the canvas." translation="Отображает предварительный просмотр тела сглаженной граничной сетки на холсте." />
+	<label commandName="SmoothBoundarySelectTargetBody" devLabel="Select face groups to smooth boundary" translation="Выберите группы граней, чтобы сгладить границу" />
+	<label commandName="SmoothBoundarySelectTargetBodyFaces" devLabel="Select parts of mesh body to smooth boundary" translation="Выберите части тела сетки для сглаживания границ." />
+	<label commandName="SmoothBoundarySelectTargetBodyNoSelection" devLabel="Select face groups or faces to smooth boundary" translation="Выберите группы граней или грани для сглаживания границ." />
+	<label commandName="SmoothBoundarySelectedTargetBody" devLabel="Adjust smoothness" translation="Настройка плавности" />
+	<label commandName="SmoothBoundarySmoothnessInput" devLabel="Smoothness" translation="Гладкость" />
+	<label commandName="SmoothBoundarySmoothnessInputToolTip" devLabel="Specify the degree of smoothness to apply to the mesh boundary." translation="Укажите степень сглаживания, применяемую к границе сетки." />
+	<label commandName="SmoothBoundarySmoothnessSliderInput" devLabel="" translation="" />
+	<label commandName="SmoothPreviewInput" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="SmoothPreviewInputToolTip" devLabel="Displays a preview of the smoothed mesh body in the canvas." translation="Отображает предварительный просмотр тела сглаженной сетки на холсте." />
+	<label commandName="SmoothSelectTargetBody" devLabel="Select mesh body or face groups to smooth" translation="Выберите тело сетки или группы граней для сглаживания." />
+	<label commandName="SmoothSelectTargetBodyFaces" devLabel="Select parts of mesh body to smooth" translation="Выберите части тела сетки для сглаживания" />
+	<label commandName="SmoothSelectedTargetBody" devLabel="Adjust smoothness" translation="Настройка плавности" />
+	<label commandName="SmothnessInput" devLabel="" translation="" />
+	<label commandName="SolidType" devLabel="Rebuild Type" translation="Тип восстановления" />
+	<label commandName="SolidTypeToolTip" devLabel="" translation="" />
+	<label commandName="SuccessfulSanityCheck" devLabel="Successful Sanity Check" translation="Успешная проверка работоспособности" />
+	<label commandName="SuccessfulSanityCheckTooltip" devLabel="Quick analysis succeeded. Check Detailed Analysis for a granular analysis of specific issues." translation="Быстрый анализ удался. Проверьте Детальный анализ для детального анализа конкретных проблем." />
+	<label commandName="SurfaceTolSlider" devLabel="" translation="" />
+	<label commandName="SurfaceTolSliderToolTip" devLabel="" translation="" />
+	<label commandName="SurfaceTolerance" devLabel="Surface Deviation" translation="Отклонение поверхности" />
+	<label commandName="SurfaceToleranceToolTip" devLabel="Specify maximum distance between the surface of the original body and the surface of the mesh body." translation="Укажите максимальное расстояние между поверхностью исходного тела и поверхностью сетчатого тела." />
+	<label commandName="TSpline" devLabel="Form" translation="Форма" />
+	<label commandName="TSplineToolTip" devLabel="" translation="" />
+	<label commandName="Target Body" devLabel="Target Body" translation="Целевое тело" />
+	<label commandName="Target BodyToolTip" devLabel="Select the target mesh body." translation="Выберите целевое тело сетки." />
+	<label commandName="TargetEdgeLengthInput" devLabel="" translation="" />
+	<label commandName="TesselateSelectTargetBody" devLabel="Select a solid or surface body to tessellate" translation="Выберите твердое тело или тело поверхности для тесселяции" />
+	<label commandName="TesselateSelectedTargetBody" devLabel="Adjust refinement settings" translation="Настройте параметры уточнения" />
+	<label commandName="TextureCanvasOpacity" devLabel="Opacity" translation="Непрозрачность" />
+	<label commandName="TextureCanvasOpacityToolTip" devLabel="Sets the opacity of the image in the canvas. Lower the opacity to make the texture extrude more visible." translation="Устанавливает непрозрачность изображения на холсте. Уменьшите непрозрачность, чтобы сделать выдавливание текстуры более заметным." />
+	<label commandName="TextureClearance" devLabel="Offset" translation="Смещение" />
+	<label commandName="TextureClearanceToolTip" devLabel="Specify the offset distance of the texture to the selection boundary." translation="Укажите расстояние смещения текстуры до границы выделения." />
+	<label commandName="TextureExtrude" devLabel="Extrude Distance" translation="Расстояние выдавливания" />
+	<label commandName="TextureExtrudeToolTip" devLabel="Specify the maximum extrude distance." translation="Укажите максимальное расстояние выдавливания." />
+	<label commandName="TextureFalloff" devLabel="Blend Distance" translation="Расстояние смешивания" />
+	<label commandName="TextureFalloffToolTip" devLabel="Specify the distance to blend the texture to the selection boundary." translation="Укажите расстояние для смешивания текстуры с границей выделения." />
+	<label commandName="TextureImage" devLabel="Image" translation="Изображение" />
+	<label commandName="TextureImageToolTip" devLabel="Select an image to use as the texture pattern.
+
+Black and White or grayscale images provide the most predictable results. Color images are converted to grayscale and the extrusion height depends on the shades of gray." translation="Выберите изображение, которое будет использоваться в качестве образца текстуры.
+
+Черно-белые изображения или изображения в оттенках серого обеспечивают наиболее предсказуемые результаты. Цветные изображения преобразуются в оттенки серого, а высота выдавливания зависит от оттенков серого." />
+	<label commandName="TextureMultiplicity" devLabel="Multiplicity" translation="Множественность" />
+	<label commandName="TextureMultiplicityToolTip" devLabel="The multiplicity factor for the UV map defines how often the texutre should be applied." translation="Коэффициент множественности UV-карты определяет, как часто следует применять текстуру." />
+	<label commandName="TextureNothingSelected" devLabel="Select face groups or a body to texture" translation="Выберите группы граней или тело для текстурирования." />
+	<label commandName="TextureNothingSelectedFaces" devLabel="Select mesh faces, face groups, or a body to texture" translation="Выберите грани сетки, группы граней или тело для текстурирования." />
+	<label commandName="TextureRepeat" devLabel="Repeat" translation="Повторить" />
+	<label commandName="TextureRepeatToolTip" devLabel="Repeats the texture in a grid pattern across the selected geometry." translation="Повторяет текстуру в виде сетки по выбранной геометрии." />
+	<label commandName="TextureSelectedBody" devLabel="Select a texture image in the dialog" translation="Выберите изображение текстуры в диалоговом окне" />
+	<label commandName="TextureSelectedImageAndBody" devLabel="Adjust extrude and image settings" translation="Настройте параметры вытягивания и изображения." />
+	<label commandName="TextureTransform3D" devLabel="Transform Texture" translation="Трансформировать текстуру" />
+	<label commandName="TextureTransform3DToolTip" devLabel="" translation="" />
+	<label commandName="Tool Bodies" devLabel="Tool Bodies" translation="Корпуса инструментов" />
+	<label commandName="Tool BodiesToolTip" devLabel="Select mesh bodies to combine with the target body." translation="Выберите сетчатые тела для объединения с целевым телом." />
+	<label commandName="TransformGroup" devLabel="Image Transform" translation="Преобразование изображения" />
+	<label commandName="TransformGroupToolTip" devLabel="" translation="" />
+	<label commandName="TransformTriad" devLabel="Transform" translation="Трансформировать" />
+	<label commandName="TransformTriadToolTip" devLabel="" translation="" />
+	<label commandName="Triangle Warning" devLabel="&lt;b&gt;Warning&lt;/b&gt;: This mesh has more than 10000 Triangles. Calculation will take a considerable amount of time." translation="&lt;b&gt; Предупреждение &lt;/b&gt;: Эта сетка содержит более 10 000 треугольников. Расчет займет значительное количество времени." />
+	<label commandName="TriangleCount" devLabel="Triangle Count" translation="Количество треугольников" />
+	<label commandName="TriangleCountToolTip" devLabel="Displays the total number of triangles that will be created on the new mesh body." translation="Отображает общее количество треугольников, которые будут созданы на новом теле сетки." />
+	<label commandName="TriangulateMesh" devLabel="Create Quads" translation="Создать квадраты" />
+	<label commandName="TriangulateMeshToolTip" devLabel="Creates quad faces on the mesh body where possible." translation="Создает четырехгранные грани на теле сетки, где это возможно." />
+	<label commandName="UnitsType" devLabel="Unit Type" translation="Тип устройства" />
+	<label commandName="UnitsTypeToolTip" devLabel="" translation="" />
+	<label commandName="UnsuccessfulSanityCheck" devLabel="Unsuccessful Sanity Check" translation="Неудачная проверка работоспособности" />
+	<label commandName="UnsuccessfulSanityCheckTooltip" devLabel="Check Detailed Analysis for a granular analysis of specific issues." translation="Проверьте Детальный анализ для детального анализа конкретных проблем." />
+	<label commandName="UpDirType" devLabel="Flip Up Direction" translation="Перевернуть направление вверх" />
+	<label commandName="UpDirTypeToolTip" devLabel="Flips direction of Y and Z axes." translation="Меняет направление осей Y и Z." />
+	<label commandName="Warning" devLabel="Warning" translation="Предупреждение" />
+	<label commandName="WhiteDisplacement" devLabel="White Point" translation="Уайт-Пойнт" />
+	<label commandName="WhiteDisplacementToolTip" devLabel="Specify the maximum distance to set the height or depth for white areas in the texture image. Enter a positive value to extrude away from the selected geometry or a negative value to cut into it." translation="Укажите максимальное расстояние, чтобы задать высоту или глубину белых областей в изображении текстуры. Введите положительное значение, чтобы выдавить из выбранной геометрии, или отрицательное значение, чтобы врезаться в нее." />
+	<label commandName="Yes" devLabel="Yes" translation="Да" />
+	<label commandName="allow_backface_facet_sel" devLabel="Select Back Faces" translation="Выберите задние грани" />
+	<label commandName="allow_backface_facet_selToolTip" devLabel="Sets whether to allow face selection from both sides." translation="Устанавливает, разрешен ли выбор грани с обеих сторон." />
+	<label commandName="infoAdaptiveType" devLabel="Adaptive" translation="Адаптивный" />
+	<label commandName="infoAdaptiveTypeToolTip" devLabel="Creates smaller faces in areas of high detail and larger faces in areas of low detail." translation="Создает меньшие грани в областях с высокой детализацией и более крупные грани в областях с низкой детализацией." />
+	<label commandName="infoExtrudeAsymmetric" devLabel="Asymmetric" translation="Асимметричный" />
+	<label commandName="infoExtrudeAsymmetricToolTip" devLabel="Lets you specify unique inputs for black and white extrude distances." translation="Позволяет указать уникальные входные данные для расстояний выдавливания черного и белого цветов." />
+	<label commandName="infoExtrudeSymmetric" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="infoExtrudeSymmetricToolTip" devLabel="Lets you specify a single extrude distance.
+By default, white areas extrude away from the selected geometry and black areas cut into the selected geometry." translation="Позволяет указать одно расстояние выдавливания.
+По умолчанию белые области выдавливаются из выбранной геометрии, а черные области врезаются в выбранную геометрию." />
+	<label commandName="infoExtrudeType" devLabel="Extrude Type" translation="Тип выдавливания" />
+	<label commandName="infoExtrudeTypeToolTip" devLabel="Defines the behavior for the black and white displacement" translation="Определяет поведение черно-белого смещения." />
+	<label commandName="infoInspect" devLabel="Analyze" translation="Анализировать" />
+	<label commandName="infoInspectToolTip" devLabel="" translation="" />
+	<label commandName="infoMeshingType" devLabel="Type" translation="Тип" />
+	<label commandName="infoMeshingTypeToolTip" devLabel="" translation="" />
+	<label commandName="infoMethodDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="infoMethodDensityToolTip" devLabel="Control the number of faces by specifying a relative density." translation="Контролируйте количество граней, указав относительную плотность." />
+	<label commandName="infoMethodOrganic" devLabel="Organic" translation="Органический" />
+	<label commandName="infoMethodOrganicToolTip" devLabel="" translation="" />
+	<label commandName="infoMethodPrismatic" devLabel="Prismatic" translation="Призматический" />
+	<label commandName="infoMethodPrismaticToolTip" devLabel="Merges groups of faces in prismatic features into singular faces on the new solid or surface body. Face groups are used to infer prismatic features." translation="Объединяет группы граней призматических элементов в отдельные грани нового твердого тела или поверхностного тела. Группы лиц используются для определения призматических особенностей." />
+	<label commandName="infoMethodTargetEdgeLength" devLabel="Edge Length" translation="Длина рёбра" />
+	<label commandName="infoMethodTargetEdgeLengthToolTip" devLabel="Control the number of faces by specifying a target edge length." translation="Управляйте количеством граней, указав целевую длину ребра." />
+	<label commandName="infoMethodTriangleBased" devLabel="Faceted" translation="Граненый" />
+	<label commandName="infoMethodTriangleBasedToolTip" devLabel="Converts individual faces on the mesh body to individual faces on the new solid or surface body." translation="Преобразует отдельные грани сетчатого тела в отдельные грани нового твердого тела или тела-поверхности." />
+	<label commandName="infoPreview" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="infoPreviewToolTip" devLabel="Displays a preview of the repaired mesh body." translation="Отображает предварительный просмотр отремонтированного тела сетки." />
+	<label commandName="infoProjectionType" devLabel="Projection Type" translation="Тип проекции" />
+	<label commandName="infoProjectionTypeToolTip" devLabel="Specifies how the texture is projected onto the selected geometry." translation="Указывает, как текстура проецируется на выбранную геометрию." />
+	<label commandName="infoSelectDefect" devLabel="Select Defect" translation="Выберите дефект" />
+	<label commandName="infoSelectDefectTitle" devLabel="Select Defect Title" translation="Выберите название дефекта" />
+	<label commandName="infoSelectDefectTitleToolTip" devLabel="" translation="" />
+	<label commandName="infoSelectDefectToolTip" devLabel="" translation="" />
+	<label commandName="infoTargetFaceNumber" devLabel="Number Of Faces" translation="Количество граней" />
+	<label commandName="infoTargetFaceNumberToolTip" devLabel="Specify the number of faces to generate for the converted body." translation="Укажите количество граней, которые необходимо создать для преобразованного тела." />
+	<label commandName="infoTargetMethodType" devLabel="Method" translation="Метод" />
+	<label commandName="infoTargetMethodTypeToolTip" devLabel="" translation="" />
+	<label commandName="infoTargetOrganicAccuracyExtreme" devLabel="Precise" translation="Точный" />
+	<label commandName="infoTargetOrganicAccuracyExtremeToolTip" devLabel="Converts the body with the highest possible accuracy compared to the original mesh body. (Slowest)" translation="Преобразует тело с максимально возможной точностью по сравнению с исходным телом-сеткой. (Самый медленный)" />
+	<label commandName="infoTargetOrganicAccuracyHigh" devLabel="High" translation="Высокий" />
+	<label commandName="infoTargetOrganicAccuracyHighToolTip" devLabel="Converts the body with high accuracy compared to the original mesh body. (Average)" translation="Преобразует тело с высокой точностью по сравнению с исходным сетчатым телом. (Средний)" />
+	<label commandName="infoTargetOrganicAccuracyLow" devLabel="Low" translation="Низкий" />
+	<label commandName="infoTargetOrganicAccuracyLowToolTip" devLabel="Converts the body with low accuracy compared to the original mesh body. (Fastest)" translation="Преобразует тело с низкой точностью по сравнению с исходным сетчатым телом. (самый быстрый)" />
+	<label commandName="infoTargetOrganicAccuracyMedium" devLabel="Medium" translation="Средний" />
+	<label commandName="infoTargetOrganicAccuracyMediumToolTip" devLabel="Converts the body with medium accuracy compared to the original mesh body. (Fast)" translation="Преобразует тело со средней точностью по сравнению с исходным телом-сеткой. (Быстро)" />
+	<label commandName="infoTypeBox" devLabel="Box" translation="Параллелепипед" />
+	<label commandName="infoTypeBoxToolTip" devLabel="Maps the texture onto box-like objects and repeats the texture on each side." translation="Сопоставляет текстуру с коробчатыми объектами и повторяет текстуру с каждой стороны." />
+	<label commandName="infoTypeCylindrical" devLabel="Cylindrical" translation="Цилиндрическое" />
+	<label commandName="infoTypeCylindricalToolTip" devLabel="Maps the texture onto a cylindrical object so the image are wraps around the cylinder and caps the ends." translation="Сопоставляет текстуру с цилиндрическим объектом, чтобы изображение обволакивало цилиндр и закрывало концы." />
+	<label commandName="infoTypePlanar" devLabel="Planar" translation="Плоское" />
+	<label commandName="infoTypePlanarToolTip" devLabel="Projects the texture onto the object. If the selected geometry is non-planar, the texture adapts to the topology of the selection." translation="Проецирует текстуру на объект. Если выбранная геометрия неплоская, текстура адаптируется к топологии выделения." />
+	<label commandName="infoTypeSpherical" devLabel="Spherical" translation="Сферический" />
+	<label commandName="infoTypeSphericalToolTip" devLabel="Wraps the texture around a spherical object. Two opposing edges of the image are compressed to a point at the &quot;north and south poles&quot; of the sphere." translation="Обертывает текстуру вокруг сферического объекта. Два противоположных рёбра изображения сжимаются до точки на «северном и южном полюсах» сферы." />
+	<label commandName="infoUniformType" devLabel="Uniform" translation="Униформа" />
+	<label commandName="infoUniformTypeToolTip" devLabel="Creates faces of similar size in all areas." translation="Создает грани одинакового размера во всех областях." />
+	<label commandName="lclzMeshSelect" devLabel="Select" translation="Выбрать" />
+	<label commandName="lclzPParaMeshAlignTipsAndTricksTips" devLabel="Use preview to see what the flip option does. If you cannot select a face, please check if the Mesh Palette is actually visible (otherwise toogle Select &gt; Mesh Palette) and Selection Filter is set to Faces. " translation="Используйте предварительный просмотр, чтобы увидеть, что делает опция переворота. Если вы не можете выбрать грань, проверьте, действительно ли видна палитра сеток (в противном случае выберите «Выбрать» &gt; «Палитра сеток») и для параметра «Фильтр выбора» установлено значение «Грани»." />
+	<label commandName="lclzParaMeshAdoptDesc1" devLabel="Converts a mesh body to a parametric mesh body." translation="Преобразует тело-сетку в тело-сетку параметрического типа." />
+	<label commandName="lclzParaMeshAlignDesc1" devLabel="Aligns a face on a mesh body to a plane with one transformation." translation="Выравнивает грань сетчатого тела по плоскости за одно преобразование." />
+	<label commandName="lclzParaMeshAlignDesc2" devLabel="Select a mesh face, then select a plane to align the body to." translation="Выберите грань сетки, затем выберите плоскость, по которой нужно выровнять тело." />
+	<label commandName="lclzParaMeshAlignTipsAndTricksTitle" devLabel="Mesh Align Information" translation="Информация о выравнивании сетки" />
+	<label commandName="lclzParaMeshAttractToReferenceDesc1" devLabel="Attracts selected faces on a mesh body towards a reference mesh body." translation="Притягивает выбранные грани на теле сетки к опорному телу сетки." />
+	<label commandName="lclzParaMeshAttractToReferenceDesc2" devLabel="Select faces on a mesh body to edit, select a reference mesh body, then adjust density, smoothness, and offset to control the attraction." translation="Выберите грани на теле сетки для редактирования, выберите опорное тело сетки, затем отрегулируйте плотность, гладкость и смещение, чтобы контролировать притяжение." />
+	<label commandName="lclzParaMeshAttractToReferenceTipsAndTricksTips" devLabel="Use this command as a post-processing tool to attract triangles on a mesh back onto a reference mesh along sharp edges or areas of fine detail. Enable Find Sharp Edges to retain sharp edges on the modified mesh." translation="Используйте эту команду в качестве инструмента постобработки, чтобы вернуть треугольники на сетке обратно на эталонную сетку вдоль острых рёбер или областей с мелкими деталями. Включите параметр «Найти острые рёбра», чтобы сохранить острые рёбра модифицированной сетки." />
+	<label commandName="lclzParaMeshAttractToReferenceTipsAndTricksTitle" devLabel="Attract to Reference Information" translation="Привлечь к справочной информации" />
+	<label commandName="lclzParaMeshBaseFeatureCreateDesc1" devLabel="Creates a mesh base feature that you can edit directly." translation="Создает базовый элемент сетки, который вы можете редактировать напрямую." />
+	<label commandName="lclzParaMeshBaseFeatureCreateDesc2" devLabel="Select the mesh body to edit. A mesh base feature displays on the timeline and you can make local modifications to the mesh body without capturing the changes in the parametric history of the design." translation="Выберите тело сетки для редактирования. Элемент основы сетки отображается на временной шкале, и вы можете вносить локальные изменения в тело сетки, не фиксируя изменения в параметрической истории проекта." />
+	<label commandName="lclzParaMeshBaseFeatureCreateTipsAndTricksTips" devLabel="Use the Direct Edit command to make local modifications to mesh bodies outside the parametric timeline of the design." translation="Используйте команду «Прямое редактирование», чтобы внести локальные изменения в сетки тел за пределами параметрической временной шкалы проекта." />
+	<label commandName="lclzParaMeshBaseFeatureCreateTipsAndTricksTitle" devLabel="Direct Edit Information" translation="Информация о прямом редактировании" />
+	<label commandName="lclzParaMeshBaseFeatureStopDesc1" devLabel="Finish directly editing the mesh body and return to parametric modeling in the Design workspace." translation="Завершите непосредственное редактирование тела сетки и вернитесь к параметрическому моделированию в рабочей области «Проектирование»." />
+	<label commandName="lclzParaMeshBaseFeatureTab" devLabel="Direct Mesh Editing" translation="Прямое редактирование сетки" />
+	<label commandName="lclzParaMeshBridgeDesc1" devLabel="This can be used to close holes manually. Select two opposing regions of a hole. The command will create a bridge between these two regions of a mesh body by creating connecting geometry between them." translation="Это можно использовать для закрытия отверстий вручную. Выберите две противоположные области отверстия. Команда создаст мост между этими двумя областями сетчатого тела, создав соединяющую геометрию между ними." />
+	<label commandName="lclzParaMeshBridgeDesc2" devLabel="Select two face groups or sets of faces on a mesh body, then adjust the density to bridge them together." translation="Выберите две группы граней или наборы граней на сетчатом теле, затем отрегулируйте плотность, чтобы соединить их вместе." />
+	<label commandName="lclzParaMeshBridgeTipsAndTricksDesc" devLabel="Use the Bridge command to connect two separate regions of a mesh body with new geometry." translation="Используйте команду «Мост», чтобы соединить две отдельные области сетчатого тела с новой геометрией." />
+	<label commandName="lclzParaMeshBridgeTipsAndTricksTips" devLabel="Select two opposing face groups or face regions to create a bridge between them. Adjust the density to control the number of faces in the bridging geometry." translation="Выберите две противоположные группы лиц или области лиц, чтобы создать мост между ними. Отрегулируйте плотность, чтобы контролировать количество граней в геометрии моста." />
+	<label commandName="lclzParaMeshBridgeTipsAndTricksTitle" devLabel="Bridge Information" translation="Информация о мосте" />
+	<label commandName="lclzParaMeshCalculateFaceGroupsDesc1" devLabel="Automatically generates face groups on a mesh body using the normal angles between faces to determine the boundaries of each face group." translation="Автоматически генерирует группы граней на теле-сетке, используя нормальные углы между гранями для определения границ каждой группы граней." />
+	<label commandName="lclzParaMeshCalculateFaceGroupsDesc2" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups. Select mesh bodies or face groups, select the generation method, then adjust the face opening angle, tolerance, and minimal area ratio." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки». Выберите тела сетки или группы граней, выберите метод создания, затем отрегулируйте угол раскрытия грани, допуск и минимальное соотношение площадей." />
+	<label commandName="lclzParaMeshCalculateFaceGroupsTipsAndTricksDesc" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки»." />
+	<label commandName="lclzParaMeshCalculateFaceGroupsTipsAndTricksTips" devLabel="When you insert a mesh that has no face groups, use the &lt;b&gt;Fast&lt;/b&gt; generation method to generate an initial set of face groups on the mesh body. Then select specific sets of face groups and use the &lt;b&gt;Accurate&lt;/b&gt; generation method to capture detailed areas more accurately." translation="Когда вы вставляете сетку, не имеющую групп граней, используйте метод генерации &lt;b&gt; Fast &lt;/b&gt;, чтобы сгенерировать начальный набор групп граней на теле сетки. Затем выберите определенные наборы групп лиц и используйте метод генерации &lt;b&gt; Accurate &lt;/b&gt; для более точного захвата детальных областей." />
+	<label commandName="lclzParaMeshCalculateFaceGroupsTipsAndTricksTitle" devLabel="Generate Face Groups Information" translation="Создать информацию о группах лиц" />
+	<label commandName="lclzParaMeshCloseCracksDesc1" devLabel="Closes small cracks and gaps in a mesh body." translation="Закрывает небольшие трещины и щели в сетчатом корпусе." />
+	<label commandName="lclzParaMeshCloseCracksDesc2" devLabel="Select a mesh body to close cracks and seal small gaps between triangles." translation="Выберите сетчатое тело, чтобы закрыть трещины и закрыть небольшие зазоры между треугольниками." />
+	<label commandName="lclzParaMeshCloseCracksTipsAndTricksTips" devLabel="Use Close Cracks to repair small gaps and cracks between triangles in a mesh body. This is useful for fixing minor mesh defects that may cause issues in downstream operations." translation="Используйте «Закрыть трещины», чтобы исправить небольшие зазоры и трещины между треугольниками в сетчатом теле. Это полезно для исправления мелких дефектов сетки, которые могут вызвать проблемы в последующих операциях." />
+	<label commandName="lclzParaMeshCloseCracksTipsAndTricksTitle" devLabel="Close Cracks Information" translation="Информация о закрытых трещинах" />
+	<label commandName="lclzParaMeshCombineDesc1" devLabel="Joins, intersects, cuts, or merges two or more mesh bodies to create a single mesh body." translation="Соединяет, пересекает, разрезает или объединяет два или более сетчатых тела для создания единого сетчатого тела." />
+	<label commandName="lclzParaMeshCombineDesc2" devLabel="Select the target body, select one or more tool bodies to combine with the target body, then select the operation to use to combine the bodies together." translation="Выберите целевое тело, выберите одно или несколько тел инструментов для объединения с целевым телом, затем выберите операцию, которая будет использоваться для объединения тел вместе." />
+	<label commandName="lclzParaMeshCombineTipsAndTricksDesc" devLabel="You can also choose to create a new component to contain the combined bodies or keep a copy of the original bodies." translation="Вы также можете создать новый компонент, содержащий объединенные тела, или сохранить копию исходных тел." />
+	<label commandName="lclzParaMeshCombineTipsAndTricksTips" devLabel="Overlapping boundary edges are stitched." translation="Перекрывающиеся граничные рёбра сшиваются." />
+	<label commandName="lclzParaMeshCombineTipsAndTricksTitle" devLabel="Combine Information" translation="Объединить информацию" />
+	<label commandName="lclzParaMeshConvertDesc1" devLabel="Converts a mesh body to a solid or surface body." translation="Преобразует сетчатое тело в твердое или поверхностное тело." />
+	<label commandName="lclzParaMeshConvertDesc2" devLabel="Select the mesh body to convert, then select the operation and method. In the browser and the canvas, the mesh body converts to a solid or surface body. Face groups are used to infer prismatic features." translation="Выберите тело сетки для преобразования, затем выберите операцию и метод. В браузере и на холсте тело-сетка преобразуется в твердое тело или тело-поверхность. Группы лиц используются для определения призматических особенностей." />
+	<label commandName="lclzParaMeshConvertTipsAndTricksDesc" devLabel="If the mesh body is watertight, it coverts to a solid body. If the mesh is not watertight, it converts to a surface body." translation="Если сетчатое тело водонепроницаемо, оно превращается в твердое тело. Если сетка не является водонепроницаемой, она преобразуется в поверхностное тело." />
+	<label commandName="lclzParaMeshConvertTipsAndTricksTips" devLabel="Use the &lt;b&gt;Faceted&lt;/b&gt; operation to generate one face on the solid or surface body for each individual face on the mesh body. Use the &lt;b&gt;Prismatic&lt;/b&gt; operation to convert geometry originally created using solid or surface modeling tools. Use the &lt;b&gt;Organic&lt;/b&gt; operation to convert geometry originally created from scan data or organic modeling tools." translation="Используйте операцию &lt;b&gt; Faceted &lt;/b&gt;, чтобы создать одну грань твердого тела или тела-поверхности для каждой отдельной грани тела-сетки. Используйте операцию &lt;b&gt; Prismatic &lt;/b&gt; для преобразования геометрии, изначально созданной с помощью инструментов твердотельного или поверхностного моделирования. Используйте операцию &lt;b&gt; Organic &lt;/b&gt; для преобразования геометрии, изначально созданной на основе данных сканирования или инструментов органического моделирования." />
+	<label commandName="lclzParaMeshConvertTipsAndTricksTitle" devLabel="Convert Mesh Information" translation="Преобразование информации о сетке" />
+	<label commandName="lclzParaMeshCreate" devLabel="Create" translation="Создать" />
+	<label commandName="lclzParaMeshCreateFaceGroupDesc1" devLabel="Creates a face group from a selection of faces on a mesh body." translation="Создает группу граней из набора граней на сетчатом теле." />
+	<label commandName="lclzParaMeshCreateFaceGroupDesc2" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups. Select faces on a mesh body to include in the face group. Adjust the settings in the Mesh Selection Palette to refine the selection set." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки». Выберите грани на сетчатом теле, чтобы включить их в группу граней. Отрегулируйте настройки в палитре выбора сетки, чтобы уточнить набор объектов." />
+	<label commandName="lclzParaMeshCreateFaceGroupTipsAndTricksTips" devLabel="You can select any faces on the same mesh body to include in the face group, even if they are not connected." translation="Вы можете выбрать любые грани на одном теле сетки для включения в группу граней, даже если они не связаны." />
+	<label commandName="lclzParaMeshCreateFaceGroupTipsAndTricksTitle" devLabel="Create Face Group Information" translation="Создать информацию о группе лиц" />
+	<label commandName="lclzParaMeshEmptyBaseFeatureDesc1" devLabel="Creates an empty Mesh Base Feature." translation="Создает пустой базовый элемент сетки." />
+	<label commandName="lclzParaMeshEraseAndFillDesc1" devLabel="Removes and replaces faces on a mesh body to fill holes and repair regions." translation="Удаляет и заменяет грани на сетчатом теле для заполнения дыр и исправления областей." />
+	<label commandName="lclzParaMeshEraseAndFillDesc2" devLabel="Select the boundary of faces around a hole to fill, or select the faces of a region to remove and replace." translation="Выберите границу граней вокруг отверстия для заполнения или выберите грани области, которую нужно удалить и заменить." />
+	<label commandName="lclzParaMeshEraseAndFillTipsAndTricksDesc" devLabel="Use the Uniform type to achieve the smoothest and most usable result. Use the Minimal type to reduce the number of triangles on the mesh body, but note the long, thin triangular faces may be more difficult to work with downstream." translation="Используйте тип Uniform для достижения максимально гладкого и удобного результата. Используйте тип «Минимальный», чтобы уменьшить количество треугольников на теле сетки, но учтите, что с длинными тонкими треугольными гранями может быть сложнее работать в дальнейшем." />
+	<label commandName="lclzParaMeshEraseAndFillTipsAndTricksTips" devLabel="Hover over a face along the boundary of a hole in the mesh body, then double-click to select all the faces along the edge of the boundary and fill the hole." translation="Наведите указатель мыши на грань вдоль границы отверстия в теле сетки, затем дважды щелкните, чтобы выбрать все грани вдоль рёбра границы и заполнить отверстие." />
+	<label commandName="lclzParaMeshEraseAndFillTipsAndTricksTitle" devLabel="Erase And Fill Information" translation="Стереть и заполнить информацию" />
+	<label commandName="lclzParaMeshExport" devLabel="Export" translation="Экспорт" />
+	<label commandName="lclzParaMeshExtractDesc1" devLabel="Separates regions of a mesh body into independent mesh bodies." translation="Разделяет области сетчатого тела на независимые сетчатые тела." />
+	<label commandName="lclzParaMeshExtractDesc2" devLabel="Select a separation type, then select a mesh body or face groups to separate into individual bodies." translation="Выберите тип разделения, затем выберите тело-сетку или группы граней, которые нужно разделить на отдельные тела." />
+	<label commandName="lclzParaMeshExtractTipsAndTricksDesc" devLabel="You can keep a copy of the original mesh body or choose to replace it." translation="Вы можете сохранить копию исходного тела сетки или заменить ее." />
+	<label commandName="lclzParaMeshExtractTipsAndTricksTips" devLabel="After you generate face groups on a mesh body, use Separate to split features or regions into independent mesh bodies to make it easier to work with them." translation="После создания групп граней на теле-сети используйте «Разделить», чтобы разделить объекты или регионы на независимые тела-сетки, чтобы упростить работу с ними." />
+	<label commandName="lclzParaMeshExtractTipsAndTricksTitle" devLabel="Separate Information" translation="Отдельная информация" />
+	<label commandName="lclzParaMeshGenerateFaceGroupTipsAndTricksDesc" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки»." />
+	<label commandName="lclzParaMeshHollowDesc1" devLabel="Hollows the interior of a mesh body." translation="Полая внутренняя часть сетчатого тела." />
+	<label commandName="lclzParaMeshHollowDesc2" devLabel="Select a mesh body, then adjust the direction and thickness to hollow the interior volume." translation="Выберите тело-сетку, затем отрегулируйте направление и толщину, чтобы сделать внутренний объем полым." />
+	<label commandName="lclzParaMeshHollowTipsAndTricksTips" devLabel="You can use the Shell command to hollow a mesh body and significantly reduce the amount of print material, time, and cost required for 3D printing." translation="Вы можете использовать команду «Оболочка», чтобы выдолбить сетчатое тело и значительно сократить количество печатного материала, время и затраты, необходимые для 3D-печати." />
+	<label commandName="lclzParaMeshHollowTipsAndTricksTitle" devLabel="Shell Information" translation="Информация о оболочке" />
+	<label commandName="lclzParaMeshInsertAlignDesc1" devLabel="Inserts an existing STL, OBJ, or 3MF file as a mesh body into the active component in a design." translation="Вставляет существующий файл STL, OBJ или 3MF в качестве тела сетки в активный компонент конструкции." />
+	<label commandName="lclzParaMeshInsertAlignDesc2" devLabel="Select a file to insert. The contents of the file displays as a mesh body in the canvas and the browser." translation="Выберите файл для вставки. Содержимое файла отображается в виде сетки на холсте и в браузере." />
+	<label commandName="lclzParaMeshInsertAlignDesc3" devLabel="For STL or OBJ files, select the unit type that matches the units from the original design that generated the STL or OBJ." translation="Для файлов STL или OBJ выберите тип модуля, соответствующий модулям исходного проекта, в котором был создан STL или OBJ." />
+	<label commandName="lclzParaMeshInsertAlignTipsAndTricksTips" devLabel="If you insert an OBJ or 3MF file with existing textures, they will display on the mesh body in the canvas. To switch between face group and mesh body texture display, toggle Inspect &gt; Display Mesh Face Groups." translation="Если вы вставите файл OBJ или 3MF с существующими текстурами, они отобразятся на теле сетки на холсте. Чтобы переключиться между отображением группы граней и текстурой тела сетки, переключите «Проверка» &gt; «Отобразить группы граней сетки»." />
+	<label commandName="lclzParaMeshInsertAlignTipsAndTricksTitle" devLabel="Insert Mesh Information" translation="Вставить информацию о сетке" />
+	<label commandName="lclzParaMeshMergeFaceGroupsDesc1" devLabel="Combines two or more adjacent face groups on a mesh body." translation="Объединяет две или более смежные группы граней на сетчатом теле." />
+	<label commandName="lclzParaMeshMergeFaceGroupsDesc2" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups. Select two or more adjacent face groups on the mesh body to combine them." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки». Выберите две или более смежные группы граней на теле сетки, чтобы объединить их." />
+	<label commandName="lclzParaMeshMergeFaceGroupsTipsAndTricksDesc" devLabel="To display face groups, toggle Inspect &gt; Display Mesh Face Groups." translation="Чтобы отобразить группы граней, переключите «Проверка» &gt; «Отобразить группы граней сетки»." />
+	<label commandName="lclzParaMeshMergeFaceGroupsTipsAndTricksTips" devLabel="You can combine two or more face groups on a mesh body as long as they share a common edge." translation="Вы можете объединить две или более группы граней на сетчатом теле, если они имеют общее ребро." />
+	<label commandName="lclzParaMeshMergeFaceGroupsTipsAndTricksTitle" devLabel="Combine Face Groups Information" translation="Объединение информации о группах лиц" />
+	<label commandName="lclzParaMeshModify" devLabel="Modify" translation="Изменить" />
+	<label commandName="lclzParaMeshOuterTab" devLabel="Mesh" translation="Сетка" />
+	<label commandName="lclzParaMeshPlanarSectionDesc1" devLabel="Creates a sketch that contains a section line where a plane intersects a mesh body." translation="Создает эскиз, содержащий линию сечения в месте пересечения плоскости с сетчатым телом." />
+	<label commandName="lclzParaMeshPlanarSectionDesc2" devLabel="Select a mesh body, select a plane, then adjust the location of the section line. Edit the sketch and use the Fit Curves To Mesh Section command to create sketch geometry to match the section line." translation="Выберите тело-сетку, выберите плоскость, затем отрегулируйте расположение линии сечения. Отредактируйте эскиз и используйте команду «Подогнать кривые к сечению сетки», чтобы создать геометрию эскиза, соответствующую линии сечения." />
+	<label commandName="lclzParaMeshPlanarSectionTipsAndTricksTips" devLabel="Create a series of mesh section sketches to reverse-engineer complex mesh bodies. Edit each section sketch and use the Fit Curves To Mesh Section command to generate a series of sketch profiles. You can use the sketch profiles to create parametric solid and surface bodies to recreate the design." translation="Создайте серию эскизов секций сетки для обратного проектирования сложных сетчатых тел. Отредактируйте эскиз каждого сечения и используйте команду «Подогнать кривые к сечению сетки», чтобы создать серию профилей эскиза. Вы можете использовать профили эскиза для создания параметрических твердых тел и поверхностных тел для воссоздания конструкции." />
+	<label commandName="lclzParaMeshPlanarSectionTipsAndTricksTitle" devLabel="Create Mesh Section Sketch Information" translation="Создать информацию об эскизе сечения сетки" />
+	<label commandName="lclzParaMeshPlaneCutDesc1" devLabel="Uses a plane to trim or split a mesh body." translation="Использует плоскость для обрезки или разделения сетчатого тела." />
+	<label commandName="lclzParaMeshPlaneCutDesc2" devLabel="Select a mesh body, then select and position the cutting plane. The cut can trim the body, split the body into multiple bodies, or split the faces only. For the Trim and Split Body cut types, select a fill type to generate watertight bodies." translation="Выберите тело-сетку, затем выберите и расположите секущую плоскость. Вырез может обрезать тело, разделить тело на несколько тел или разделить только грани. Для типов вырезов «Обрезка» и «Разделение тела» выберите тип заполнения для создания водонепроницаемых тел." />
+	<label commandName="lclzParaMeshPlaneCutTipsAndTricksDesc" devLabel="Adjust the Fill Type to either leave a mesh open or close the mesh body after you cut it. You can fill the voids that the cut plane leaves behind with either uniform or minimal mesh faces." translation="Отрегулируйте тип заливки, чтобы оставить сетку открытой или закрыть тело сетки после ее разрезания. Пустоты, которые оставляет после себя секущая плоскость, можно заполнить равномерными или минимальными гранями сетки." />
+	<label commandName="lclzParaMeshPlaneCutTipsAndTricksTips" devLabel="Use the Plane Cut command to slice a mesh body along a plane and either trim away one side of the body, split the mesh body into two separate bodies, or slice the mesh faces but leave the mesh body whole." translation="Используйте команду Plane Cut, чтобы разрезать тело сетки вдоль плоскости и либо обрезать одну сторону тела, либо разделить тело сетки на два отдельных тела, либо разрезать грани сетки, но оставить тело сетки целым." />
+	<label commandName="lclzParaMeshPlaneCutTipsAndTricksTitle" devLabel="Plane Cut Information" translation="Информация о плоском разрезе" />
+	<label commandName="lclzParaMeshPrepare" devLabel="Prepare" translation="Подготовьтесь" />
+	<label commandName="lclzParaMeshReduceDesc1" devLabel="Reduces the number of faces on a mesh body to minimize complexity." translation="Уменьшает количество граней на сетчатом теле, чтобы минимизировать сложность." />
+	<label commandName="lclzParaMeshReduceDesc2" devLabel="Select a mesh body or face groups, select a reduction target, then adjust the settings to reduce the number of mesh faces." translation="Выберите тело сетки или группы граней, выберите цель уменьшения, затем настройте параметры, чтобы уменьшить количество граней сетки." />
+	<label commandName="lclzParaMeshReduceTipsAndTricksDesc" devLabel="Use the Adaptive remesh type to preserve details. Use the Uniform remesh type to keep face sizes relatively even." translation="Используйте тип адаптивной сетки, чтобы сохранить детали. Используйте тип сетки «Равномерная», чтобы сохранить размеры лиц относительно одинаковыми." />
+	<label commandName="lclzParaMeshReduceTipsAndTricksTips" devLabel="Use the Tolerance reduction type to reduce complexity and improve computational performance while working with the mesh. The Tolerance reduction type merges faces while remaining within a maximum deviation from the original mesh shape." translation="Используйте тип уменьшения допуска, чтобы уменьшить сложность и повысить производительность вычислений при работе с сеткой. Тип уменьшения допуска объединяет грани, сохраняя при этом максимальное отклонение от исходной формы сетки." />
+	<label commandName="lclzParaMeshReduceTipsAndTricksTitle" devLabel="Reduce Information" translation="Сокращение информации" />
+	<label commandName="lclzParaMeshRemeshDesc1" devLabel="Refines or coarsens faces on a mesh body or face groups." translation="Уточняет или огрубляет грани на сетчатом теле или группах граней." />
+	<label commandName="lclzParaMeshRemeshDesc2" devLabel="Select a mesh body or face groups on a mesh body, then adjust the settings to regenerate the mesh faces." translation="Выберите тело-сетку или группы граней на теле-сетке, затем настройте параметры для регенерации граней сетки." />
+	<label commandName="lclzParaMeshRemeshTipsAndTricksTips" devLabel="Use the Adaptive remesh type to preserve details. Use the Uniform remesh type to keep face sizes relatively even." translation="Используйте тип адаптивной сетки, чтобы сохранить детали. Используйте тип сетки «Равномерная», чтобы сохранить размеры лиц относительно одинаковыми." />
+	<label commandName="lclzParaMeshRemeshTipsAndTricksTitle" devLabel="Remesh Information" translation="Перемешать информацию" />
+	<label commandName="lclzParaMeshRemoveDesc1" devLabel="Remove meshes" translation="Удалить сетки" />
+	<label commandName="lclzParaMeshRemoveDesc2" devLabel="Select the mesh bodies to be removed. For every mesh which is removed, a feature appears in the timeline. The removal can be, in contrast to delete, be undone and meshes can be restored parametrically." translation="Выберите тела сетки, которые необходимо удалить. Для каждой удаленной сетки на временной шкале появляется объект. Удаление, в отличие от удаления, может быть отменено, а сетки могут быть восстановлены параметрически." />
+	<label commandName="lclzParaMeshRepairDesc1" devLabel="Repairs a mesh body to prepare it for further design and manufacturing operations." translation="Ремонтирует сетчатое тело, чтобы подготовить его к дальнейшим операциям проектирования и изготовления." />
+	<label commandName="lclzParaMeshRepairDesc2" devLabel="Select a mesh body to repair, then select a repair type. For the Rebuild repair type, select a rebuild type, then adjust density and offset." translation="Выберите сетчатое тело для ремонта, затем выберите тип ремонта. Для типа восстановления «Восстановление» выберите тип восстановления, затем отрегулируйте плотность и смещение." />
+	<label commandName="lclzParaMeshRepairTipsAndTricksDesc" devLabel="Use the Repair command to fix errors in a mesh body to prepare it for further design and manufacturing operations. Errors may include holes in the mesh body or suboptimal arrangement, orientation, or intersection of triangles in the mesh body." translation="Используйте команду «Исправить», чтобы исправить ошибки в сетчатом теле и подготовить его к дальнейшим операциям проектирования и изготовления. Ошибки могут включать отверстия в теле сетки или неоптимальное расположение, ориентацию или пересечение треугольников в теле сетки." />
+	<label commandName="lclzParaMeshRepairTipsAndTricksTips" devLabel="Use the &lt;b&gt;Close Holes&lt;/b&gt; or &lt;b&gt;Stitch and Remove&lt;/b&gt; repair types for faster results and fewer changes to the mesh body. For more complex repairs, use the &lt;b&gt;Wrap&lt;/b&gt; or &lt;b&gt;Rebuild&lt;/b&gt; repair types, but keep in mind that these will take longer to compute and will make more significant changes to the mesh body." translation="Используйте типы ремонта &lt;b&gt; «Закрыть отверстия» &lt;/b&gt; или &lt;b&gt; «Сшить и удалить» &lt;/b&gt; для более быстрого получения результатов и меньшего количества изменений в теле сетки. Для более сложного ремонта используйте типы ремонта &lt;b&gt; Wrap &lt;/b&gt; или &lt;b&gt; Rebuild &lt;/b&gt;, но имейте в виду, что их расчет займет больше времени и приведет к более значительным изменениям в теле сетки." />
+	<label commandName="lclzParaMeshRepairTipsAndTricksTitle" devLabel="Repair Information" translation="Информация о ремонте" />
+	<label commandName="lclzParaMeshReverseNormalsDesc1" devLabel="Reverses the normal direction of selected faces on a mesh body." translation="Меняет направление нормали выбранных граней на сетчатом теле." />
+	<label commandName="lclzParaMeshReverseNormalsDesc2" devLabel="Select faces on a mesh body to reverse their normal direction." translation="Выберите грани на сетчатом теле, чтобы изменить их нормальное направление." />
+	<label commandName="lclzParaMeshReverseNormalsTipsAndTricksTips" devLabel="Some faces on imported mesh bodies may be oriented incorrectly, and the Reverse Normal command lets you orient those faces correctly in a targeted way." translation="Некоторые грани импортированных сетчатых тел могут быть ориентированы неправильно, а команда «Обратить нормаль» позволяет целенаправленно правильно сориентировать эти грани." />
+	<label commandName="lclzParaMeshReverseNormalsTipsAndTricksTitle" devLabel="Reverse Normal Information" translation="Обратная нормальная информация" />
+	<label commandName="lclzParaMeshScaleDesc1" devLabel="Scales mesh bodies from a reference point." translation="Масштабирует тела сетки от контрольной точки." />
+	<label commandName="lclzParaMeshScaleDesc2" devLabel="Select mesh bodies, select a reference point to scale from and a scale type, then specify the scale factor to scale the mesh bodies." translation="Выберите сетчатые тела, выберите опорную точку для масштабирования и тип масштабирования, затем укажите масштабный коэффициент для масштабирования сетчатых тел." />
+	<label commandName="lclzParaMeshScaleTipsAndTricksDesc" devLabel="Select multiple mesh bodies to scale them all at once from a common reference point." translation="Выберите несколько тел-сетей, чтобы масштабировать их все одновременно от общей контрольной точки." />
+	<label commandName="lclzParaMeshScaleTipsAndTricksTips" devLabel="Use the Nonuniform scale type to scale mesh bodies by a different scale factor along the X, Y, and Z axes." translation="Используйте тип масштаба Неравномерный для масштабирования сетчатых тел с использованием другого масштабного коэффициента по осям X, Y и Z." />
+	<label commandName="lclzParaMeshScaleTipsAndTricksTitle" devLabel="Scale Mesh Information" translation="Масштабировать информацию о сетке" />
+	<label commandName="lclzParaMeshSmoothBoundaryDesc1" devLabel="Smooths the boundary of a selection of a mesh body." translation="Сглаживает границу выделения сетчатого тела." />
+	<label commandName="lclzParaMeshSmoothBoundaryDesc2" devLabel="Select faces or face groups to smooth the boundary of a selection, improving mesh quality for further mesh operations. It can also be applied on boundary edges, improving mesh quality near open boundaries." translation="Выберите грани или группы граней, чтобы сгладить границу выделения и улучшить качество сетки для дальнейших операций с сеткой. Его также можно применять на граничных рёбрах, улучшая качество сетки вблизи открытых границ." />
+	<label commandName="lclzParaMeshSmoothBoundaryTipsAndTricksDesc" devLabel="Smooth Boundary optimizes the mesh topology near boundary edges without significantly changing the overall shape." translation="Smooth Boundary оптимизирует топологию сетки вблизи граничных рёбер без существенного изменения общей формы." />
+	<label commandName="lclzParaMeshSmoothBoundaryTipsAndTricksTips" devLabel="Use Smooth Boundary to improve mesh quality near open edges and boundary regions." translation="Используйте Smooth Boundary, чтобы улучшить качество сетки вблизи открытых рёбер и граничных областей." />
+	<label commandName="lclzParaMeshSmoothBoundaryTipsAndTricksTitle" devLabel="Smooth Boundary Information" translation="Информация о плавных границах" />
+	<label commandName="lclzParaMeshSmoothDesc1" devLabel="Smooths rough or creased regions on a mesh body." translation="Сглаживает шероховатые или складчатые участки на сетчатом теле." />
+	<label commandName="lclzParaMeshSmoothDesc2" devLabel="Select a mesh body or face groups, select a smoothing type, then adjust the smoothness and scale to smooth rough or creased regions." translation="Выберите тело сетки или группы граней, выберите тип сглаживания, затем отрегулируйте гладкость и масштаб, чтобы сгладить шероховатые или складчатые области." />
+	<label commandName="lclzParaMeshSmoothTipsAndTricksDesc" devLabel="Use the Smooth command to soften rough areas or sharp creases on a mesh body." translation="Используйте команду «Сглаживание», чтобы смягчить шероховатые участки или острые складки на теле-сетке." />
+	<label commandName="lclzParaMeshSmoothTipsAndTricksTips" devLabel="Specify Smoothness on a scale from 0-1.00, where 0 applies minimal smoothing effects to the mesh body and 1.00 applies maximum smoothing effects." translation="Укажите Smoothness по шкале от 0 до 1,00, где 0 применяет минимальные эффекты сглаживания к телу сетки, а 1,00 применяет максимальные эффекты сглаживания." />
+	<label commandName="lclzParaMeshSmoothTipsAndTricksTitle" devLabel="Smooth Information" translation="Плавная информация" />
+	<label commandName="lclzParaMeshTessellateDesc1" devLabel="Converts an existing solid or surface body into a mesh body." translation="Преобразует существующее твердое тело или тело поверхности в тело-сетку." />
+	<label commandName="lclzParaMeshTessellateDesc2" devLabel="Select the solid or surface body to tessellate, then adjust the mesh refinement settings to convert the body to a mesh body." translation="Выберите твердое тело или тело-поверхность для мозаики, затем настройте параметры уточнения сетки, чтобы преобразовать тело в тело-сетку." />
+	<label commandName="lclzParaMeshTessellateTipsAndTricksDesc" devLabel="Start with one of the Refinement presets, then customize the refinement settings to fine-tune the result before you complete the tessellation." translation="Начните с одного из предустановок уточнения, затем настройте параметры уточнения, чтобы уточнить результат, прежде чем завершить тесселяцию." />
+	<label commandName="lclzParaMeshTessellateTipsAndTricksTips" devLabel="Check the Preview setting to see what the new mesh body will look like as you adjust the Refinement Settings." translation="Проверьте настройку предварительного просмотра, чтобы увидеть, как будет выглядеть новое тело сетки после настройки параметров уточнения." />
+	<label commandName="lclzParaMeshTessellateTipsAndTricksTitle" devLabel="Tesselate Information" translation="Информация о мозаике" />
+	<label commandName="lclzParaMeshTextureDesc1" devLabel="Uses an image to add surface texture to a mesh body." translation="Использует изображение для добавления текстуры поверхности к телу-сетке." />
+	<label commandName="lclzParaMeshTextureDesc2" devLabel="Select faces, face groups, or a mesh body to add texture to and choose an image to use for the texture. Specify the extrude type and distance then adjust the image scale and placement." translation="Выберите грани, группы граней или тело-сетку, к которым нужно добавить текстуру, и выберите изображение, которое будет использоваться в качестве текстуры. Укажите тип и расстояние вытягивания, затем отрегулируйте масштаб и расположение изображения." />
+	<label commandName="lclzParaMeshTextureDesc3" devLabel="Optionally, repeat the texture in a grid pattern across the selected geometry." translation="При желании повторите текстуру в виде сетки по выбранной геометрии." />
+	<label commandName="lclzParaMeshTextureTipsAndTricksDesc" devLabel="Images with blended gradients create smoother textures while pure black-and-white images create textures with steep extrudes." translation="Изображения со смешанными градиентами создают более плавные текстуры, а чисто черно-белые изображения создают текстуры с крутым вытягиванием." />
+	<label commandName="lclzParaMeshTextureTipsAndTricksTips" devLabel="Black and White or grayscale images provide the most predictable results. Color images are converted to grayscale and the extrusion height depends on the shades of gray." translation="Черно-белые изображения или изображения в оттенках серого обеспечивают наиболее предсказуемые результаты. Цветные изображения преобразуются в оттенки серого, а высота выдавливания зависит от оттенков серого." />
+	<label commandName="lclzParaMeshTextureTipsAndTricksTitle" devLabel="Texture Extrude Information" translation="Информация о выдавливании текстуры" />
+	<label commandName="lclzParaMeshToQuadMeshDesc1" devLabel="Converts a mesh body or face groups with triangular faces to a mesh body or face groups with quad faces." translation="Преобразует тело-сетку или группы граней с треугольными гранями в тело-сетку или группы граней с четырехугольными гранями." />
+	<label commandName="lclzParaMeshToQuadMeshDesc2" devLabel="Select a mesh body or face groups, select an output type, then adjust the settings to convert from triangular to quad faces." translation="Выберите тело сетки или группы граней, выберите тип вывода, затем настройте параметры преобразования треугольных граней в четырехугольные." />
+	<label commandName="lclzSelectionPriorityCommands" devLabel="Selection Priority" translation="Приоритет выбора" />
+	<label commandName="lclzStopMeshBaseFeature" devLabel="Finish direct editing" translation="Завершить прямое редактирование" />
+	<label commandName="lclzVolumetric" devLabel="Volumetric" translation="Объемный" />
+	<label commandName="targetOrganicEdgeAccuracy" devLabel="By Accuracy" translation="По точности" />
+	<label commandName="targetOrganicEdgeAccuracyToolTip" devLabel="Creates a solid or surface body that matches the shape of the original mesh body more or less accurately, based on the resolution you select." translation="Создает твердое тело или тело-поверхность, которое более или менее точно соответствует форме исходного тела-сетки, в зависимости от выбранного разрешения." />
+	<label commandName="targetOrganicFaceNumber" devLabel="By Face Number" translation="По номеру грани" />
+	<label commandName="targetOrganicFaceNumberToolTip" devLabel="Creates solid or surface body with a specific number of faces." translation="Создает твердое тело или поверхностное тело с определенным количеством граней." />
+	<label commandName="tolerance" devLabel="Tolerance" translation="Толерантность" />
+	<label commandName="toleranceToolTip" devLabel="Specify the maximum percentage deviation of the reduced mesh from the original mesh shape." translation="Укажите максимальное процентное отклонение уменьшенной сетки от исходной формы сетки." />
+	<label commandName="triCount" devLabel="Face Count" translation="Количество лиц" />
+	<label commandName="triCountToolTip" devLabel="Reduces mesh to a specific number of faces." translation="Уменьшает сетку до определенного количества граней." />
+</Resource>

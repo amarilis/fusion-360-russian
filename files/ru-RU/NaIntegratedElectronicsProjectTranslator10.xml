@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="ElectronicsEmbeddedFilesFilterDescription" devLabel="EAGLE Schematic Files (*.sch);;EAGLE Board Files (*.brd);;ELECTRONICS Schematic Files (*.fsch);;ELECTRONICS Board Files (*.fbrd);;Autodesk Fusion Archive Files (Electronics 3d PCB) (*.f3d)" translation="Файлы схем EAGLE (*.sch);;Файлы плат EAGLE (*.brd);;Файлы схем ELECTRONICS (*.fsch);;Файлы плат ELECTRONICS (*.fbrd);;Архивные файлы Autodesk Fusion (плата Electronics 3d) (*.f3d)" />
+</Resource>

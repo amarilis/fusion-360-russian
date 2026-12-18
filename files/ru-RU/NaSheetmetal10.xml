@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="NON_SM_ENTITIES_FOUND" devLabel="Failed to identify sheet metal faces for some edges. Ensure the body is a valid sheet metal body that keeps opposite faces separate." translation="Не удалось идентифицировать грани листового металла для некоторых кромок. Убедитесь, что тело представляет собой допустимое тело из листового металла, в котором противоположные грани разделены." />
+	<label commandName="NoStationaryEntity" devLabel="Invalid Stationary Reference for Unfolding." translation="Неверная стационарная привязка для развертки." />
+	<label commandName="RefoldComputeError" devLabel="Failed to get Entity History." translation="Не удалось получить историю объектов." />
+	<label commandName="SM_BEND_BAD_BIAS_POINT" devLabel="Can't generate Join by bend.
+The body geometry has changed and no longer supports this bend.
+Review the body shape and bend parameters." translation="Невозможно создать соединение с помощью изгиба.
+Геометрия кузова изменилась и больше не поддерживает этот изгиб.
+Просмотрите форму тела и параметры изгиба." />
+	<label commandName="SM_BEND_GEOMETRY_ELIMINATES_PLATE" devLabel="Can't generate Join by bend.
+The bend removes one of the sheet metal bodies.
+Reduce the bend radius, the angle between the flanges, or change the flange position." translation="Невозможно создать соединение с помощью изгиба.
+При изгибе удаляется одно из тел из листового металла.
+Уменьшите радиус изгиба, угол между фланцами или измените положение фланца." />
+	<label commandName="SM_BEND_JUNCTION_INTERSECTION_FAILED" devLabel="Can't generate Join by bend.
+The selected sheet metal bodies do not define a clear bend path between them.
+Adjust the position or orientation of the bodies." translation="Невозможно создать соединение с помощью изгиба.
+Выбранные тела из листового металла не определяют четкую траекторию сгиба между ними.
+Отрегулируйте положение или ориентацию тел." />
+	<label commandName="SM_BEND_SAME_BODY" devLabel="Can't generate Join by bend.
+The selected edges belong to the same body.
+Edit Join by bend and select an edge on a different sheet metal body." translation="Невозможно создать соединение с помощью изгиба.
+Выбранные ребра принадлежат одному телу.
+Редактировать Соединение по сгибу и выбрать кромку на другом теле из листового металла." />
+	<label commandName="SM_CHAMFER_BEND_INTERFERENCE" devLabel="Can't generate Chamfer.
+The chamfer extends onto a bend and can't be created in the folded state.
+Reduce the chamfer distance, or use Unfold, create the chamfer, then click Refold." translation="Невозможно создать фаску.
+Фаска выходит на сгиб и не может быть создана в сложенном состоянии.
+Уменьшите расстояние фаски или используйте «Развернуть», создайте фаску, затем нажмите «Повторно сложить»." />
+	<label commandName="SM_COMPUTE_FLANGE_PROFILE" devLabel="Failed to compute the Flange profile." translation="Не удалось вычислить профиль фланца." />
+	<label commandName="SM_CORNER_CANNOT_EXTEND_BEND" devLabel="Can't generate Corner Closure.
+The bend transition has been altered.
+Edit the bend or corner settings and restore a proper transition." translation="Невозможно создать закрытие угла.
+Изменен изгибный переход.
+Отредактируйте настройки изгиба или угла и восстановите правильный переход." />
+	<label commandName="SM_CORNER_DISCONNECTED_FACES" devLabel="Can't generate Corner Closure.
+The selected flanges aren't part of the same component." translation="Невозможно создать закрытие угла.
+Выбранные фланцы не являются частью одного и того же компонента." />
+	<label commandName="SM_CORNER_EDGES_DONT_MEET" devLabel="Can't generate Corner Closure.
+Flange edges don't meet at the corner.
+Adjust flange angles or positions." translation="Невозможно создать закрытие угла.
+Рёбра фланцев не сходятся в углах.
+Отрегулируйте углы или положения фланцев." />
+	<label commandName="SM_CORNER_FLAT_LENGTH_ERROR" devLabel="Can't generate Corner Closure.
+Flange edges don't form a corner.
+Enter a smaller angle value." translation="Невозможно создать закрытие угла.
+Рёбра фланцев не образуют угол.
+Введите меньшее значение угла." />
+	<label commandName="SM_CORNER_GENERIC_ERROR" devLabel="The calculation of the corner has failed." translation="Расчет угла не удался." />
+	<label commandName="SM_CORNER_INVALID_INPUT" devLabel="Can't generate Corner Closure.
+Input values create improper geometry.
+Check that all required values are entered, or try smaller values." translation="Невозможно создать закрытие угла.
+Входные значения создают неправильную геометрию.
+Убедитесь, что введены все необходимые значения, или попробуйте меньшие значения." />
+	<label commandName="SM_CORNER_INVALID_RELIEF_GEOMETRY" devLabel="Can't generate Corner Closure.
+Input values create improper geometry.
+Adjust relief type, size, and position." translation="Невозможно создать закрытие угла.
+Входные значения создают неправильную геометрию.
+Настройте тип, размер и положение рельефа." />
+	<label commandName="SM_CORNER_INVALID_WIRE" devLabel="Can't generate Corner Closure.
+Input values create improper geometry.
+Adjust relief type, size, and position." translation="Невозможно создать закрытие угла.
+Входные значения создают неправильную геометрию.
+Настройте тип, размер и положение рельефа." />
+	<label commandName="SM_CORNER_MISSING_FACE" devLabel="Can't generate Corner Closure.
+Required faces or edges are missing." translation="Невозможно создать закрытие угла.
+Отсутствуют необходимые грани или ребра." />
+	<label commandName="SM_CORNER_MISSING_FLANGE" devLabel="Can't generate Corner Closure.
+A required flange or bend is missing." translation="Невозможно создать закрытие угла.
+Отсутствует необходимый фланец или изгиб." />
+	<label commandName="SM_CORNER_NO_JUNCTION" devLabel="Can't generate Corner Closure.
+The geometry is inconsistent and can't be repaired.
+Try editing the related features or contact Autodesk Support." translation="Невозможно создать закрытие угла.
+Геометрия нестабильна и не подлежит восстановлению.
+Попробуйте отредактировать соответствующие функции или обратитесь в службу поддержки Autodesk." />
+	<label commandName="SM_CORNER_UNSUPPORTED_SURFACE" devLabel="Can't generate Corner Closure.
+The geometry has been altered and is no longer supported.
+Corner Closure requires planar plates and cylindrical bend faces." translation="Невозможно создать закрытие угла.
+Геометрия была изменена и больше не поддерживается.
+Для углового закрытия требуются плоские пластины и цилиндрические поверхности изгиба." />
+	<label commandName="SM_CORNER_VALIDATION_ERROR" devLabel="Can't generate Corner Closure.
+Input values create improper geometry. Adjust relief type, size, and position." translation="Невозможно создать закрытие угла.
+Входные значения создают неправильную геометрию. Настройте тип, размер и положение рельефа." />
+	<label commandName="SM_FILLET_BEND_INTERFERENCE" devLabel="Can't generate Fillet.
+The fillet extends onto a bend and can't be created in the folded state.
+Reduce the fillet radius, or use Unfold, create the fillet, then click Refold." translation="Невозможно создать Филле.
+Скругление расширяется на изгиб и не может быть создано в сложенном состоянии.
+Уменьшите радиус скругления или используйте «Развернуть», создайте скругление, затем нажмите «Перевернуть»." />
+	<label commandName="SM_FILLET_JUNCTION_FAILED" devLabel="Can't create the Sheet Metal fillet near a bend.
+Reduce the fillet radius, or move the fillet edge away from the bend, then try again." translation="Невозможно создать скругление листового металла рядом с изгибом.
+Уменьшите радиус скругления или отодвиньте ребро скругления от сгиба, а затем повторите попытку." />
+	<label commandName="SM_FLANGE_ANGLE_INVALID" devLabel="Can't create Flange because of a problem with the bend angle. Adjust parameters, then try again." translation="Невозможно создать фланец из-за проблемы с углом изгиба. Настройте параметры и повторите попытку." />
+	<label commandName="SM_FLANGE_ANGLE_TOO_SMALL" devLabel="Can't create Flange. Bend angle is too small. Adjust parameters, then try again." translation="Не могу создать фланец. Угол изгиба слишком мал. Настройте параметры и повторите попытку." />
+	<label commandName="SM_FLANGE_CFLANGE_BEND_FAILED" devLabel="One or more parameters are invalid. Try increasing flange height." translation="Один или несколько параметров недействительны. Попробуйте увеличить высоту фланца." />
+	<label commandName="SM_FLANGE_INTERSECTION_DETECTED" devLabel="The flange is intersecting the body. Creating this flange will probably result in the body being unable to unfold or flatten." translation="Фланец пересекает корпус. Создание этого фланца, вероятно, приведет к тому, что тело не сможет развернуться или сплющиться." />
+	<label commandName="SM_FLANGE_INVALID_CONDITIONS" devLabel="Can't create Flange. Check the body and bend parameters, then try again." translation="Не могу создать фланец. Проверьте параметры тела и изгиба, затем повторите попытку." />
+	<label commandName="SM_FLANGE_RELIEF_INVALID" devLabel="Can't generate Flange.
+Input values create improper geometry. Adjust relief type, size, and position." translation="Невозможно создать фланец.
+Входные значения создают неправильную геометрию. Настройте тип, размер и положение рельефа." />
+	<label commandName="SM_GENERIC_FAILURE" devLabel="Can't complete Sheet Metal operation due to an internal error. Check the body and bend parameters, then try again." translation="Невозможно завершить операцию с листовым металлом из-за внутренней ошибки. Проверьте параметры тела и изгиба, затем повторите попытку." />
+	<label commandName="SM_HEM_DOUBLE_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the length, gap, or setback." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте длину, зазор или отступ." />
+	<label commandName="SM_HEM_FLAT_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the length." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте длину." />
+	<label commandName="SM_HEM_OPEN_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the length or gap." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте длину или зазор." />
+	<label commandName="SM_HEM_ROLLED_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the radius or angle." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте радиус или угол." />
+	<label commandName="SM_HEM_ROPE_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the length, gap, or radius." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте длину, зазор или радиус." />
+	<label commandName="SM_HEM_TEARDROP_INVALID_INPUTS" devLabel="Can't generate the Hem.
+The input values create improper geometry.
+Adjust the length, gap, or radius." translation="Не могу создать Hem.
+Входные значения создают неправильную геометрию.
+Отрегулируйте длину, зазор или радиус." />
+	<label commandName="SM_JOG_ANGLE_ZERO" devLabel="Can't generate Jog.
+Angle must be non-zero.
+Enter a non-zero angle value." translation="Не могу создать Jog.
+Угол должен быть ненулевым.
+Введите ненулевое значение угла." />
+	<label commandName="SM_JOG_OFFSET_ZERO" devLabel="Can't generate Jog.
+Offset distance must be non-zero.
+Enter a non-zero offset distance value." translation="Не могу создать Jog.
+Расстояние смещения не должно быть нулевым.
+Введите ненулевое значение расстояния смещения." />
+	<label commandName="SM_JOG_SKETCH_LINE_NOT_ON_FACE" devLabel="Can't generate Jog.
+The selected sketch line is not on the selected face.
+Select a line that lies on the target sheet metal face." translation="Не могу создать Jog.
+Выбранная линия эскиза не находится на выбранной грани.
+Выберите линию, которая лежит на целевой грани листового металла." />
+	<label commandName="SM_JOG_SKETCH_LINE_PARALLEL_TO_NORMAL" devLabel="Can't generate Jog.
+The selected sketch line direction is invalid for this face.
+Pick a different line or face orientation." translation="Не могу создать Jog.
+Выбранное направление линии эскиза недопустимо для этой грани.
+Выберите другую линию или ориентацию грани." />
+	<label commandName="SM_JOG_SPLIT_FAILED" devLabel="Can't generate Jog.
+Failed to split the sheet metal faces for the jog.
+Adjust sketch line placement and jog parameters." translation="Не могу создать Jog.
+Не удалось разделить грани листового металла для излома.
+Отрегулируйте расположение линий эскиза и параметры перемещения." />
+	<label commandName="SM_JOG_THICKEN_FAILED" devLabel="Can't generate Jog.
+Failed to create jog offset geometry.
+Reduce jog offset/radius or adjust nearby geometry." translation="Не могу создать Jog.
+Не удалось создать геометрию смещения излома.
+Уменьшите смещение/радиус шага или отрегулируйте близлежащую геометрию." />
+	<label commandName="SM_JOG_THICKNESS_UNRESOLVED" devLabel="Can't generate Jog.
+Sheet metal thickness could not be resolved.
+Verify the body is valid sheet metal with consistent thickness." translation="Не могу создать Jog.
+Толщину листового металла определить не удалось.
+Убедитесь, что корпус изготовлен из листового металла одинаковой толщины." />
+	<label commandName="SM_MODELING_ERROR" devLabel="Can't complete Sheet Metal operation due to a model error. Check the body, then try again." translation="Невозможно завершить операцию с листовым металлом из-за ошибки модели. Проверьте тело и повторите попытку." />
+	<label commandName="SM_MODELING_EXCEPTION" devLabel="Can't complete Sheet Metal operation due to a model error. Check the body, then try again." translation="Невозможно завершить операцию с листовым металлом из-за ошибки модели. Проверьте тело и повторите попытку." />
+	<label commandName="SM_NO_VALID_EDGE" devLabel="Can't create Flange. Could not find valid edge. Check the body, then try again." translation="Не могу создать фланец. Не удалось найти допустимое преимущество. Проверьте тело и повторите попытку." />
+	<label commandName="SM_SWEEP_RELATED" devLabel="Can't complete Sheet Metal operation due to an internal error. Check the body and bend parameters, then try again." translation="Невозможно завершить операцию с листовым металлом из-за внутренней ошибки. Проверьте параметры тела и изгиба, затем повторите попытку." />
+	<label commandName="SM_TRIM_EXTEND_FAILED" devLabel="Cannot create flange because the angle is too sharp.
+Adjust the Angle value to create a bend that is less extreme." translation="Невозможно создать фланец, поскольку угол слишком острый.
+Отрегулируйте значение угла, чтобы создать менее резкий изгиб." />
+	<label commandName="SM_UNDEFINED_ERROR" devLabel="Undefined Sheet Metal Error." translation="Неопределенная ошибка листового металла." />
+	<label commandName="SM_UNFOLDER_RELATED" devLabel="Can't successfully process relief geometry. Check the body and parameters, then try again." translation="Невозможно успешно обработать геометрию рельефа. Проверьте тело и параметры, затем повторите попытку." />
+	<label commandName="SM_UNFOLD_NON_MANIFOLD_EDGE" devLabel="Can't unfold. Part is not a valid Sheet Metal body. Ensure thickness is uniform. Ensure flanges do not self-intersect the body. Remove tear relief corners." translation="Не могу развернуться. Деталь не является допустимым телом из листового металла. Следите за тем, чтобы толщина была одинаковой. Убедитесь, что фланцы не пересекают корпус самостоятельно. Удалите выступающие углы." />
+	<label commandName="SM_UNFOLD_RELATED1" devLabel="Can't complete Sheet Metal operation due to a model error. Check the body, then try again." translation="Невозможно завершить операцию с листовым металлом из-за ошибки модели. Проверьте тело и повторите попытку." />
+	<label commandName="SM_UNFOLD_RELATED2" devLabel="Can't complete Sheet Metal operation because of a problem with thickness. Adjust parameters, then try again." translation="Невозможно завершить операцию с листовым металлом из-за проблемы с толщиной. Настройте параметры и повторите попытку." />
+	<label commandName="SM_UNFOLD_RELATED3" devLabel="Can't complete Sheet Metal operation due to an internal error. Check the body and bend parameters, then try again." translation="Невозможно завершить операцию с листовым металлом из-за внутренней ошибки. Проверьте параметры тела и изгиба, затем повторите попытку." />
+	<label commandName="SM_USER_INTERRUPT" devLabel="Sheet Metal operation was interrupted before it could be completed. Try again later." translation="Операция листового металла была прервана до ее завершения. Повторите попытку позже." />
+	<label commandName="SM_WIDTH_EXTENTS_INVALID" devLabel="Canât generate flange or hem.
+Width extents intersect or create unattached geometry. Adjust offset or distance values." translation="Невозможно создать кромку или кромку.
+Экстенты ширины пересекаются или создают неприсоединенную геометрию. Отрегулируйте значения смещения или расстояния." />
+</Resource>

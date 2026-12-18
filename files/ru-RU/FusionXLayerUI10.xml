@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="TimelineBuilderGeometry" devLabel="Select body" translation="Выберите тело" />
+	<label commandName="TimelineBuilderGeometryToolTip" devLabel="Select a body to generate timeline for." translation="Выберите тело, для которого нужно создать временную шкалу." />
+</Resource>

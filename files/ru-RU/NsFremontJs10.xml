@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="FremontJsNotification::connectionFailure::message" devLabel="Some services are unavailable." translation="Некоторые услуги недоступны." />
+	<label commandName="FremontJsNotification::connectionFailure::title" devLabel="Connection Failure" translation="Ошибка подключения" />
+	<label commandName="FremontJsNotification::general::message" devLabel="Some services are unavailable." translation="Некоторые услуги недоступны." />
+	<label commandName="FremontJsNotification::general::title" devLabel="Connection Error" translation="Ошибка подключения" />
+	<label commandName="FremontJsNotification::healthMonitorMissing::message" devLabel="Some services are unsupervised." translation="Некоторые услуги не контролируются." />
+	<label commandName="FremontJsNotification::healthMonitorMissing::title" devLabel="Risky Connection" translation="Рискованное соединение" />
+	<label commandName="FremontJsNotification::uninitialized::message" devLabel="Some services are unavailable." translation="Некоторые услуги недоступны." />
+	<label commandName="FremontJsNotification::uninitialized::title" devLabel="Connection uninitialized" translation="Соединение не инициализировано" />
+</Resource>

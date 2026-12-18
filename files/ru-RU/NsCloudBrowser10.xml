@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="ActiveDocumentsCacheDownloadFailed" devLabel="Failed to download active documents list for the user." translation="Не удалось загрузить список активных документов для пользователя." />
+	<label commandName="ActiveDocumentsCacheRefreshDidNothing" devLabel="No data was refreshed from WIPDM" translation="Никакие данные не были обновлены из WIPDM" />
+	<label commandName="ActiveDocumentsWFCapcityLimitsNotInUse" devLabel="Error: capacity limit information is not available because it isn't in use." translation="Ошибка: информация об ограничении емкости недоступна, поскольку она не используется." />
+	<label commandName="BeginEIPBlockedDueToCTX" devLabel="Edit In Place unavailable 
+Design is located in another team." translation="Редактирование на месте недоступно 
+Дизайн находится в другой команде." />
+	<label commandName="BeginEIPBlockedDueToCTXMoreDetails" devLabel="Edit In Place unavailable 
+Design is located in another team: %1% 
+%2%" translation="Редактирование на месте недоступно 
+Дизайн находится в другой команде: %1%.  
+ %2%" />
+	<label commandName="BlockedWorkflow" devLabel="We cannot perform this operation." translation="Мы не можем выполнить эту операцию." />
+	<label commandName="BlockedWorkflowText" devLabel="This project is undergoing some updates. Check back in a few minutes." translation="Этот проект претерпевает некоторые обновления. Повторите попытку через несколько минут." />
+	<label commandName="BlockedWorkflowTitle" devLabel="We cannot perform this operation." translation="Мы не можем выполнить эту операцию." />
+	<label commandName="Caching temporarily unavailable" devLabel="Caching temporarily unavailable, please try again in a few minutes." translation="Кэширование временно недоступно. Повторите попытку через несколько минут." />
+	<label commandName="CbuBraBranchNotFound" devLabel="Branch could not be found." translation="Филиал не найден." />
+	<label commandName="CbuBraCreateBranch" devLabel="Unable to create Branch for project folder." translation="Невозможно создать ветку для папки проекта." />
+	<label commandName="CbuBraErrorCompare" devLabel="An error occurred comparing two branches." translation="Произошла ошибка при сравнении двух ветвей." />
+	<label commandName="CbuBraErrorMilestone" devLabel="An error occurred getting changes in Milestone." translation="Произошла ошибка при получении изменений в Milestone." />
+	<label commandName="CbuBraErrorMilestone_ccy" devLabel="An error occurred getting changes in Version." translation="Произошла ошибка при получении изменений в версии." />
+	<label commandName="CbuBraErrorOccured" devLabel="An error occured while merging two Branches." translation="Произошла ошибка при объединении двух ветвей." />
+	<label commandName="CbuBraGettingMilestones" devLabel="An error occurred getting Milestones." translation="Произошла ошибка при получении Milestone." />
+	<label commandName="CbuBraGettingMilestones_ccy" devLabel="An error occurred getting Versions." translation="Произошла ошибка при получении версий." />
+	<label commandName="CbuBraMaster" devLabel="Unable to create default master for project folder." translation="Невозможно создать мастер по умолчанию для папки проекта." />
+	<label commandName="CbuBraMergeNoChange" devLabel="This merge would result in no changes to the target Branch." translation="Это слияние не приведет к каким-либо изменениям в целевой ветке." />
+	<label commandName="CbuBraMergeStaticFile" devLabel="Merging update on Static Files is not supported." translation="Объединение обновлений в статических файлах не поддерживается." />
+	<label commandName="CbuBraMergeUpdateFolder" devLabel="Merging update on Folder is not supported." translation="Объединение обновлений в папке не поддерживается." />
+	<label commandName="CbuBraMilestoneNotApplicable" devLabel="Milestone is not applicable to Branch." translation="Milestone не применим к филиалу." />
+	<label commandName="CbuBraMilestoneNotApplicable_ccy" devLabel="Version is not applicable to Branch." translation="Версия не применима к Branch." />
+	<label commandName="CbuBraMilestoneNotFound" devLabel="Branch Milestone not found." translation="Ветка Milestone не найдена." />
+	<label commandName="CbuBraMilestoneNotFound_ccy" devLabel="Branch Version not found." translation="Версия ветки не найдена." />
+	<label commandName="CbuBraRootNotFound" devLabel="Root Project Folder could not be found." translation="Не удалось найти корневую папку проекта." />
+	<label commandName="CbuBraUnresChanges" devLabel="There are unresolved changes between the two Branches that prevent merging." translation="Между двумя ветвями существуют неразрешенные изменения, которые препятствуют слиянию." />
+	<label commandName="CbuBraUserMilestone" devLabel="Only USER milestones can be used for branch creation." translation="Для создания веток можно использовать только вехи USER." />
+	<label commandName="CbuBraUserMilestone_ccy" devLabel="Only USER versions can be used for branch creation." translation="Для создания ветки можно использовать только версии USER." />
+	<label commandName="CbuConAddFailed" devLabel="Add Folder operation failed." translation="Операция добавления папки не удалась." />
+	<label commandName="CbuConDeleteFailed" devLabel="Delete Folder operation failed." translation="Операция удаления папки не удалась." />
+	<label commandName="CbuConErrorReading" devLabel="Error reading Folder data." translation="Ошибка чтения данных папки." />
+	<label commandName="CbuConGetFolderFailed" devLabel="Get Folder operation failed." translation="Операция получения папки не удалась." />
+	<label commandName="CbuConInvalidChar" devLabel="Invalid characters in folder name." translation="Недопустимые символы в имени папки." />
+	<label commandName="CbuConMoveFailed" devLabel="The move operation failed." translation="Операция перемещения не удалась." />
+	<label commandName="CbuConNameLength" devLabel="Folder name must be 255 characters or less." translation="Имя папки должно содержать не более 255 символов." />
+	<label commandName="CbuConSameName" devLabel="Another object with the same name already exists in this container." translation="В этом контейнере уже существует другой объект с таким именем." />
+	<label commandName="CbuConUpdatefailed" devLabel="Update Folder operation failed." translation="Операция обновления папки не удалась." />
+	<label commandName="CbuContentNotAvailable" devLabel="There is no content available for this item." translation="Для этого элемента нет доступного контента." />
+	<label commandName="CbuFileAccessDenied" devLabel="Access denied to the file in the filestore system." translation="Доступ к файлу в системе хранилища файлов запрещен." />
+	<label commandName="CbuFileIllegalOper" devLabel="An illegal operation was attempted for a given storage type." translation="Для данного типа хранилища была предпринята попытка недопустимой операции." />
+	<label commandName="CbuFileLengthMax" devLabel="File name must be 255 characters or less." translation="Имя файла должно содержать не более 255 символов." />
+	<label commandName="CbuFileLengthMin" devLabel="File name must be at least 3 characters." translation="Имя файла должно быть не менее 3 символов." />
+	<label commandName="CbuFileMultiple" devLabel="Multiple file sources found on a single node." translation="На одном узле обнаружено несколько источников файлов." />
+	<label commandName="CbuFileNotFound" devLabel="The file is not found in the filestore system." translation="Файл не найден в системе хранилища файлов." />
+	<label commandName="CbuFolContent" devLabel="Could not find specified content of the folder." translation="Не удалось найти указанное содержимое папки." />
+	<label commandName="CbuFolManyValues" devLabel="Too many values in folder." translation="Слишком много значений в папке." />
+	<label commandName="CbuFolNotFound" devLabel="Folder not found." translation="Папка не найдена." />
+	<label commandName="CbuFolUniquename" devLabel="Objects within a folder must be uniquely named." translation="Объекты в папке должны иметь уникальные имена." />
+	<label commandName="CbuGenFormatNumber" devLabel="Number is not in the proper format." translation="Число имеет неправильный формат." />
+	<label commandName="CbuGenObjectHasRel" devLabel="The object being acted on has relationships." translation="Объект, над которым осуществляется действие, имеет отношения." />
+	<label commandName="CbuGenOperationFailed" devLabel="The operation failed." translation="Операция провалилась." />
+	<label commandName="CbuGenOperationTimedOut" devLabel="The operation timed out." translation="Время операции истекло." />
+	<label commandName="CbuGenSorryTheOperation" devLabel="Sorry. The operation you requested couldn't be performed." translation="Извините. Запрошенную вами операцию не удалось выполнить." />
+	<label commandName="CbuGenTheOperation" devLabel="The operation you requested couldn't be performed." translation="Запрошенную вами операцию не удалось выполнить." />
+	<label commandName="CbuGenTitleLength" devLabel="Title must be 4096 characters or less." translation="Название должно содержать не более 4096 символов." />
+	<label commandName="CbuGenValueTooLarge" devLabel="The supplied value is too large." translation="Указанное значение слишком велико." />
+	<label commandName="CbuGeneralOrModifiedTarget" devLabel="An unexpected error occurred while performing merge. The target branch might have been changed - in this case, try to merge again later. In other cases, please contact us via the Fusion forum." translation="При выполнении слияния произошла непредвиденная ошибка. Возможно, целевая ветка была изменена — в этом случае попробуйте выполнить слияние позже. В других случаях, пожалуйста, свяжитесь с нами через форум Fusion." />
+	<label commandName="CbuInvalidItemData" devLabel="Data for this item are invalid." translation="Данные для этого товара недействительны." />
+	<label commandName="CbuInvitationFailed" devLabel="Invitations failed for some emails.." translation="Не удалось отправить приглашения на некоторые электронные письма." />
+	<label commandName="CbuInvitationsFailed" devLabel="Invitations failed." translation="Приглашения не увенчались успехом." />
+	<label commandName="CbuInvitationsFailedForSome" devLabel="Invitation failed." translation="Приглашение не удалось." />
+	<label commandName="CbuJobReturnsInvalidResponse" devLabel="Job returns invalid response." translation="Задание возвращает неверный ответ." />
+	<label commandName="CbuLoginUserNameNotEnabled" devLabel="Invitation failed." translation="Приглашение не удалось." />
+	<label commandName="CbuMergeabortByAnotherOperation" devLabel="Merge was aborted because &lt;b&gt;%2%&lt;/b&gt; branch has been changed during the operation. Please try again in a moment." translation="Слияние было прервано, поскольку в ходе операции была изменена ветвь &lt;b&gt; %2% &lt;/b&gt;. Пожалуйста, повторите попытку через минуту." />
+	<label commandName="CbuMergeabortByAnotherOperation2" devLabel="Merge was aborted because &lt;b&gt;%1%&lt;/b&gt; branch has been changed during the operation. Please try again in a moment." translation="Слияние было прервано, поскольку в ходе операции была изменена ветвь &lt;b&gt; %1% &lt;/b&gt;. Пожалуйста, повторите попытку через минуту." />
+	<label commandName="CbuMessageConflictResolution" devLabel="The state of the files which you are trying to merge to &lt;b&gt;%2%&lt;/b&gt; branch has been changed. Please check the updated file states and try to merge them to &lt;b&gt;%2%&lt;/b&gt; again." translation="Состояние файлов, которые вы пытаетесь объединить с веткой &lt;b&gt; %2% &lt;/b&gt;, было изменено. Пожалуйста, проверьте обновленные состояния файлов и попробуйте снова объединить их с &lt;b&gt;, %2%, &lt;/b&gt;." />
+	<label commandName="CbuMessageErrorAddVersion" devLabel="Other merge to the &lt;b&gt;%2%&lt;/b&gt; branch is currently in progress. Please try again in a moment." translation="Другое слияние с веткой &lt;b&gt; %2% &lt;/b&gt; в настоящее время находится в стадии разработки. Пожалуйста, повторите попытку через минуту." />
+	<label commandName="CbuMessageIgnoreTipVersion" devLabel="Versions of files on &lt;b&gt;%1%&lt;/b&gt; branch which have relation to each other must be merged together." translation="Версии файлов в ветке &lt;b&gt; %1% &lt;/b&gt;, имеющие отношение друг к другу, должны быть объединены вместе." />
+	<label commandName="CbuMessageServerError" devLabel="Sorry. The operation you requested couldn't be performed." translation="Извините. Запрошенную вами операцию не удалось выполнить." />
+	<label commandName="CbuNoAvailableProject" devLabel="No available project." translation="Нет доступного проекта." />
+	<label commandName="CbuProjectMoveProblem" devLabel="We're unable to move your project." translation="Мы не можем переместить ваш проект." />
+	<label commandName="CbuProjectSynchronizeProblem" devLabel="We're unable to synchronize your projects." translation="Мы не можем синхронизировать ваши проекты." />
+	<label commandName="CbuProjectUnableToGetJobStatus" devLabel="We're unable to get job status." translation="Мы не можем получить статус работы." />
+	<label commandName="CbuReadAccessDenied" devLabel="Read access denied." translation="Доступ на чтение запрещен." />
+	<label commandName="CbuRelAddFailed" devLabel="Add Relationship operation failed." translation="Не удалось выполнить операцию добавления связи." />
+	<label commandName="CbuRelDelFailed" devLabel="Delete Relationship operation failed." translation="Операция удаления связи не удалась." />
+	<label commandName="CbuRelExists" devLabel="Relationship already exists." translation="Отношения уже существуют." />
+	<label commandName="CbuRelGetFailed" devLabel="Get Relationship operation failed." translation="Операция получения отношений не удалась." />
+	<label commandName="CbuRelNoExist" devLabel="Relationship does not exist." translation="Отношения не существуют." />
+	<label commandName="CbuRelUpdateFailed" devLabel="Update Relationship operation failed." translation="Операция обновления отношений не удалась." />
+	<label commandName="CbuSecAccessDenied" devLabel="Access denied." translation="Доступ запрещен." />
+	<label commandName="CbuSecDeleteDenied" devLabel="Delete access denied." translation="Доступ к удалению запрещен." />
+	<label commandName="CbuSecError" devLabel="Security error." translation="Ошибка безопасности." />
+	<label commandName="CbuSecGetPolicyFailed" devLabel="Get Policy operation failed." translation="Не удалось выполнить операцию получения политики." />
+	<label commandName="CbuSecReadDenied" devLabel="Read access denied." translation="Доступ на чтение запрещен." />
+	<label commandName="CbuSecWriteDenied" devLabel="Write access denied." translation="Доступ на запись запрещен." />
+	<label commandName="CbuUnknownError" devLabel="Unknown error." translation="Неизвестная ошибка." />
+	<label commandName="CbuUsageLimitsExceeded" devLabel="Usage limits exceeded." translation="Превышен лимит использования." />
+	<label commandName="CbuVerAddFailed" devLabel="Add Version operation failed." translation="Не удалось выполнить операцию добавления версии." />
+	<label commandName="CbuVerAddFailed_ccy" devLabel="Add Change operation failed." translation="Не удалось выполнить операцию добавления изменения." />
+	<label commandName="CbuVerDelFailed" devLabel="Delete Version operation failed." translation="Операция удаления версии не удалась." />
+	<label commandName="CbuVerDelFailed_ccy" devLabel="Delete Change operation failed." translation="Операция удаления и изменения не удалась." />
+	<label commandName="CbuVerPromoteFailed" devLabel="Promote version operation failed." translation="Не удалось выполнить операцию повышения версии." />
+	<label commandName="CbuVerPromoteFailed_ccy" devLabel="Promote change operation failed." translation="Не удалось выполнить операцию по продвижению изменений." />
+	<label commandName="CbuVerUpdateFailed" devLabel="Update Version operation failed." translation="Операция обновления версии не удалась." />
+	<label commandName="CbuVerUpdateFailed_ccy" devLabel="Update Change operation failed." translation="Операция обновления и изменения не удалась." />
+	<label commandName="Cbu_ABUS_CONNECTION_FAILURE" devLabel="Failed to connect to WIP ABus adapter. Please check the configuration." translation="Не удалось подключиться к адаптеру WIP ABus. Пожалуйста, проверьте конфигурацию." />
+	<label commandName="Cbu_AGGREGATE_DEFAULT_SUPPRESSED" devLabel="DEFAULTS operation cannot be suppressed." translation="Операцию DEFAULTS нельзя подавить." />
+	<label commandName="Cbu_AGGREGATE_DELETE_FAILURE" devLabel="Failure deleting aggregate operations." translation="Ошибка удаления агрегатных операций." />
+	<label commandName="Cbu_AGGREGATE_INVALID_OPERATION" devLabel="Operation is invalid." translation="Операция недействительна." />
+	<label commandName="Cbu_AGGREGATE_MANAGER_NULL" devLabel="Aggregate service passed in null aggregate manager as argument." translation="Агрегатная служба передается в нулевой агрегатный менеджер в качестве аргумента." />
+	<label commandName="Cbu_AGGREGATE_NOTIFY_REQUIRES_COMMIT" devLabel="The NOTIFY operation requires a commit." translation="Операция NOTIFY требует фиксации." />
+	<label commandName="Cbu_AGGREGATE_NULL_CALLBACK" devLabel="Aggregate callback handler cannot be null." translation="Обработчик совокупного обратного вызова не может иметь значение NULL." />
+	<label commandName="Cbu_AGGREGATE_NULL_ENTITY" devLabel="Entity object null or not found." translation="Объект сущности имеет значение null или не найден." />
+	<label commandName="Cbu_AGGREGATE_NULL_OPERATION" devLabel="Operation is null." translation="Операция нулевая." />
+	<label commandName="Cbu_AGGREGATE_NULL_PARAM" devLabel="Parameter is null." translation="Параметр равен нулю." />
+	<label commandName="Cbu_AGGREGATE_READ_FAILURE" devLabel="Failure reading aggregate operations." translation="Ошибка чтения агрегатных операций." />
+	<label commandName="Cbu_AGGREGATE_RUN_FAILURE" devLabel="Failure executing aggregate operations." translation="Сбой при выполнении агрегатных операций." />
+	<label commandName="Cbu_AGGREGATE_SAVE_FAILED" devLabel="Failed to save the operations for Aggregate." translation="Не удалось сохранить операции для агрегата." />
+	<label commandName="Cbu_AGGREGATE_UPDATE_STATE_FAILURE" devLabel="Error updating state information." translation="Ошибка обновления информации о состоянии." />
+	<label commandName="Cbu_BRANCHING_MERGE_DEPENDENCIES_FAILED" devLabel="An error occurred while merging dependencies between two Branches." translation="Произошла ошибка при объединении зависимостей между двумя ветвями." />
+	<label commandName="Cbu_BRANCH_ADJACENT_ERROR" devLabel="An error occurred getting Adjacent Branches." translation="Произошла ошибка при получении соседних ветвей." />
+	<label commandName="Cbu_BRANCH_COMPARE_FAILED" devLabel="An error occurred while comparing two branches." translation="Произошла ошибка при сравнении двух ветвей." />
+	<label commandName="Cbu_BRANCH_INVALID_MOVE" devLabel="Move is not allowed. This might happen if the destination folder belongs to a different branch or project folder." translation="Перемещение запрещено. Это может произойти, если папка назначения принадлежит другой папке ветки или проекта." />
+	<label commandName="Cbu_BRANCH_INVALID_NAME" devLabel="Branch name is invalid (possibly a reserved name). Please use another name for branch." translation="Недопустимое имя ветки (возможно, зарезервированное имя). Пожалуйста, используйте другое имя для ветки." />
+	<label commandName="Cbu_BRANCH_INVALID_RELATIONSHIP" devLabel="Relationship is not allowed. This might happen if the 'to' node belongs to a different branch of the same project." translation="Отношения не допускаются. Это может произойти, если узел «кому» принадлежит другой ветке того же проекта." />
+	<label commandName="Cbu_BRANCH_IS_MASTER" devLabel="Operation is not applicable to object in master branch." translation="Операция неприменима к объекту в основной ветке." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_FAILED" devLabel="An error occurred comparing milestones." translation="Произошла ошибка при сравнении этапов." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_FAILED_ccy" devLabel="An error occurred comparing Versions." translation="Произошла ошибка при сравнении версий." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_INVALID_PARENT_BRANCH" devLabel="Parent branch for milestones being compared are not the same branch." translation="Родительская ветка для сравниваемых вех не является одной и той же веткой." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_INVALID_PARENT_BRANCH_ccy" devLabel="Parent branch for versions being compared are not the same branch." translation="Родительская ветка для сравниваемых версий не является одной и той же веткой." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_INVALID_TYPE" devLabel="Invalid change type found while comparing milestones." translation="При сравнении этапов обнаружен недопустимый тип изменения." />
+	<label commandName="Cbu_BRANCH_MILESTONE_COMPARE_INVALID_TYPE_ccy" devLabel="Invalid change type found while comparing versions." translation="При сравнении версий обнаружен недопустимый тип изменения." />
+	<label commandName="Cbu_BRANCH_MILESTONE_HISTORY_FAILED" devLabel="An error occurred in history milestones." translation="Произошла ошибка в вехах истории." />
+	<label commandName="Cbu_BRANCH_MILESTONE_HISTORY_FAILED_ccy" devLabel="An error occurred in history versions." translation="Произошла ошибка в версиях истории." />
+	<label commandName="Cbu_BRANCH_PROJECT_CONVERT_ERROR" devLabel="Cannot create a new project from a folder which is within an existing project." translation="Невозможно создать новый проект из папки, которая находится внутри существующего проекта." />
+	<label commandName="Cbu_BRANCH_PROJECT_FOLDER_MOVE_ERROR" devLabel="Cannot move Project folder in non master branch." translation="Невозможно переместить папку проекта в неосновную ветку." />
+	<label commandName="Cbu_BRANCH_PROMOTE_FAILURE" devLabel="Failed to promote versioned file to target lineage." translation="Не удалось повысить версию файла до целевой линии." />
+	<label commandName="Cbu_BRANCH_PROMOTE_FAILURE_ccy" devLabel="Failed to promote changed file to target lineage." translation="Не удалось распространить измененный файл на целевую линию." />
+	<label commandName="Cbu_BRANCH_PROMOTE_TARGET_LINEAGE_DELETED" devLabel="Failed to promote versioned file to deleted target lineage." translation="Не удалось повысить версию файла до удаленной целевой линии." />
+	<label commandName="Cbu_BRANCH_PROMOTE_TARGET_LINEAGE_DELETED_ccy" devLabel="Failed to promote changed file to deleted target lineage." translation="Не удалось перенести измененный файл в удаленную целевую линию." />
+	<label commandName="Cbu_BRANCH_PROMOTE_VER_NOT_FOUND" devLabel="Source version specified could not be found in parent branch." translation="Указанная исходная версия не найдена в родительской ветке." />
+	<label commandName="Cbu_BRANCH_PROMOTE_VER_NOT_FOUND_ccy" devLabel="Source change specified could not be found in parent branch." translation="Указанное изменение источника не найдено в родительской ветке." />
+	<label commandName="Cbu_BRANCH_TOO_MANY" devLabel="There seem to be too many branches found." translation="Кажется, найдено слишком много ветвей." />
+	<label commandName="Cbu_CHANGE_LOG_READ_ERROR" devLabel="Error reading the change log." translation="Ошибка чтения журнала изменений." />
+	<label commandName="Cbu_CHANGE_LOG_WRITE_ERROR" devLabel="Error writing the change log." translation="Ошибка записи журнала изменений." />
+	<label commandName="Cbu_CONTAINER_CANNOT_MOVE_RELATIONSHIP_CONSTRAINT" devLabel="The folder cannot be moved because one or more of its children have relationship(s) to object(s) outside of the folder." translation="Папку невозможно переместить, поскольку один или несколько ее дочерних элементов имеют отношения к объектам за пределами папки." />
+	<label commandName="Cbu_CONTAINER_CANNOT_MOVE_TO_CHILD" devLabel="The folder cannot be moved or copied to its sub folder." translation="Папку невозможно переместить или скопировать в ее подпапку." />
+	<label commandName="Cbu_CONTAINER_DUPLICATE_SOURCE_TARGET_URN" devLabel="The source and destination Folder urn are same." translation="Урна папки источника и назначения совпадают." />
+	<label commandName="Cbu_CONTAINER_INVALID_NAME" devLabel="Folder name not allowed." translation="Имя папки недопустимо." />
+	<label commandName="Cbu_CONTAINER_MIGRATE_BRANCH_EDGE" devLabel="Migrate legacy Project folder operation failed." translation="Не удалось выполнить миграцию устаревшей папки проекта." />
+	<label commandName="Cbu_CONTAINER_MIGRATE_FAILURE" devLabel="Migrate Folder operation failed." translation="Не удалось выполнить операцию переноса папки." />
+	<label commandName="Cbu_CONTAINER_MUST_INHERIT_PERMISSIONS" devLabel="Not authorized to create folders without inheriting parent permissions." translation="Не разрешено создавать папки без наследования родительских разрешений." />
+	<label commandName="Cbu_CONTAINER_NOT_A_HUB_FOLDER" devLabel="The folder is not a hub folder." translation="Папка не является центральной папкой." />
+	<label commandName="Cbu_CONTAINER_NOT_A_PROJECT_FOLDER" devLabel="The folder is not a project folder." translation="Эта папка не является папкой проекта." />
+	<label commandName="Cbu_CONTAINER_NULL_COLLECTION" devLabel="No folders specified." translation="Папки не указаны." />
+	<label commandName="Cbu_CONTAINER_NULL_OBJECT" devLabel="Folder object is null." translation="Объект папки имеет значение null." />
+	<label commandName="Cbu_CONTAINER_OPTIMIZATIONS_MISSING_DATA" devLabel="Large folder optimizations encountered missing edges (possibly legacy data)." translation="При оптимизации больших папок обнаружились отсутствующие рёбра (возможно, устаревшие данные)." />
+	<label commandName="Cbu_CONTAINER_PARENT_DOES_NOT_EXIST" devLabel="Could not find parent container." translation="Не удалось найти родительский контейнер." />
+	<label commandName="Cbu_COPY_FOLDER_FAILED" devLabel="The request for copy folder failed." translation="Не удалось выполнить запрос на копирование папки." />
+	<label commandName="Cbu_COPY_SOURCE_NODE_DOES_NOT_EXIST" devLabel="The source node does not exist." translation="Исходный узел не существует." />
+	<label commandName="Cbu_COPY_TARGET_NODE_DOES_NOT_EXIST" devLabel="The target node does not exist." translation="Целевой узел не существует." />
+	<label commandName="Cbu_CSE_LISTENER_INIT_FAILURE" devLabel="Failure to initialize CSE listener." translation="Не удалось инициализировать прослушиватель CSE." />
+	<label commandName="Cbu_CSE_PUBLISH_FAILURE" devLabel="Failed to publish the message(s) to Cross Service Eventing(CSE) service. Please chack the channel name, category name or the message list." translation="Не удалось опубликовать сообщения в службе Cross Service Eventing (CSE). Пожалуйста, проверьте название канала, название категории или список сообщений." />
+	<label commandName="Cbu_CSE_SUBSCRIBE_FAILURE" devLabel="Failed to subscribe to the Cross Service Eventing(CSE) Service. Please check the channel name or the ICSEEventHandler instance." translation="Не удалось подписаться на службу Cross Service Eventing (CSE). Проверьте имя канала или экземпляр ICSEEventHandler." />
+	<label commandName="Cbu_CSE_UNSUBSCRIBE_FAILURE" devLabel="Failed to unsubscribe from the Cross Service Eventing(CSE) service Pull Service." translation="Не удалось отказаться от подписки на службу Pull Service Cross Service Eventing (CSE)." />
+	<label commandName="Cbu_DESIGN_DESCRIPTOR_FAILED" devLabel="Failed to create the Design Descriptor for the Version node." translation="Не удалось создать дескриптор проекта для узла версии." />
+	<label commandName="Cbu_DESIGN_DESCRIPTOR_FAILED_ccy" devLabel="Failed to create the Design Descriptor for the Change." translation="Не удалось создать дескриптор проекта для изменения." />
+	<label commandName="Cbu_DOWNLOAD_FILE_FAILURE" devLabel="Download nitrogen file failed." translation="Не удалось загрузить файл азота." />
+	<label commandName="Cbu_DOWNLOAD_SIGNED_URL_ERROR" devLabel="The Signed URL cannot be generated." translation="Подписанный URL-адрес не может быть сгенерирован." />
+	<label commandName="Cbu_EXPORT_EMPTY_DATASCRIPT" devLabel="Datascript cannot be empty." translation="Датаскрипт не может быть пустым." />
+	<label commandName="Cbu_EXPORT_FAILURE" devLabel="Export request could not be completed." translation="Запрос на экспорт не может быть выполнен." />
+	<label commandName="Cbu_EXPORT_INVALID_REQUEST" devLabel="Export request is invalid." translation="Запрос на экспорт недействителен." />
+	<label commandName="Cbu_EXPORT_MORE_THAN_ONE_FILE" devLabel="Export only supports one root file at a time." translation="Экспорт поддерживает только один корневой файл одновременно." />
+	<label commandName="Cbu_FOLDER_CONTENTS_WRONG_TYPE" devLabel="Different type expected for folder content." translation="Ожидается другой тип содержимого папки." />
+	<label commandName="Cbu_FOLDER_FORCE_DELETE_REQUIRED" devLabel="Operation requires that ForceDelete must be true." translation="Для работы требуется, чтобы ForceDelete имел значение true." />
+	<label commandName="Cbu_FOLDER_INVALID_TYPE" devLabel="Node type is not a Folder." translation="Тип узла не является папкой." />
+	<label commandName="Cbu_FOLDER_NOT_EMPTY" devLabel="Folder is not empty." translation="Папка не пуста." />
+	<label commandName="Cbu_FSTORE_ACM_ERROR" devLabel="Error in ACM service." translation="Ошибка в службе ACM." />
+	<label commandName="Cbu_FSTORE_CHARACTERS_NOT_ALLOWED_IN_NAME" devLabel="Invalid characters in file name." translation="Недопустимые символы в имени файла." />
+	<label commandName="Cbu_FSTORE_FILE_NAME_TOO_SHORT" devLabel="File name must be not empty and non-whitespace." translation="Имя файла не должно быть пустым и не должно содержать пробелов." />
+	<label commandName="Cbu_FSTORE_INVALID_FILE_NAME" devLabel="File name not allowed." translation="Имя файла недопустимо." />
+	<label commandName="Cbu_FSTORE_INVALID_OSS_ID" devLabel="OSS IDs must be in the form 'urn:adsk.objects:os.object:bucket/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.ext'." translation="Идентификаторы OSS должны иметь форму «urn:adsk.objects:os.object:bucket/xxxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.ext»." />
+	<label commandName="Cbu_FSTORE_INVALID_OSS_REQUEST" devLabel="Invalid request made or attempted against OSS." translation="Сделан или предпринята попытка недействительного запроса к OSS." />
+	<label commandName="Cbu_FSTORE_INVALID_STORAGE_TYPE" devLabel="Invalid storage type." translation="Неверный тип хранилища." />
+	<label commandName="Cbu_FSTORE_INVALID_STORAGE_URN" devLabel="Storage urn not valid." translation="Урна для хранения недействительна." />
+	<label commandName="Cbu_FSTORE_MULTIPLE_STORAGE_IDS" devLabel="More than one storage urn found." translation="Обнаружено более одной урны для хранения." />
+	<label commandName="Cbu_FSTORE_NULL_STORAGE_TYPE" devLabel="Storage type not set." translation="Тип хранилища не установлен." />
+	<label commandName="Cbu_FSTORE_NULL_URN" devLabel="Storage urn not set." translation="Урна для хранения не установлена." />
+	<label commandName="Cbu_FSTORE_OSS_AUTH_ERROR" devLabel="Error authenticating with OSS." translation="Ошибка аутентификации с помощью OSS." />
+	<label commandName="Cbu_FSTORE_OSS_CONNECT_ERROR" devLabel="Error connecting to OSS." translation="Ошибка подключения к OSS." />
+	<label commandName="Cbu_FSTORE_OSS_ERROR" devLabel="Error thrown by OSS." translation="Ошибка, выданная OSS." />
+	<label commandName="Cbu_FSTORE_SHARE_SOURCE_NOT_FOUND" devLabel="Source does not contain storage information." translation="Источник не содержит информации о хранении." />
+	<label commandName="Cbu_FSTORE_STORAGE_NODE_NOT_FOUND" devLabel="File object does not have a file storage node." translation="Файловый объект не имеет узла хранения файлов." />
+	<label commandName="Cbu_FSTORE_STORAGE_URN_IN_USE" devLabel="Another object is using that storage urn." translation="Другой объект использует эту урну для хранения." />
+	<label commandName="Cbu_FSTORE_UNMANAGED_OSS_BUCKET" devLabel="OSS file is in a location not managed by WIP." translation="Файл OSS находится в расположении, не управляемом WIP." />
+	<label commandName="Cbu_GEN_ARRAY_MISMATCH" devLabel="Arrays are different sizes." translation="Массивы имеют разные размеры." />
+	<label commandName="Cbu_GEN_CLONE_FAILURE" devLabel="Object failed to clone." translation="Объект не удалось клонировать." />
+	<label commandName="Cbu_GEN_DUPLICATE_URN" devLabel="Duplicate urn specified." translation="Указана дубликат урны." />
+	<label commandName="Cbu_GEN_DUPLICATE_VALUE" devLabel="Duplicate value specified." translation="Указано повторяющееся значение." />
+	<label commandName="Cbu_GEN_EMPTY_REQUEST" devLabel="The request is empty." translation="Запрос пуст." />
+	<label commandName="Cbu_GEN_FILETYPE_INVALID" devLabel="FileType must not start with '.'." translation="Тип файла не должен начинаться с «.»." />
+	<label commandName="Cbu_GEN_FILETYPE_TOO_LONG" devLabel="FileType must be 128 characters or less." translation="FileType должен содержать не более 128 символов." />
+	<label commandName="Cbu_GEN_GET_BY_RELATIVE_PATHS_FAILED" devLabel="Unknown error while getting entities by relative paths." translation="Неизвестная ошибка при получении объектов по относительным путям." />
+	<label commandName="Cbu_GEN_INVALID_BOOLEAN" devLabel="Boolean value is not in the proper format." translation="Логическое значение имеет неправильный формат." />
+	<label commandName="Cbu_GEN_INVALID_LIMIT" devLabel="The limit value is invalid." translation="Предельное значение недействительно." />
+	<label commandName="Cbu_GEN_INVALID_OFFSET" devLabel="The offset value is invalid." translation="Недопустимое значение смещения." />
+	<label commandName="Cbu_GEN_INVALID_STATE" devLabel="The state value or set of values are not valid." translation="Недопустимое значение состояния или набор значений." />
+	<label commandName="Cbu_GEN_INVALID_TYPE" devLabel="The object is not the correct type." translation="Объект имеет неправильный тип." />
+	<label commandName="Cbu_GEN_INVALID_URN" devLabel="Urn is not in the proper format." translation="Урна не в правильном формате." />
+	<label commandName="Cbu_GEN_INVALID_VALUE" devLabel="Value is not allowed for this operation." translation="Значение недопустимо для этой операции." />
+	<label commandName="Cbu_GEN_INVALID_VALUE_FORMAT" devLabel="Value is not in the proper format for its data type." translation="Значение имеет неправильный формат для своего типа данных." />
+	<label commandName="Cbu_GEN_MIMETYPE_TOO_LONG" devLabel="MimeType must be 128 characters or less." translation="MimeType должен содержать не более 128 символов." />
+	<label commandName="Cbu_GEN_NULL_ARRAY" devLabel="Array is null or empty." translation="Массив имеет значение NULL или пуст." />
+	<label commandName="Cbu_GEN_NULL_OBJECT" devLabel="The object passed is null." translation="Переданный объект имеет значение null." />
+	<label commandName="Cbu_GEN_NULL_TEMP_URN" devLabel="Temp URN must be specified." translation="Необходимо указать временный URN." />
+	<label commandName="Cbu_GEN_NULL_URN" devLabel="URN must be specified." translation="URN должен быть указан." />
+	<label commandName="Cbu_GEN_NULL_VALUE" devLabel="Required value is null." translation="Требуемое значение равно нулю." />
+	<label commandName="Cbu_GEN_PARSING_FAILURE" devLabel="There was an error parsing the input payload." translation="Произошла ошибка при анализе входных полезных данных." />
+	<label commandName="Cbu_GEN_RENAME_FAILED" devLabel="Unknown error in rename operation." translation="Неизвестная ошибка в операции переименования." />
+	<label commandName="Cbu_GEN_SIZE_INVALID" devLabel="The object size passed is too big for processing." translation="Переданный размер объекта слишком велик для обработки." />
+	<label commandName="Cbu_GEN_SYSTEM_FORMAT_URN" devLabel="Temporary urn values cannot be the same format as system urn values." translation="Временные значения урн не могут иметь тот же формат, что и значения системных урн." />
+	<label commandName="Cbu_GEN_UNSPECIFIED_API_VERSION" devLabel="An unknown or unspecified version of the API was called." translation="Была вызвана неизвестная или неуказанная версия API." />
+	<label commandName="Cbu_GEN_UNSUPPORTED_DATA_TYPE" devLabel="Unsupported data type." translation="Неподдерживаемый тип данных." />
+	<label commandName="Cbu_GEN_UNSUPPORTED_OPERATION" devLabel="Unsupported operation." translation="Неподдерживаемая операция." />
+	<label commandName="Cbu_GEN_URN_NOT_FOUND" devLabel="Nothing was found for a given URN." translation="Для данной URN ничего не найдено." />
+	<label commandName="Cbu_IMPORT_NOT_DESTRUCTIVE" devLabel="Import requests must be destructive." translation="Запросы на импорт должны быть деструктивными." />
+	<label commandName="Cbu_JOB_CREATION_FAILURE" devLabel="Failed to create the job for this operation." translation="Не удалось создать задание для этой операции." />
+	<label commandName="Cbu_JOB_DOES_NOT_EXIST" devLabel="Job does not exist in the queue." translation="Задания не существует в очереди." />
+	<label commandName="Cbu_JOB_FAILED_TO_ASSOCIATE_TO_ENTITY" devLabel="The job could not be associated with the target entity." translation="Задание не может быть связано с целевой сущностью." />
+	<label commandName="Cbu_JOB_FAILED_TO_DELETE_JOB" devLabel="Failed to delete job." translation="Не удалось удалить задание." />
+	<label commandName="Cbu_JOB_HANDLER_FOLDER_NOT_DETACHED" devLabel="Folder was not detached from all parents." translation="Папка не была отделена от всех родителей." />
+	<label commandName="Cbu_JOB_HANDLER_INCOMPLETE_PARAMETER" devLabel="Job Handler doesn't get all required parameters." translation="Обработчик заданий не получает все необходимые параметры." />
+	<label commandName="Cbu_JOB_ONLY_RESERVED_OR_ENDED_JOB_CAN_BE_DELETED" devLabel="Only reserved or ended job can be deleted." translation="Удалить можно только зарезервированное или завершенное задание." />
+	<label commandName="Cbu_JOB_RESERVATION_FAILURE" devLabel="Failed to reserve job for execution." translation="Не удалось зарезервировать задание для выполнения." />
+	<label commandName="Cbu_LIN_ADD_FAILURE" devLabel="Add Lineage Operation Failed." translation="Не удалось выполнить операцию добавления происхождения." />
+	<label commandName="Cbu_LIN_COPY_FAILURE" devLabel="Lineage copy operation failed." translation="Операция копирования Lineage не удалась." />
+	<label commandName="Cbu_LIN_DELETE_FAILURE" devLabel="Delete Lineage Operation Failed." translation="Операция удаления происхождения не удалась." />
+	<label commandName="Cbu_LIN_GET_FAILURE" devLabel="Get Lineage operation failed." translation="Операция получения Lineage не удалась." />
+	<label commandName="Cbu_LIN_INVALID_TYPE" devLabel="Node type is not a Lineage." translation="Тип узла не является Lineage." />
+	<label commandName="Cbu_LIN_NOT_FOUND" devLabel="Lineage not found." translation="Родословная не обнаружена." />
+	<label commandName="Cbu_LIN_NULL_COLLECTION" devLabel="No Lineages specified." translation="Родословная не указана." />
+	<label commandName="Cbu_LIN_NULL_OBJECT" devLabel="Empty Lineage specified." translation="Пусто указано происхождение." />
+	<label commandName="Cbu_LIN_UPDATE_FAILURE" devLabel="Update Lineage Operation Failed." translation="Операция обновления Lineage не удалась." />
+	<label commandName="Cbu_LOCK_CONTAINER_CHILD_WITH_NAME_LOCKED" devLabel="The current operation is attempting to use a name that is locked in the specified container." translation="Текущая операция пытается использовать имя, заблокированное в указанном контейнере." />
+	<label commandName="Cbu_LOCK_REQUEST_FAILURE" devLabel="Request to obtain a lock returned with an unexpected failure." translation="Запрос на получение блокировки вернулся с неожиданным сбоем." />
+	<label commandName="Cbu_LOCK_RESOURCE_IS_LOCKED" devLabel="The current operation can't be proceed because the resource is locked by other operation." translation="Текущую операцию невозможно продолжить, поскольку ресурс заблокирован другой операцией." />
+	<label commandName="Cbu_LOCK_UNLOCK_RESOURCE_FAILURE" devLabel="Failed to remove lock from resource." translation="Не удалось снять блокировку с ресурса." />
+	<label commandName="Cbu_MERGE_ALREADY_IN_PROGRESS" devLabel="Another merge into the target branch is in progress." translation="Выполняется еще одно слияние с целевой веткой." />
+	<label commandName="Cbu_MERGE_BRANCHES_UNRELATED" devLabel="No merge details vertex found between the two branches." translation="Между двумя ветвями не найдена вершина сведений о слиянии." />
+	<label commandName="Cbu_MERGE_COMMIT_OF_MERGE_IN_PROGRESS" devLabel="A merge commit for the target branch is in progress. Try again later." translation="Выполняется фиксация слияния для целевой ветки. Повторите попытку позже." />
+	<label commandName="Cbu_MERGE_FAILED_DELETE_VIOLATES_EXISTING_RELATIONSHIP" devLabel="Merge of delete violates dependency on target branch." translation="Слияние удаления нарушает зависимость от целевой ветки." />
+	<label commandName="Cbu_MERGE_FAILED_ON_DEPENDENCY" devLabel="Can't ignore version that is part of relationship." translation="Невозможно игнорировать версию, которая является частью отношений." />
+	<label commandName="Cbu_MERGE_FAILED_ON_DEPENDENCY_ccy" devLabel="Can't ignore change that is part of relationship." translation="Не могу игнорировать изменения, которые являются частью отношений." />
+	<label commandName="Cbu_MERGE_FAILED_ON_MISSING_PARENT_FOLDER_ON_TARGET_BRANCH" devLabel="Can't ignore parent folder(s) and accept children." translation="Невозможно игнорировать родительские папки и принимать дочерние." />
+	<label commandName="Cbu_MERGE_FAILED_ON_MOVE" devLabel="Can't merge move operation." translation="Невозможно объединить операцию перемещения." />
+	<label commandName="Cbu_MERGE_FAILED_ON_RENAME" devLabel="Can't merge rename operation." translation="Невозможно объединить операцию переименования." />
+	<label commandName="Cbu_MERGE_FAILED_ON_UNSUPPORTED_DEPENDENCY" devLabel="Relationship to unsupported node type." translation="Связь с неподдерживаемым типом узла." />
+	<label commandName="Cbu_MERGE_INFO_NOT_FOUND" devLabel="Branch merge info could not be found." translation="Не удалось найти информацию о слиянии ветвей." />
+	<label commandName="Cbu_MERGE_INVALID_COMPARE_TYPE" devLabel="An invalid merge change compare type was specified." translation="Указан недопустимый тип сравнения изменений слияния." />
+	<label commandName="Cbu_MERGE_INVALID_RESOLVE_TYPE" devLabel="An invalid merge resolve type was specified." translation="Указан недопустимый тип разрешения слияния." />
+	<label commandName="Cbu_MERGE_LOCKING_INTERNAL_FAILURE" devLabel="Trying release commit lock on target branch with different requestId." translation="Попытка снять блокировку фиксации в целевой ветке с другим идентификатором запроса." />
+	<label commandName="Cbu_MERGE_LOCK_NOT_FOUND" devLabel="There was no merge lock found, commit lock is not applicable." translation="Блокировка слияния не найдена, блокировка фиксации неприменима." />
+	<label commandName="Cbu_MERGE_NON_TIP_VERSION_FAILED" devLabel="Failed to merge non tip version." translation="Не удалось объединить версию без подсказок." />
+	<label commandName="Cbu_MERGE_NON_TIP_VERSION_FAILED_ccy" devLabel="Failed to merge non tip change." translation="Не удалось объединить изменения без подсказок." />
+	<label commandName="Cbu_MERGE_PARENT_LIN_NOT_FOUND" devLabel="Lineage from parent branch could not be found." translation="Не удалось найти происхождение от родительской ветви." />
+	<label commandName="Cbu_MERGE_UNRESOLVABLE_CONFLICT_CHANGE" devLabel="Unresolvable change have to be resolved before merge." translation="Неразрешимые изменения должны быть разрешены до слияния." />
+	<label commandName="Cbu_MERGE_VERSION_IS_NEWER_VERSION" devLabel="Merge of a newer version while merging an older version is not supported." translation="Объединение более новой версии при объединении более старой версии не поддерживается." />
+	<label commandName="Cbu_MERGE_VERSION_IS_NEWER_VERSION_ccy" devLabel="Merge of a newer change while merging an older change is not supported." translation="Объединение нового изменения при объединении более старого изменения не поддерживается." />
+	<label commandName="Cbu_MERGE_VERSION_IS_TIP_VERSION" devLabel="Merge tip version while merging older version is not supported." translation="Объединить версию подсказки, в то время как объединение более старой версии не поддерживается." />
+	<label commandName="Cbu_MERGE_VERSION_IS_TIP_VERSION_ccy" devLabel="Merge tip change while merging older change is not supported." translation="Объединение изменений кончика, в то время как объединение старых изменений не поддерживается." />
+	<label commandName="Cbu_NITROGEN_FILE_NOT_FOUND" devLabel="Nitrogen File not found." translation="Азот Файл не найден." />
+	<label commandName="Cbu_NITROGEN_SERVICE_ERROR" devLabel="Error from Nitrogen service." translation="Ошибка службы азота." />
+	<label commandName="Cbu_PROJECT_FOLDER_NESTING_ERROR" devLabel="A project folder cannot contain another project folder." translation="Папка проекта не может содержать другую папку проекта." />
+	<label commandName="Cbu_PROP_DATA_TYPE_CHANGE_NOT_ALLOWED" devLabel="Cannot change the data type on a property." translation="Невозможно изменить тип данных свойства." />
+	<label commandName="Cbu_PROP_DUPLICATE" devLabel="Duplicate property specified." translation="Указано повторяющееся свойство." />
+	<label commandName="Cbu_PROP_INVALID_NAME" devLabel="Property name is invalid." translation="Недопустимое имя свойства." />
+	<label commandName="Cbu_PROP_INVALID_NAME_FORMAT" devLabel="Property name is not the right format." translation="Имя свойства имеет неправильный формат." />
+	<label commandName="Cbu_PROP_NAME_TOO_LARGE" devLabel="Property name is too large." translation="Имя свойства слишком велико." />
+	<label commandName="Cbu_PROP_NOT_ALLOWED" devLabel="Property not allowed in this context." translation="Свойство не разрешено в этом контексте." />
+	<label commandName="Cbu_PROP_NULL_COLLECTION" devLabel="No properties specified." translation="Свойства не указаны." />
+	<label commandName="Cbu_PROP_NULL_NAME" devLabel="Empty property name specified." translation="Указано пустое имя свойства." />
+	<label commandName="Cbu_PROP_NULL_VALUE" devLabel="Empty property value specified." translation="Указано пустое значение свойства." />
+	<label commandName="Cbu_PROP_READ_FAILURE" devLabel="Error reading property value." translation="Ошибка чтения значения свойства." />
+	<label commandName="Cbu_PROP_SYSTEM_PROPERTY_NOT_ALLOWED" devLabel="Cannot use system properties in this context." translation="Невозможно использовать системные свойства в этом контексте." />
+	<label commandName="Cbu_PROP_SYSTEM_PROPERTY_NOT_FOUND" devLabel="No System property was found with that name." translation="Системное свойство с таким именем не найдено." />
+	<label commandName="Cbu_PROP_TYPE_MISMATCH" devLabel="Property value does not match the property type." translation="Значение свойства не соответствует типу свойства." />
+	<label commandName="Cbu_PROP_VALUE_TOO_LARGE" devLabel="Property value is too large." translation="Стоимость недвижимости слишком велика." />
+	<label commandName="Cbu_QONTEXT_BAD_PAYLOAD" devLabel="Invalid xDio payload." translation="Неверная полезная нагрузка xDio." />
+	<label commandName="Cbu_QONTEXT_XDIO_CREATE_FAILED" devLabel="Create xdio failed." translation="Создать xdio не удалось." />
+	<label commandName="Cbu_QONTEXT_XDIO_NULL_URN" devLabel="Xdio urn cannot be null." translation="Xdio urn не может быть нулевым." />
+	<label commandName="Cbu_QONTEXT_XDIO_UNIQUE_FAILURE" devLabel="Xdio urn associated with more than one lineages." translation="Урна Xdio связана с более чем одной линией передачи." />
+	<label commandName="Cbu_QUERY_DATA_TYPE_NOT_SUPPORTED_FOR_SORT" devLabel="Sort clause uses a data type unsupported for sorting." translation="В предложении Sort используется тип данных, не поддерживаемый для сортировки." />
+	<label commandName="Cbu_QUERY_FAILURE" devLabel="Query failed." translation="Запрос не удался." />
+	<label commandName="Cbu_QUERY_FILTER_CRITERIA_NULL" devLabel="Filter Criteria is not specified." translation="Критерии фильтрации не указаны." />
+	<label commandName="Cbu_QUERY_INVALID_DEPTH" devLabel="Depth cannot be a negative number." translation="Глубина не может быть отрицательным числом." />
+	<label commandName="Cbu_QUERY_INVALID_OPERATOR" devLabel="Invalid query operator." translation="Недопустимый оператор запроса." />
+	<label commandName="Cbu_QUERY_INVALID_PAGE_SIZE" devLabel="Invalid page size." translation="Неверный размер страницы." />
+	<label commandName="Cbu_QUERY_INVALID_PAGE_START" devLabel="Invalid page start value." translation="Недопустимое начальное значение страницы." />
+	<label commandName="Cbu_QUERY_NO_SEARCH_CRITERIA" devLabel="At least one search clause must be specified." translation="Необходимо указать хотя бы одно предложение поиска." />
+	<label commandName="Cbu_QUERY_NULL_SEARCH_CLAUSE" devLabel="Empty search clause in query." translation="Пустое предложение поиска в запросе." />
+	<label commandName="Cbu_QUERY_NULL_SEARCH_CLAUSE_OPERATOR" devLabel="Empty operator in search clause." translation="Пустой оператор в предложении поиска." />
+	<label commandName="Cbu_QUERY_NULL_SEARCH_CLAUSE_PROPERTY" devLabel="Empty property in search clause." translation="Пустое свойство в предложении поиска." />
+	<label commandName="Cbu_QUERY_NULL_SEARCH_CLAUSE_VALUE" devLabel="Empty value in search clause." translation="Пустое значение в предложении поиска." />
+	<label commandName="Cbu_QUERY_PROPERTY_DATA_TYPE_INVALID" devLabel="Datatype for the property is not valid." translation="Недопустимый тип данных для свойства." />
+	<label commandName="Cbu_QUERY_PROPERTY_NOT_SUPPORTED" devLabel="System Property is not supported." translation="Системное свойство не поддерживается." />
+	<label commandName="Cbu_QUERY_PROPERTY_VALUE_INVALID" devLabel="The value of the property is not valid." translation="Стоимость имущества недействительна." />
+	<label commandName="Cbu_QUERY_SORT_CRITERIA_NULL" devLabel="Sort Criteria is not specified." translation="Критерии сортировки не указаны." />
+	<label commandName="Cbu_RELATION_ASSOCIATED_INCLUDES_RELATIONSHIP_CANNOT_BE_DELETED" devLabel="This relationship is associated with an INCLUDES relationship and cannot be deleted." translation="Эта связь связана с связью ВКЛЮЧЕНО и не может быть удалена." />
+	<label commandName="Cbu_RELATION_ASSOCIATED_INCLUDES_RELATIONSHIP_CANNOT_BE_UPDATED" devLabel="This relationship is associated with an INCLUDES relationship and cannot be updated." translation="Эта связь связана с связью ВКЛЮЧЕНО и не может быть обновлена." />
+	<label commandName="Cbu_RELATION_CANNOT_BE_DELETED" devLabel="This relationship cannot be explicitly deleted." translation="Эту связь нельзя удалить явно." />
+	<label commandName="Cbu_RELATION_DUPLICATE" devLabel="Duplicate Relationships specified." translation="Указаны повторяющиеся отношения." />
+	<label commandName="Cbu_RELATION_EXISTING_INCLUDES" devLabel="Entity already has an incoming INCLUDES Relationship." translation="У объекта уже есть входящее отношение INCLUDES." />
+	<label commandName="Cbu_RELATION_LINEAGE_RELATIONSHIP_NOT_FOUND" devLabel="No correlating Lineage-to-Lineage relationship." translation="Никакой корреляционной связи между линиями." />
+	<label commandName="Cbu_RELATION_LIN_TO_LIN_INCLUDES_BLOCKS_PROMOTE" devLabel="Promote cannot be performed on a lineage that is included by another lineage." translation="Повышение не может быть выполнено для линии, которая включена в другую линию." />
+	<label commandName="Cbu_RELATION_NESTED_INCLUDES" devLabel="Lineage contains both a TO and FROM INCLUDES Relationship." translation="Lineage содержит отношения TO и FROM INCLUDES." />
+	<label commandName="Cbu_RELATION_NOT_PART_OF_ENTITY_CREATE" devLabel="The relationship can only be created as part of Entity creation." translation="Отношения могут быть созданы только как часть создания сущности." />
+	<label commandName="Cbu_RELATION_NULL_COLLECTION" devLabel="No Relationships specified." translation="Отношения не указаны." />
+	<label commandName="Cbu_RELATION_NULL_FROM_URN" devLabel="Empty from URN value in Relationship." translation="Пусто из значения URN в разделе «Отношения»." />
+	<label commandName="Cbu_RELATION_NULL_OBJECT" devLabel="Relationship object is null." translation="Объект связи имеет значение null." />
+	<label commandName="Cbu_RELATION_NULL_TO_URN" devLabel="Empty to URN value in Relationship." translation="Пусто для значения URN в отношениях." />
+	<label commandName="Cbu_RELATION_NULL_TYPE" devLabel="Empty type value in Relationship." translation="Пустое значение типа в Relationship." />
+	<label commandName="Cbu_RELATION_PARENT_EXISTS" devLabel="Parent exists." translation="Родитель существует." />
+	<label commandName="Cbu_RELATION_PARENT_FOLDER_EXISTS" devLabel="Parent folder exists." translation="Родительская папка существует." />
+	<label commandName="Cbu_RELATION_SELF_REFERENCE" devLabel="Entity has a Relationship to itself." translation="Сущность имеет отношение к самой себе." />
+	<label commandName="Cbu_RELATION_TRAVERSE_FAILURE" devLabel="Error traversing relationships." translation="Ошибка прохождения связей." />
+	<label commandName="Cbu_RELATION_TRAVERSE_NO_TIMESTAMP" devLabel="Cannot determine timestamp for historical traversal." translation="Невозможно определить временную метку исторического обхода." />
+	<label commandName="Cbu_RELATION_UNRELATED_TO_PARENT_AND_CHILD" devLabel="Relationship must reference either parent or child in the same request." translation="Отношения должны ссылаться либо на родителя, либо на дочернего элемента в одном запросе." />
+	<label commandName="Cbu_RELATION_UNSUPPORTED_ALGORITHM" devLabel="Traversal algorithm not supported for this operations." translation="Алгоритм обхода не поддерживается для этой операции." />
+	<label commandName="Cbu_RELATION_UNSUPPORTED_ENTITY_TYPE" devLabel="The Entity types are not supported for the Relationship Type." translation="Типы сущностей не поддерживаются для типа отношений." />
+	<label commandName="Cbu_RELATION_VER_TO_VER_INCLUDES_REVERSE_DEPENDENCY_EXISTS" devLabel="The INCLUDES relationship cannot be created because a DEPENDENCY relationship from the child to the parent already exists." translation="Отношение ВКЛЮЧЕНО не может быть создано, поскольку отношение ЗАВИСИМОСТИ от дочернего элемента к родительскому уже существует." />
+	<label commandName="Cbu_RESTART_JOB_FAILED" devLabel="Job cannot be restarted." translation="Задание невозможно перезапустить." />
+	<label commandName="Cbu_SEC_ASSIGN_POLICY_FAILURE" devLabel="Assign Policy operation failed." translation="Не удалось выполнить операцию назначения политики." />
+	<label commandName="Cbu_SEC_CANNOT_UNASSIGN_SUPERUSER_POLICY" devLabel="The SuperUser policy cannot be unassigned." translation="Политику SuperUser нельзя отменить." />
+	<label commandName="Cbu_SEC_DUPLICATE_IDENTITY" devLabel="Duplicate identity values." translation="Повторяющиеся значения идентификаторов." />
+	<label commandName="Cbu_SEC_DUPLICATE_PERMISSION" devLabel="Duplicate permission values." translation="Повторяющиеся значения разрешений." />
+	<label commandName="Cbu_SEC_GATEWAY_FAILURE" devLabel="Invalid gateway header value." translation="Недопустимое значение заголовка шлюза." />
+	<label commandName="Cbu_SEC_INVALID_ACCESS_TYPE" devLabel="Invalid access type." translation="Неверный тип доступа." />
+	<label commandName="Cbu_SEC_INVALID_PERMISSION" devLabel="Permission value is not valid for this operation." translation="Значение разрешения недопустимо для этой операции." />
+	<label commandName="Cbu_SEC_NO_READ_WRITE_ACCESS" devLabel="Security information must grant at least one entry READ/WRITE permission." translation="Информация безопасности должна предоставлять хотя бы одно разрешение READ/WRITE на запись." />
+	<label commandName="Cbu_SEC_NULL_IDENTITY" devLabel="Identity information not found.  This is usually due to missing or incorrect authentication data." translation="Идентификационная информация не найдена.  Обычно это происходит из-за отсутствия или неправильности данных аутентификации." />
+	<label commandName="Cbu_SEC_NULL_IDENTITY_ACCESS_PROVIDER" devLabel="Identity Access Provider value is empty." translation="Значение поставщика доступа к удостоверениям пусто." />
+	<label commandName="Cbu_SEC_NULL_IDENTITY_ID" devLabel="Identity ID value is empty." translation="Значение идентификатора личности пусто." />
+	<label commandName="Cbu_SEC_NULL_IDENTITY_ID_PROVIDER" devLabel="Identity ID Provider value is empty." translation="Значение поставщика идентификатора удостоверения пусто." />
+	<label commandName="Cbu_SEC_NULL_IDENTITY_TYPE" devLabel="Identity Type value is empty." translation="Значение типа удостоверения пусто." />
+	<label commandName="Cbu_SEC_NULL_PERMISSION" devLabel="Null permission value." translation="Нулевое значение разрешения." />
+	<label commandName="Cbu_SEC_NULL_SECURITY_INFO" devLabel="No security information found." translation="Информация о безопасности не найдена." />
+	<label commandName="Cbu_SEC_OVERWRITE_POLICY_FAILURE" devLabel="Overwrite Policy operation failed." translation="Операция перезаписи политики не удалась." />
+	<label commandName="Cbu_SEC_REALIGN_POLICY_FAILURE" devLabel="Realign Policy operation failed." translation="Операция перераспределения политики не удалась." />
+	<label commandName="Cbu_SEC_UNASSIGN_POLICY_FAILURE" devLabel="Unassign Policy operation failed." translation="Не удалось выполнить операцию отмены назначения политики." />
+	<label commandName="Cbu_SESSION_CONTEXT_INVALID_VALUE" devLabel="Parameter missing or invalid in context file." translation="Параметр отсутствует или недействителен в файле контекста." />
+	<label commandName="Cbu_STATIC_ADD_FAILURE" devLabel="Add Static operation failed." translation="Не удалось добавить статическую операцию." />
+	<label commandName="Cbu_STATIC_DELETE_FAILURE" devLabel="Delete Static operation failed." translation="Не удалось удалить статическую операцию." />
+	<label commandName="Cbu_STATIC_FILE_NOT_FOUND" devLabel="Static File not found." translation="Статический файл не найден." />
+	<label commandName="Cbu_STATIC_GET_FAILURE" devLabel="Get Static operation failed." translation="Операция получения статики не удалась." />
+	<label commandName="Cbu_STATIC_INVALID_TYPE" devLabel="Node type is not a Static." translation="Тип узла не является статическим." />
+	<label commandName="Cbu_STATIC_NULL_COLLECTION" devLabel="No Statics specified." translation="Статика не указана." />
+	<label commandName="Cbu_STATIC_NULL_OBJECT" devLabel="Static object is null." translation="Статический объект имеет значение null." />
+	<label commandName="Cbu_STATIC_UPDATE_FAILURE" devLabel="Update Static operation failed." translation="Операция обновления статики не удалась." />
+	<label commandName="Cbu_STORAGE_NODE_DOES_NOT_EXIST" devLabel="Node does not exist." translation="Узел не существует." />
+	<label commandName="Cbu_STORAGE_UNKNOWN" devLabel="Unknown error in storage system." translation="Неизвестная ошибка в системе хранения." />
+	<label commandName="Cbu_STORAGE_UNSUPPORTED_NODE_TYPE" devLabel="Unsupported node type." translation="Неподдерживаемый тип узла." />
+	<label commandName="Cbu_TRANSLATION_ALREADY_PROCESSED" devLabel="The Translation operation has already been run." translation="Операция перевода уже была запущена." />
+	<label commandName="Cbu_TRANSLATION_COMPLETE_FAILED" devLabel="Error marking Translation complete." translation="Ошибка с пометкой «Перевод завершен»." />
+	<label commandName="Cbu_TRANSLATION_SERVICE_BAD_GATEWAY" devLabel="Request time out." translation="Запросите тайм-аут." />
+	<label commandName="Cbu_TRANSLATION_SERVICE_INTERNAL_ERROR" devLabel="Unexpected service interruption." translation="Неожиданное прерывание обслуживания." />
+	<label commandName="Cbu_TRANSLATION_SERVICE_NOT_ACCEPTABLE" devLabel="Invalid headers and/or parameters." translation="Неверные заголовки и/или параметры." />
+	<label commandName="Cbu_TRANSLATION_SERVICE_NOT_MODIFIED" devLabel="The script failed to evaluate." translation="Скрипт не удалось оценить." />
+	<label commandName="Cbu_TRANSLATION_SERVICE_UNKNOWN_ERROR" devLabel="Error communicating with the translation service." translation="Ошибка связи со службой перевода." />
+	<label commandName="Cbu_TRAVERSAL_MAX_LIMIT" devLabel="Maximum limit for traversal is reached." translation="Достигнут максимальный предел прохождения." />
+	<label commandName="Cbu_VER_ADD_CONCURRENT_FAILURE" devLabel="Concurrent Add Version operation failed." translation="Не удалось выполнить одновременную операцию добавления версии." />
+	<label commandName="Cbu_VER_ADD_CONCURRENT_FAILURE_ccy" devLabel="Concurrent Add Change operation failed." translation="Не удалось выполнить одновременную операцию добавления изменений." />
+	<label commandName="Cbu_VER_DOES_NOT_EXIST" devLabel="Version does not exist." translation="Версия не существует." />
+	<label commandName="Cbu_VER_DOES_NOT_EXIST_ccy" devLabel="Change does not exist." translation="Изменений не существует." />
+	<label commandName="Cbu_VER_GET_FAILURE" devLabel="Get Version operation failed." translation="Операция получения версии не удалась." />
+	<label commandName="Cbu_VER_GET_FAILURE_ccy" devLabel="Get Change operation failed." translation="Операция получения изменений не удалась." />
+	<label commandName="Cbu_VER_INVALID_TYPE" devLabel="Node type is not a Version." translation="Тип узла не является версией." />
+	<label commandName="Cbu_VER_INVALID_TYPE_ccy" devLabel="Node type is not a Change." translation="Тип узла не является изменением." />
+	<label commandName="Cbu_VER_MIGRATE_FAILURE" devLabel="Migrate version operation failed." translation="Не удалось выполнить операцию переноса версии." />
+	<label commandName="Cbu_VER_MIGRATE_FAILURE_ccy" devLabel="Migrate change operation failed." translation="Операция переноса изменений не удалась." />
+	<label commandName="Cbu_VER_MISMATCH_LINEAGE_URN" devLabel="Version's lineangeUrn does not match the Lineage's urn." translation="LineangeUrn версии не соответствует урне Lineage." />
+	<label commandName="Cbu_VER_MISMATCH_LINEAGE_URN_ccy" devLabel="Change's lineangeUrn does not match the Lineage's urn." translation="LineangeUrn изменения не соответствует урне Lineage." />
+	<label commandName="Cbu_VER_MISMATCH_MIMETYPE" devLabel="The new version's MIME type must match the previous version's MIME type." translation="Тип MIME новой версии должен совпадать с типом MIME предыдущей версии." />
+	<label commandName="Cbu_VER_MISMATCH_MIMETYPE_ccy" devLabel="A MIME Type can not be changed while committing edits." translation="Тип MIME не может быть изменен во время внесения изменений." />
+	<label commandName="Cbu_VER_NULL_COLLECTION" devLabel="No Versions specified." translation="Версии не указаны." />
+	<label commandName="Cbu_VER_NULL_COLLECTION_ccy" devLabel="No Changes specified." translation="Никаких изменений не указано." />
+	<label commandName="Cbu_VER_NULL_OBJECT" devLabel="Empty Version specified." translation="Указана пустая версия." />
+	<label commandName="Cbu_VER_NULL_OBJECT_ccy" devLabel="Empty Change specified." translation="Указано пустое изменение." />
+	<label commandName="Cbu_VER_TRANSLATION_FAILURE" devLabel="Call to translation failed for Version." translation="Не удалось выполнить вызов перевода для версии." />
+	<label commandName="Cbu_VER_TRANSLATION_FAILURE_ccy" devLabel="Call to translation failed for Change." translation="Не удалось выполнить вызов перевода для изменения." />
+	<label commandName="Cbu_VIEWING_SERVICE_BAD_REQUEST" devLabel="Bad request sent to Viewing service." translation="В службу просмотра отправлен неверный запрос." />
+	<label commandName="Cbu_VIEWING_SERVICE_ERROR" devLabel="Failed to register with derivative service." translation="Не удалось зарегистрироваться в производной службе." />
+	<label commandName="Cbu_VIEWING_SERVICE_REQUEST_TIMEDOUT" devLabel="Request to Viewing service took too long. Pleas try again." translation="Запрос на услугу просмотра занял слишком много времени. Пожалуйста, попробуйте еще раз." />
+	<label commandName="Cbu_VIEWING_UNKNOWN_FORMAT" devLabel="The format of the file is unknown." translation="Формат файла неизвестен." />
+	<label commandName="Cbu_VIEWING_UNSUPPORTED_FORMAT" devLabel="The format passed in unsupported for registration." translation="Формат передан неподдерживаемым для регистрации." />
+	<label commandName="Cbu_VIEWING_UNSUPPORTED_STORAGE_TYPE" devLabel="The storage type unsupported for registration." translation="Тип хранилища не поддерживается для регистрации." />
+	<label commandName="CeInfoHeading" devLabel="Collaborative editing is on the way" translation="Совместное редактирование уже в пути" />
+	<label commandName="CeInfoMessage" devLabel="On %2%, this hub (%1%) will be updated to support collaborative editing, giving you access to enhancements to the BOM, Properties, and History experiences." translation="В версии %2% этот хаб (%1%) будет обновлен для поддержки совместного редактирования, предоставляя вам доступ к усовершенствованиям функций спецификации, свойств и истории." />
+	<label commandName="CeLearnMore" devLabel="Learn More" translation="Узнать больше" />
+	<label commandName="CeMoreInfo" devLabel="More info" translation="Дополнительная информация" />
+	<label commandName="CeRestartFusion" devLabel="Restart Fusion" translation="Перезапустить Fusion" />
+	<label commandName="CeRestartHeading" devLabel="Restart required" translation="Требуется перезагрузка" />
+	<label commandName="CeRestartMessage" devLabel="Collaborative editing is now enabled for %1%. Restart Fusion now so you can start enjoying enhancements to the BOM, Properties, and History experiences." translation="Совместное редактирование теперь включено для %1%. Перезапустите Fusion сейчас, чтобы начать пользоваться улучшениями в спецификациях, свойствах и истории." />
+	<label commandName="CeSuccessHeading" devLabel="Collaborative editing is ready to use" translation="Совместное редактирование готово к использованию" />
+	<label commandName="CeSuccessMessage" devLabel="%1% has been updated and now supports collaborative editing. You can now start enjoying enhancements to the BOM, Properties, and History experiences." translation="%1% был обновлен и теперь поддерживает совместное редактирование. Теперь вы можете начать пользоваться улучшениями в функциях спецификации, свойств и истории." />
+	<label commandName="CeWarningHeading" devLabel="Collaborative editing will be enabled in %1% days" translation="Совместное редактирование будет доступно через %1%." />
+	<label commandName="CloudBrowserActivateDocumentAtLimit" devLabel="The document can't be activated since the maximum number of active documents has been reached" translation="Документ не может быть активирован, так как достигнуто максимальное количество активных документов." />
+	<label commandName="CloudBrowserActivateDocumentNoHub" devLabel="This document does not appear to be associated with a hub and can not be activated" translation="Этот документ не связан с хабом и не может быть активирован." />
+	<label commandName="CloudBrowserActivateDocumentNotSupported" devLabel="This document type does not support activation" translation="Этот тип документа не поддерживает активацию." />
+	<label commandName="CloudBrowserActivateDocumentReadOnly" devLabel="This document is read-only and can not be activated" translation="Этот документ доступен только для чтения и не может быть активирован." />
+	<label commandName="CloudBrowserCantGetCapacitySettingsForActivate" devLabel="Unable to activate the document at this time" translation="В настоящее время невозможно активировать документ" />
+	<label commandName="CloudBrowserCantGetCapacitySettingsForDeactivate" devLabel="Unable to deactivate the document at this time" translation="В настоящее время невозможно деактивировать документ." />
+	<label commandName="CloudBrowserDeactivateDocumentNotSupported" devLabel="This document type does not support deactivation" translation="Этот тип документа не поддерживает деактивацию" />
+	<label commandName="CloudBrowserInvalidLineageIdForActivate" devLabel="Unable to activate the document at this time" translation="В настоящее время невозможно активировать документ" />
+	<label commandName="CloudBrowserInvalidLineageIdForDeactivate" devLabel="Unable to deactivate the document at this time" translation="В настоящее время невозможно деактивировать документ." />
+	<label commandName="CommentErrorMessageInformationText" devLabel="Click here to view error message." translation="Нажмите здесь, чтобы просмотреть сообщение об ошибке." />
+	<label commandName="CommentErrorTitle" devLabel="Comment Error Message" translation="Сообщение об ошибке комментария" />
+	<label commandName="CommentNoCurrentUser" devLabel="Cannot get current user" translation="Невозможно получить текущего пользователя" />
+	<label commandName="CommentNoLocalFile" devLabel="The local file does not exist" translation="Локальный файл не существует" />
+	<label commandName="Create_team_hub_fail" devLabel="Create team hub failed with error" translation="Создать хаб команды не удалось из-за ошибки." />
+	<label commandName="DeleteCommentFailed" devLabel="Delete comment failed" translation="Удалить комментарий не удалось" />
+	<label commandName="FailedToFetchFolderContents" devLabel="Failed to fetch folder contents" translation="Не удалось получить содержимое папки." />
+	<label commandName="GroupCollImpl_AutodeskHealthDashboardName" devLabel="Autodesk Health Dashboard" translation="Панель мониторинга Autodesk Health" />
+	<label commandName="IRMissingUserName" devLabel="Unknown team member" translation="Неизвестный член команды" />
+	<label commandName="InsufficientUserPermisionsToCreateStandardComponentsLibrary" devLabel="This user does not have sufficient permissions to create the Standard Components library. To do so, the user must have either Administrator or Member permissions. Alternatively, another user with the required permissions must create the Standard Components library by inserting a fastener into an assembly design." translation="У этого пользователя недостаточно прав для создания библиотеки стандартных компонентов. Для этого пользователь должен иметь права администратора или участника. Альтернативно, другой пользователь с необходимыми разрешениями должен создать библиотеку стандартных компонентов, вставив крепеж в конструкцию сборки." />
+	<label commandName="MDActiveDocProjectReason" devLabel="A list of your editable documents" translation="Список ваших редактируемых документов" />
+	<label commandName="MDConvertToFusionDesign" devLabel="Convert to Fusion design" translation="Преобразование в дизайн Fusion" />
+	<label commandName="MDConvertToFusionInsufficientPermissionTooltip" devLabel="You need to be at least a reader in the source folder and an editor in the destination folder to convert. Contact your hub admin." translation="Для конвертации вам необходимо быть как минимум читателем в исходной папке и редактором в папке назначения. Свяжитесь с администратором вашего хаба." />
+	<label commandName="MDConvertToFusionReadOnlyTooltip" devLabel="Not available in Read-Only mode" translation="Недоступно в режиме «Только чтение»." />
+	<label commandName="MDCopy" devLabel="Copy" translation="Копировать" />
+	<label commandName="MDCreateDrawing" devLabel="Create Drawing" translation="Создать рисунок" />
+	<label commandName="MDCreateFusionDesign" devLabel="Create Fusion Design" translation="Создать фьюжн-дизайн" />
+	<label commandName="MDCreateMilestone" devLabel="Create Milestone" translation="Создать веху" />
+	<label commandName="MDCreateMilestone_ccy" devLabel="Create Version" translation="Создать версию" />
+	<label commandName="MDCreateVersionConfiguredDesignTooltip" devLabel="&lt;b&gt;Create Version&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Marks the current state of each Configuration in the Configured Design as a significant iteration." translation="&lt;b&gt; Создать версию &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Отмечает текущее состояние каждой конфигурации в сконфигурированном проекте как значительную итерацию." />
+	<label commandName="MDGoTo" devLabel="Show in Location" translation="Показать в местоположении" />
+	<label commandName="MDImportNewVersion" devLabel="Import New Version" translation="Импортировать новую версию" />
+	<label commandName="MDImportNewVersion_ccy" devLabel="Import New Change" translation="Импортировать новое изменение" />
+	<label commandName="MDInsert" devLabel="Insert into Current Design" translation="Вставить в текущий проект" />
+	<label commandName="MDInspect" devLabel="Inspect Assembly" translation="Осмотр сборки" />
+	<label commandName="MDMove" devLabel="Move" translation="Переместить" />
+	<label commandName="MDMoveToTrash" devLabel="Move to Trash" translation="Отправить в корзину" />
+	<label commandName="MDMyActiveDocData" devLabel="My Editable Documents" translation="Мои редактируемые документы" />
+	<label commandName="MDMyRecentData" devLabel="My Recent Data" translation="Мои последние данные" />
+	<label commandName="MDOfflineCache" devLabel="Add to Offline Cache" translation="Добавить в автономный кэш" />
+	<label commandName="MDOpen" devLabel="Open" translation="Открыть" />
+	<label commandName="MDRecentProjectReason" devLabel="A list of what you've recently been working on" translation="Список того, над чем вы недавно работали" />
+	<label commandName="MDRelease" devLabel="Release" translation="Релиз" />
+	<label commandName="MDRename" devLabel="Rename" translation="Переименовать" />
+	<label commandName="MDSharePublicLink" devLabel="Share Link" translation="Поделиться ссылкой" />
+	<label commandName="MDShowHistory" devLabel="Show History" translation="Показать историю" />
+	<label commandName="MDUpdateFile" devLabel="Update" translation="Обновить" />
+	<label commandName="MDUploadNewVersion" devLabel="Upload New Version" translation="Загрузить новую версию" />
+	<label commandName="MDUploadNewVersion_ccy" devLabel="Upload New Change" translation="Загрузить новое изменение" />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="MimeTypeDisplayNameEagleFiles" devLabel="ECAD File" translation="ECAD-файл" />
+	<label commandName="MimeTypeDisplayNameFusionDesign" devLabel="Fusion Design" translation="Фьюжн-дизайн" />
+	<label commandName="MimeTypeDisplayNameFusionDrawing" devLabel="Fusion Drawing" translation="Фьюжн-рисунок" />
+	<label commandName="MimeTypeDisplayNameFusionDrawingTemplate" devLabel="Fusion Drawing Template" translation="Шаблон чертежа слияния" />
+	<label commandName="MimeTypeDisplayNameFusionElectronicDesign" devLabel="Fusion Electronics Design" translation="Дизайн термоядерной электроники" />
+	<label commandName="MimeTypeDisplayNameFusionElectronicLibrary" devLabel="Fusion Electronics Library" translation="Библиотека термоядерной электроники" />
+	<label commandName="MimeTypeDisplayNameFusionPCB" devLabel="Fusion PCB" translation="Сплавляемая печатная плата" />
+	<label commandName="MimeTypeDisplayNameFusionSchematic" devLabel="Fusion Schematic" translation="Схема синтеза" />
+	<label commandName="MimeTypeDisplayNameFusionVirtualDesign" devLabel="Fusion Design (Virtual)" translation="Фьюжн-дизайн (виртуальный)" />
+	<label commandName="MimeTypeDisplayNameImage" devLabel="Image" translation="Изображение" />
+	<label commandName="MimeTypeDisplayNameInventorAssemblyFiles" devLabel="Inventor assembly files" translation="Файлы сборки Inventor" />
+	<label commandName="MimeTypeDisplayNameInventorPartFiles" devLabel="Inventor part files" translation="Файлы деталей Inventor" />
+	<label commandName="MimeTypeDisplayNamePrtFiles" devLabel="Prt files" translation="Прт-файлы" />
+	<label commandName="MimeTypeDisplayNameSetupSheet" devLabel="Setup Sheet" translation="Лист настройки" />
+	<label commandName="MimeTypeDisplayNameSetupSheetConfig" devLabel="Setup Sheet Configuration" translation="Конфигурация листа настройки" />
+	<label commandName="MimeTypeDisplayNameSolidEdgeFiles" devLabel="SolidEdge files" translation="Файлы SolidEdge" />
+	<label commandName="MimeTypeDisplayNameSolidWorksPartFiles1" devLabel="SolidWorks&lt;font size=&quot;1&quot;&gt;&lt;sup&gt;®&lt;/sup&gt;&lt;/font&gt; part files" translation="Файлы деталей SolidWorks &lt;font size=&quot;1&quot;&gt; &lt;sup&gt; ® &lt;/sup&gt; &lt;/font&gt;" />
+	<label commandName="MimeTypeDisplayNameSolidworksAssemblyFiles" devLabel="SolidWorks assembly files" translation="Файлы сборки SolidWorks" />
+	<label commandName="MimeTypeDisplayNameStepFiles" devLabel="Step files" translation="Шаговые файлы" />
+	<label commandName="NoCloudInfo" devLabel="Cloud information is not ready yet" translation="Информация об облаке еще не готова" />
+	<label commandName="NoSavedDocument" devLabel="No active document or the document is not saved yet" translation="Нет активного документа или документ еще не сохранен." />
+	<label commandName="OperationFailed" devLabel="Operation Failed" translation="Операция не удалась" />
+	<label commandName="PostCommentFailed" devLabel="Post comment failed" translation="Опубликовать комментарий не удалось" />
+	<label commandName="QueryCommentsFailed" devLabel="Query comments failed" translation="Не удалось запросить комментарии." />
+	<label commandName="SuggestRefresh_Details" devLabel="Something went wrong. Try clicking Refresh.&lt;br&gt;If the problem persists, check the " translation="Что-то пошло не так. Попробуйте нажать «Обновить». &lt;br&gt; Если проблема не устранена, проверьте" />
+	<label commandName="SystemForbiddenChars_forbiddenChars" devLabel="The name contains one or more unsupported characters: \/:*?&quot;&lt;&gt;|" translation="Имя содержит один или несколько неподдерживаемых символов: \/:*?&quot;&lt;&gt;|" />
+	<label commandName="UnknownPromotedLineage" devLabel="Unknown Name" translation="Неизвестное имя" />
+	<label commandName="UnknownPromotedLineageDesc" devLabel="Please refresh the data panel to retrieve information about this file." translation="Пожалуйста, обновите панель данных, чтобы получить информацию об этом файле." />
+	<label commandName="UpdateCommentFailed" devLabel="Update comment failed" translation="Не удалось обновить комментарий." />
+	<label commandName="UserSavedDescription" devLabel="User Saved" translation="Пользователь сохранен" />
+	<label commandName="copyItemMessageMultiCopy" devLabel="%1% items finished copying at %2%." translation="Копирование элементов %1% завершилось на %2%." />
+	<label commandName="copyItemMessageSingleCopy" devLabel="%1% finished copying at %2%." translation="%1% завершил копирование на %2%." />
+	<label commandName="copyJobCompleteHeading" devLabel="Copy Complete" translation="Копирование завершено" />
+	<label commandName="copyJobFailedDependencyUnavailable" devLabel="Unable to copy your data at this time. Please try again later." translation="В настоящее время невозможно скопировать ваши данные. Пожалуйста, повторите попытку позже." />
+	<label commandName="copyJobFailedDestinationFolderLimit" devLabel="Copy will result in over 20,000 items in the destination folder, which is not supported. Either make room in the destination folder, or choose a different location to copy to." translation="При копировании в папке назначения окажется более 20 000 элементов, что не поддерживается. Либо освободите место в папке назначения, либо выберите другое место для копирования." />
+	<label commandName="copyJobFailedEntitlementIssue" devLabel="It looks like there's a problem with your subscription. It's possible it has expired and no longer supports copy." translation="Похоже, возникла проблема с вашей подпиской. Возможно, срок его действия истек и копирование больше не поддерживается." />
+	<label commandName="copyJobFailedFileLimit" devLabel="There are over 5,000 items to copy, which is not supported. Reduce the number of items and try again." translation="Необходимо скопировать более 5000 элементов, что не поддерживается. Уменьшите количество элементов и повторите попытку." />
+	<label commandName="copyJobFailedHeadingNoRelatedData" devLabel="Unable to copy %1%." translation="Невозможно скопировать %1%." />
+	<label commandName="copyJobFailedHeadingPhrased" devLabel="Unable to copy %1%, and related data." translation="Невозможно скопировать %1% и связанные данные." />
+	<label commandName="copyJobFailedHeadingPhrasedWithDrawings" devLabel="Unable to copy %1%, %2% %3%, and related data." translation="Невозможно скопировать %1%, %2%, %3% и связанные данные." />
+	<label commandName="copyJobFailedHeadingWithDrawingsNoRelatedData" devLabel="Unable to copy %1% and %2% %3%." translation="Невозможно скопировать %1% и %2% %3%." />
+	<label commandName="copyJobFailedHeadingWithDrawingsPossessivePlural" devLabel="Unable to copy %1% and their related drawings." translation="Невозможно скопировать %1% и связанные с ним рисунки." />
+	<label commandName="copyJobFailedHeadingWithDrawingsPossessiveSingular" devLabel="Unable to copy %1% and its related drawings." translation="Невозможно скопировать %1% и связанные с ним рисунки." />
+	<label commandName="copyJobFailedMovedOrDeleted" devLabel="Some items were deleted or moved during the copy process." translation="Некоторые элементы были удалены или перемещены в процессе копирования." />
+	<label commandName="copyJobFailedOutOfDateReference" devLabel="Some assemblies reference out-of-date components. Open these assemblies and update their references before copying them." translation="Некоторые сборки ссылаются на устаревшие компоненты. Откройте эти сборки и обновите их ссылки перед копированием." />
+	<label commandName="copyJobFailedOutOfDateReferenceLearnMore" devLabel="Learn more" translation="Узнать больше" />
+	<label commandName="copyJobFailedPermissionDenied" devLabel="It looks like your permissions have changed for one or both of these folders. You need to be at least a reader in the source folder and an editor in the destination folder to copy and paste." translation="Похоже, ваши разрешения изменились для одной или обеих этих папок. Для копирования и вставки вам нужно быть как минимум читателем в исходной папке и редактором в папке назначения." />
+	<label commandName="copyJobFailedUnknown" devLabel="There is a technical issue that is preventing copy right now. Please try again later." translation="Существует техническая проблема, которая не позволяет копировать прямо сейчас. Пожалуйста, повторите попытку позже." />
+	<label commandName="copyJobItemsCombinedCount" devLabel="%1% designs and folders" translation="Дизайны и папки %1%" />
+	<label commandName="copyJobItemsDesignPlural" devLabel="%1% designs" translation="Проекты %1%" />
+	<label commandName="copyJobItemsDesignSingular" devLabel="%1% design" translation="Дизайн %1%" />
+	<label commandName="copyJobItemsFolderPlural" devLabel="%1% folders" translation="Папки %1%" />
+	<label commandName="copyJobItemsFolderSingular" devLabel="%1% folder" translation="папка %1%" />
+	<label commandName="copyJobMultipleDrawings" devLabel="drawings" translation="рисунки" />
+	<label commandName="copyJobSingleDrawing" devLabel="drawing" translation="Чертёж" />
+	<label commandName="copyJobStartHeading" devLabel="Copy Started" translation="Копирование началось" />
+	<label commandName="destinationFolderPlaceholder" devLabel="&lt;destination folder name&gt;" translation="&lt;destination folder name&gt;" />
+	<label commandName="documentPreSavePermissionErrorMsg" devLabel="You do not have permission to save to this location." translation="У вас нет разрешения на сохранение в этом месте." />
+	<label commandName="fremontCopyJobCompleteMessagePhrasedShortData" devLabel="%1% and data finished copying to %2% at %3%." translation="%1% и копирование данных в %2% завершилось на %3%." />
+	<label commandName="fremontCopyJobStartMessagePhrased" devLabel="Copy of &lt;b&gt;%1%&lt;/b&gt; to &lt;b&gt;%2%&lt;/b&gt; started at %3%. This may take several minutes. We will notify you when it is finished." translation="Копирование &lt;b&gt; %1% &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; началось с %3% . Это может занять несколько минут. Мы сообщим вам, когда оно будет завершено." />
+	<label commandName="fremontCopyJobStartMessagePhrasedAndData" devLabel="Copy of &lt;b&gt;%1% and related data&lt;/b&gt; to &lt;b&gt;%2%&lt;/b&gt; started at %3%. This may take several minutes. We will notify you when it is finished." translation="Копирование &lt;b&gt; %1% и связанных данных с &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; началось с %3% . Это может занять несколько минут. Мы сообщим вам, когда оно будет завершено." />
+	<label commandName="fremontCopyJobStartMessagePhrasedWithDrawings" devLabel="Copy of &lt;b&gt;%1% and all related drawings&lt;/b&gt; to &lt;b&gt;%2%&lt;/b&gt; started at %3%. This may take several minutes. We will notify you when it is finished." translation="Копирование &lt;b&gt; %1% и всех связанных с ним чертежей от &lt;/b&gt; до &lt;b&gt; %2% &lt;/b&gt; началось с %3%. Это может занять несколько минут. Мы сообщим вам, когда оно будет завершено." />
+	<label commandName="fremontCopyJobStartMessagePhrasedWithDrawingsAndData" devLabel="Copy of &lt;b&gt;%1% and all related drawings and data&lt;/b&gt; to &lt;b&gt;%2%&lt;/b&gt; started at %3%. This may take several minutes. We will notify you when it is finished." translation="Копирование &lt;b&gt; %1% и всех связанных с ним чертежей и данных от &lt;/b&gt; до &lt;b&gt; %2% &lt;/b&gt; началось в %3%. Это может занять несколько минут. Мы сообщим вам, когда оно будет завершено." />
+	<label commandName="fremontCopyJobStartMessagePhrasedWithDrawingsAndDataCombined" devLabel="Copy of &lt;b&gt;%1%, with their related drawings and data,&lt;/b&gt; to &lt;b&gt;%2%&lt;/b&gt; started at %3%. This may take several minutes. We will notify you when it is finished." translation="Копия &lt;b&gt; %1% с соответствующими рисунками и данными, от &lt;/b&gt; до &lt;b&gt; %2% &lt;/b&gt; началась с %3%. Это может занять несколько минут. Мы сообщим вам, когда оно будет завершено." />
+	<label commandName="openCopyLinkText" devLabel="Open copy" translation="Открыть копию" />
+</Resource>

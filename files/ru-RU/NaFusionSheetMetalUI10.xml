@@ -1,0 +1,818 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="ActivateFlatPattern" devLabel="Activate" translation="Активировать" />
+	<label commandName="AddBaseFlangeSelection" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddBaseFlangeSelectionButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="AddContourFlangeJoinSelection" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddContourFlangeJoinSelectionButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="AddContourFlangeSelection" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddContourFlangeSelectionButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="AddEdgeFlangeSelection" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddEdgeFlangeSelectionButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="AddEdgeFlangeSelectionButtonToObject" devLabel="Add selection set
+In 'To Object' mode, only one edge can be selected for the flange." translation="Добавить набор выбора
+В режиме «К объекту» для фланца можно выбрать только одно ребро." />
+	<label commandName="AddHemFlangeSelection" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddHemFlangeSelectionButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="AddTCI" devLabel="Add" translation="Добавлять" />
+	<label commandName="AddTableSelectionSetButton" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="BaseFlangeInputSelsDesc" devLabel="Select closed sketch profiles or planar faces to create flange." translation="Выберите замкнутые профили эскиза или плоские грани для создания фланца." />
+	<label commandName="BaseFlangeInputSelsLabel" devLabel="Profiles" translation="Профили" />
+	<label commandName="BaseFlangeInputSelsTooltipTitle" devLabel="Profiles" translation="Профили" />
+	<label commandName="BaseFlangeOneSideDesc" devLabel="Extrudes a flat sheet metal material to one side of the sketch profile." translation="Выдавливает плоский листовой металл на одну сторону профиля эскиза." />
+	<label commandName="BaseFlangeOtherSideDesc" devLabel="Extrudes a flat sheet metal material to the opposite side of the sketch profile." translation="Вытягивает плоский листовой металл на противоположную сторону профиля эскиза." />
+	<label commandName="BaseFlangeSymmetricDesc" devLabel="Extrudes a flat sheet metal material evenly on both sides of the sketch profile." translation="Равномерно выдавливает плоский листовой металл по обеим сторонам профиля эскиза." />
+	<label commandName="BaseFlangeTable" devLabel="Base Flange table" translation="Таблица базовых фланцев" />
+	<label commandName="BaseFlangeTitle" devLabel="Base Flange" translation="Базовый фланец" />
+	<label commandName="BendAdjacent" devLabel="Adjacent" translation="Соседний" />
+	<label commandName="BendAdjacentDesc" devLabel="Places the bend so that it starts at the selected edge on the flange." translation="Размещает изгиб так, чтобы он начинался у выбранного рёбра фланца." />
+	<label commandName="BendAngleMigration" devLabel="Bend angle parameter migration" translation="Миграция параметра угла изгиба" />
+	<label commandName="BendAngleParamMigration" devLabel="In some Fold features, the Bend Angle parameter has been automatically updated to reflect the correct flip condition from older Fusion version. Component geometry is not affected but it is recommended to verify the body and angle parameters for correct output." translation="В некоторых функциях сгиба параметр «Угол изгиба» был автоматически обновлен, чтобы отразить правильное условие переворота из старой версии Fusion. Геометрия компонента не затрагивается, но рекомендуется проверить параметры тела и угла для правильного вывода." />
+	<label commandName="BendInside" devLabel="Inside" translation="Внутри" />
+	<label commandName="BendInsideDesc" devLabel="Places the bend inward, so it starts inside the outer edges of the base and new flange." translation="Размещает изгиб внутрь, так что он начинается внутри внешних рёбер основания и нового фланца." />
+	<label commandName="BendLine" devLabel="Bend line %1%" translation="Линия сгиба %1%" />
+	<label commandName="BendOutside" devLabel="Outside" translation="Снаружи" />
+	<label commandName="BendOutsideDesc" devLabel="Places the bend so it extends beyond the inner edges of the base and new flange." translation="Размещает изгиб так, чтобы он выходил за внутренние рёбра основания и нового фланца." />
+	<label commandName="BendRadiusInput" devLabel="Bend radius" translation="Радиус изгиба" />
+	<label commandName="BendRadiusInputDesc" devLabel="Specifies a distance from the inner surface of the sheet to the center of the bend. This controls how tightly the material bends and affects both strength and appearance." translation="Задает расстояние от внутренней поверхности листа до центра сгиба. Это контролирует, насколько сильно материал сгибается, и влияет как на прочность, так и на внешний вид." />
+	<label commandName="BendReliefDepthDefault" devLabel="" translation="" />
+	<label commandName="BendReliefRemnant" devLabel="Relief remnant" translation="Рельефный остаток" />
+	<label commandName="BendReliefRemnantDesc" devLabel="Specify the relief remnant value to override the sheet metal rule." translation="Укажите значение остатка рельефа, чтобы переопределить правило обработки листового металла." />
+	<label commandName="BendRowGroupName" devLabel="Bend line %1%" translation="Линия сгиба %1%" />
+	<label commandName="BendSelectionCmdInputSelect" devLabel="Select" translation="Выбрать" />
+	<label commandName="BendSelectionCmdInputSelected" devLabel="selected" translation="выбрано" />
+	<label commandName="BendTangent" devLabel="Tangent" translation="Касательность" />
+	<label commandName="BendTangentDesc" devLabel="Places the bend so that it is tangent to the selected edge on the flange." translation="Размещает изгиб так, чтобы он касался выбранной кромки фланца." />
+	<label commandName="BendTrimToBendDesc" devLabel="Trims the material back to a perpendicular cut at the bend zone." translation="Обрезает материал до перпендикулярного разреза в зоне сгиба." />
+	<label commandName="BooleanTypeOperation" devLabel="Operation" translation="Операция" />
+	<label commandName="CFAgainstExtrudeDistance" devLabel="Distance 2" translation="Расстояние 2" />
+	<label commandName="CFAgainstExtrudeDistanceInputDesc" devLabel="Specify the distance to extrude the selected profile from its center to one side." translation="Укажите расстояние выдавливания выбранного профиля от его центра в одну сторону." />
+	<label commandName="CFExtentDirectionType" devLabel="Direction" translation="Направление" />
+	<label commandName="CFExtrudeDistanceInpuSideOnetDesc" devLabel="Specify the distance to extrude the selected profile from its center to one side." translation="Укажите расстояние выдавливания выбранного профиля от его центра в одну сторону." />
+	<label commandName="CFExtrudeDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="CFExtrudeDistanceInputDesc" devLabel="Specify the distance to extrude the selected profile." translation="Укажите расстояние выдавливания выбранного профиля." />
+	<label commandName="CFExtrudeDistanceInputSideOne" devLabel="Distance 1" translation="Расстояние 1" />
+	<label commandName="CFHalfLength" devLabel="Half length" translation="Половина длины" />
+	<label commandName="CFHalfLengthTooltip" devLabel="Extrudes the specified distance to each side." translation="Выдавливает указанное расстояние в каждую сторону." />
+	<label commandName="CFSymmetricMeasurementType" devLabel="Measurement" translation="Измерение" />
+	<label commandName="CFWholeLength" devLabel="Whole length" translation="Вся длина" />
+	<label commandName="CFWholeLengthTooltip" devLabel="Extrudes half the specified distance to each side." translation="Выдавливает половину указанного расстояния в каждую сторону." />
+	<label commandName="CS2MEnableDH" devLabel="  Capture design history  " translation="Сохранение истории дизайна" />
+	<label commandName="CS2MEnableDHWarningMsg" devLabel="Before you can use the &lt;b&gt;Sheet Metal&lt;/b&gt; tools, you must switch to &lt;b&gt;Parametric Modeling mode&lt;/b&gt;. This will capture the design history as parametric features in the &lt;b&gt;Timeline&lt;/b&gt;. &lt;br&gt;&lt;/br&gt; &lt;br&gt;Capture design history?&lt;/br&gt; &lt;br&gt;&lt;/br&gt;" translation="Прежде чем вы сможете использовать инструменты &lt;b&gt; Sheet Metal &lt;/b&gt;, необходимо переключиться в режим параметрического моделирования &lt;b&gt; &lt;/b&gt;. Это позволит сохранить историю проектирования в виде параметрических элементов на временной шкале &lt;b&gt; &lt;/b&gt;.  &lt;br&gt; &lt;/br&gt; &lt;br&gt; Собрать историю проектирования? &lt;/br&gt; &lt;br&gt; &lt;/br&gt;" />
+	<label commandName="CS2MWarningTitle" devLabel="Parametric Modeling mode" translation="Режим параметрического моделирования" />
+	<label commandName="CUT_PASTE_GROUP_WITH_DEP_SMFEATURES_NOTSUPPORTED_TITLE" devLabel="Cannot move group in Browser" translation="Невозможно переместить группу в браузере" />
+	<label commandName="CUT_PASTE_SKETCH_WITH_DEP_SMFEATURES_NOTSUPPORTED" devLabel="Sketches with dependent sheet metal features cannot be moved in the Browser or moved to a group." translation="Эскизы с зависимыми элементами листового металла нельзя переместить в браузере или в группу." />
+	<label commandName="CUT_PASTE_SKETCH_WITH_DEP_SMFEATURES_NOTSUPPORTED_TITLE" devLabel="Cannot move sketch in Browser" translation="Невозможно переместить эскиз в браузере" />
+	<label commandName="Center" devLabel="Center" translation="Центр" />
+	<label commandName="CenterDesc" devLabel="Extrudes a flat sheet metal material evenly on both sides of the sketch profile." translation="Равномерно выдавливает плоский листовой металл по обеим сторонам профиля эскиза." />
+	<label commandName="ChangingDerivedRuleFeatureFailure" devLabel="The original rule was derived from another design. Changing the rule will not affect the bodies that were derived with the rule. It will only affect new Sheet Metal bodies. 
+Some features cannot be calculated after the Rule change.  Revert the Rule change or delete the failed feature(s)." translation="Исходное правило было получено из другой конструкции. Изменение правила не повлияет на тела, полученные с помощью этого правила. Это повлияет только на новые тела из листового металла. 
+Некоторые функции не могут быть рассчитаны после изменения Правила.  Отмените изменение правила или удалите неисправные функции." />
+	<label commandName="ChangingDerivedRuleNoFailure" devLabel="The original rule was derived from another design. Changing the rule will not affect the bodies that were derived with the rule. It will only affect new Sheet Metal bodies." translation="Исходное правило было получено из другой конструкции. Изменение правила не повлияет на тела, полученные с помощью этого правила. Это повлияет только на новые тела из листового металла." />
+	<label commandName="ChordToleranceDesc" devLabel="Lets you specify the maximum distance from an arc segment to the chord that spans between its end points to determine the number of facets to create around the bend." translation="Позволяет указать максимальное расстояние от сегмента дуги до хорды, проходящей между его конечными точками, чтобы определить количество граней, создаваемых вокруг изгиба." />
+	<label commandName="ChordToleranceInfo" devLabel="Chord tolerance" translation="Допуск хорды" />
+	<label commandName="ChordToleranceValue" devLabel="Chord tolerance" translation="Допуск хорды" />
+	<label commandName="ChordToleranceValueDesc" devLabel="Specify the maximum chord distance value to determine the number of facets to create around the bend." translation="Укажите максимальное значение расстояния хорды, чтобы определить количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="CmMKS" devLabel="Centimeter" translation="Сантиметр" />
+	<label commandName="CommandsInsideUnfold" devLabel="You must refold your design before continuing." translation="Прежде чем продолжить, вам необходимо перевернуть свой дизайн." />
+	<label commandName="ContinueWithSave" devLabel="Continue" translation="Продолжить" />
+	<label commandName="ContourFlangeInputSelsDesc" devLabel="Select sheet metal edges or sketch profiles to create flange." translation="Выберите кромки листового металла или эскизные профили для создания фланца." />
+	<label commandName="ContourFlangeJoinTable" devLabel="Contour Flange join table" translation="Стол для соединения контурных фланцев" />
+	<label commandName="ContourFlangeJoinWidth1" devLabel="Distance 1" translation="Расстояние 1" />
+	<label commandName="ContourFlangeJoinWidth2" devLabel="Distance 2" translation="Расстояние 2" />
+	<label commandName="ContourFlangeOneSideDesc" devLabel="Extrudes sheet metal material to one side of the sketch profile." translation="Вытягивает листовой металл к одной стороне профиля эскиза." />
+	<label commandName="ContourFlangeOtherSideDesc" devLabel="Extrudes sheet metal material to the opposite side of the sketch profile." translation="Выдавливает листовой металл на противоположную сторону профиля эскиза." />
+	<label commandName="ContourFlangeSymmetricDesc" devLabel="Extrudes sheet metal material evenly on both sides of the sketch profile." translation="Равномерно выдавливает листовой металл по обеим сторонам профиля эскиза." />
+	<label commandName="ContourFlangeTable" devLabel="Contour Flange table" translation="Таблица контурных фланцев" />
+	<label commandName="ContourFlangeTitle" devLabel="Contour Flange" translation="Отбортовка по контуру" />
+	<label commandName="ConvToSMBaseFaceSelection" devLabel="Select a base face to infer body thickness." translation="Выберите базовую грань, чтобы определить толщину тела." />
+	<label commandName="ConvertToSheetMetalEdit" devLabel="Edit Convert to Sheet Metal" translation="Редактировать Преобразовать в листовой металл" />
+	<label commandName="ConvertToSheetMetalMissingBaseFace" devLabel="Missing base face." translation="Отсутствует базовое грань." />
+	<label commandName="CopyPasteNotSupportedForSheetMetalBodiesMainMsg" devLabel="Copy and paste of sheet metal bodies is not supported in order to maintain sheet metal rules." translation="Копирование и вставка тел из листового металла не поддерживается для соблюдения правил обработки листового металла." />
+	<label commandName="CopyPasteNotSupportedForSheetMetalBodiesSubMsg" devLabel="Copy at the sheet metal component level instead." translation="Вместо этого копируйте на уровне компонента листового металла." />
+	<label commandName="CopyPasteOfSMBodyInUnfoldRefoldModeSubMsg" devLabel="To create a copy of a sheet metal component, refold the model or roll the timeline back to a folded state, then copy at the sheet metal component level." translation="Чтобы создать копию компонента из листового металла, повторно согните модель или отверните временную шкалу обратно в сложенное состояние, а затем скопируйте на уровне компонента из листового металла." />
+	<label commandName="CopyPasteRuleInUnfolRefoldModeMainMsg" devLabel="Sorry, components cannot be copied while a sheet metal body is unfolded." translation="К сожалению, компоненты невозможно скопировать, пока тело из листового металла развернуто." />
+	<label commandName="CopyPasteRuleInUnfolRefoldModeSubMsg" devLabel="Refold the model or roll the timeline back to a folded state to copy components." translation="Сверните модель или верните временную шкалу обратно в сложенное состояние, чтобы скопировать компоненты." />
+	<label commandName="CornerAlignedWidthExtents" devLabel="Aligned" translation="Выровнено" />
+	<label commandName="CornerAlignedWidthExtentsDesc" devLabel="Extends the corner closure along the flange edges, aligned with the edge direction." translation="Удлиняет угловое закрытие вдоль кромок фланца, выравнивая их по направлению кромки." />
+	<label commandName="CornerAlignmentOverlap" devLabel="Overlap gap" translation="Зазор перекрытия" />
+	<label commandName="CornerAlignmentOverlapDesc" devLabel="Extends one flange at the corner to cover part or all of the adjacent flange thickness." translation="Удлиняет один фланец в углу, чтобы покрыть часть или всю толщину соседнего фланца." />
+	<label commandName="CornerAlignmentSeparator" devLabel="Alignment separator" translation="Разделитель выравнивания" />
+	<label commandName="CornerAlignmentSeparatorDesc" devLabel="Alignment separator" translation="Разделитель выравнивания" />
+	<label commandName="CornerAlignmentSymetric" devLabel="Symmetric gap" translation="Симметричный зазор" />
+	<label commandName="CornerAlignmentSymetricDesc" devLabel="Extends both flanges at the corner, maintaining a centered gap." translation="Удлиняет оба фланца в углу, сохраняя зазор по центру." />
+	<label commandName="CornerAlignmentType" devLabel="Alignment" translation="Выравнивание" />
+	<label commandName="CornerBendSmooth" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="CornerBendSmoothDesc" devLabel="Creates a smooth spline transition between the bend edges. Visible in the flat pattern." translation="Создает плавный сплайновый переход между рёбрами сгиба. Виден в развертке." />
+	<label commandName="CornerBendStraightLine" devLabel="Straight line" translation="Прямая линия" />
+	<label commandName="CornerBendStraightLineDesc" devLabel="Creates a straight line transition between the bend zone edges, passing through the corner vertices. Visible in the flat pattern." translation="Создает прямой переход между рёбрами зоны сгиба, проходящий через угловые вершины. Виден в развертке." />
+	<label commandName="CornerBendTransitionOption" devLabel="Bend transition" translation="Изгиб перехода" />
+	<label commandName="CornerBendTransitionOptionDesc" devLabel="" translation="" />
+	<label commandName="CornerBendTrimToBend" devLabel="Trim to bend" translation="Обрезать, чтобы согнуть" />
+	<label commandName="CornerEdgeSelection" devLabel="Edges" translation="Рёбра" />
+	<label commandName="CornerEdgeSelectionDesc" devLabel="Select sheet metal edges to adjust the corner." translation="Выберите кромки листового металла, чтобы отрегулировать угол." />
+	<label commandName="CornerFlipOverlap" devLabel="Flip overlap" translation="Отразить перекрытие" />
+	<label commandName="CornerFlipOverlapDesc" devLabel="Switches the overlapping flange without changing the overlap value." translation="Переключает перекрывающийся фланец без изменения значения перекрытия." />
+	<label commandName="CornerMiterGap" devLabel="Gap" translation="Зазор" />
+	<label commandName="CornerMiterGapDefaultState" devLabel="Miter gap is default" translation="Зазор под углом по умолчанию" />
+	<label commandName="CornerMiterGapDefaultStateDesc" devLabel="Hidden state used by presets to store whether the miter gap follows the active sheet metal rule." translation="Скрытое состояние, используемое стилями для хранения информации о том, соответствует ли зазор под углом активному правилу обработки листового металла." />
+	<label commandName="CornerMiterGapDesc" devLabel="" translation="" />
+	<label commandName="CornerOverlapSlider" devLabel="Overlap" translation="Перекрытие" />
+	<label commandName="CornerOverlapSliderDesc" devLabel="Controls how much of the adjacent flange thickness is covered. Values range from 0.0 to 1.0." translation="Определяет, какая часть толщины соседнего фланца покрывается. Значения варьируются от 0,0 до 1,0." />
+	<label commandName="CornerOverrideSeparator" devLabel="Override separator" translation="Переопределить разделитель" />
+	<label commandName="CornerOverrideSeparatorDesc" devLabel="Override separator" translation="Переопределить разделитель" />
+	<label commandName="CornerOverrideThreeBendCornerGroup" devLabel="3-Bend corner override" translation="3-изгиб углового переопределения" />
+	<label commandName="CornerOverrideThreeBendCornerGroupDesc" devLabel="Lets you override the relief shape, size, and placement at corners where 3 bends intersect.
+Check to apply overrides. Uncheck to restore the values defined in the Sheet Metal Rule." translation="Позволяет переопределить форму, размер и размещение рельефа в углах пересечения трех сгибов.
+Установите флажок, чтобы применить переопределения. Снимите флажок, чтобы восстановить значения, определенные в Правиле обработки листового металла." />
+	<label commandName="CornerOverrideTwoBendCornerGroup" devLabel="2-Bend corner override" translation="2-Угловая коррекция изгиба" />
+	<label commandName="CornerOverrideTwoBendCornerGroupDesc" devLabel="Lets you override the relief shape, size, and placement at corners where 2 bends intersect.
+Check to apply overrides. Uncheck to restore the values defined in the Sheet Metal Rule." translation="Позволяет переопределить форму, размер и размещение рельефа в углах пересечения двух сгибов.
+Установите флажок, чтобы применить переопределения. Снимите флажок, чтобы восстановить значения, определенные в Правиле обработки листового металла." />
+	<label commandName="CornerPerpendicularWidthExtents" devLabel="Perpendicular" translation="Перпендикулярность" />
+	<label commandName="CornerPerpendicularWidthExtentsDesc" devLabel="Extends the corner closure perpendicular to the flange edges." translation="Удлиняет угловое закрытие перпендикулярно рёбрам фланца." />
+	<label commandName="CornerThreeBendReliefDefaultShapeFullRound" devLabel="Default (Full round)" translation="По умолчанию (Полный раунд)" />
+	<label commandName="CornerThreeBendReliefDefaultShapeFullRoundDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerThreeBendReliefDefaultShapeIntersection" devLabel="Default (Intersection)" translation="По умолчанию (пересечение)" />
+	<label commandName="CornerThreeBendReliefDefaultShapeIntersectionDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerThreeBendReliefDefaultShapeNoReplacement" devLabel="Default (No replacement)" translation="По умолчанию (без замены)" />
+	<label commandName="CornerThreeBendReliefDefaultShapeNoReplacementDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerThreeBendReliefDefaultShapeRoundWithRadius" devLabel="Default (Round with radius)" translation="По умолчанию (круглый с радиусом)" />
+	<label commandName="CornerThreeBendReliefDefaultShapeRoundWithRadiusDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerThreeBendReliefRadius" devLabel="Relief radius" translation="Радиус рельефа" />
+	<label commandName="CornerThreeBendReliefRadiusDesc" devLabel="Specifies the radius of the round bend relief cutout measured in the flat pattern." translation="Задает радиус выреза под закругленный изгиб, измеренный в развертке." />
+	<label commandName="CornerThreeBendReliefShapeFullRound" devLabel="Full round" translation="Полный раунд" />
+	<label commandName="CornerThreeBendReliefShapeFullRoundDesc" devLabel="Extends the flange edges and applies a round fillet at their intersection." translation="Удлиняет рёбра фланца и применяет скругление на их пересечении." />
+	<label commandName="CornerThreeBendReliefShapeIntersection" devLabel="Intersection" translation="Пересечение" />
+	<label commandName="CornerThreeBendReliefShapeIntersectionDesc" devLabel="Extends the flange edges to form a sharp cut at their intersection." translation="Удлиняет рёбра фланца, образуя острый разрез на их пересечении." />
+	<label commandName="CornerThreeBendReliefShapeNoReplacement" devLabel="No replacement" translation="Без замены" />
+	<label commandName="CornerThreeBendReliefShapeNoReplacementDesc" devLabel="Leaves the corner limited to the intersecting bend zones with no additional bend relief." translation="Оставляет угол ограниченным пересекающимися зонами сгиба без дополнительного ослабления сгиба." />
+	<label commandName="CornerThreeBendReliefShapeRoundWithRadius" devLabel="Round with radius" translation="Круглый с радиусом" />
+	<label commandName="CornerThreeBendReliefShapeRoundWithRadiusDesc" devLabel="Extends the flange edges to their intersection and applies a fillet with a specified radius to round the corner." translation="Удлиняет кромки фланца до их пересечения и применяет скругление заданного радиуса для скругления угла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeArcWeld" devLabel="Default (Arc weld)" translation="По умолчанию (дуговая сварка)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeArcWeldDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeLaserWeld" devLabel="Default (Laser weld)" translation="По умолчанию (лазерная сварка)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeLaserWeldDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeLinearWeld" devLabel="Default (Linear weld)" translation="По умолчанию (Линейный сварной шов)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeLinearWeldDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeRound" devLabel="Default (Round)" translation="По умолчанию (круглый)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeRoundDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeSquare" devLabel="Default (Square)" translation="По умолчанию (квадратный)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeSquareDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeTear" devLabel="Default (Tear)" translation="По умолчанию (Разрыв)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeTearDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefDefaultShapeTrimToBend" devLabel="Default (Trim to bend)" translation="По умолчанию (обрезать для изгиба)" />
+	<label commandName="CornerTwoBendReliefDefaultShapeTrimToBendDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="CornerTwoBendReliefPlacement" devLabel="Relief placement" translation="Размещение рельефа" />
+	<label commandName="CornerTwoBendReliefPlacementDesc" devLabel="" translation="" />
+	<label commandName="CornerTwoBendReliefPlacementIntersection" devLabel="Intersection" translation="Пересечение" />
+	<label commandName="CornerTwoBendReliefPlacementIntersectionDesc" devLabel="Centers the relief shape on the intersection where 2 flanges meet the base flange." translation="Центрирует форму рельефа на пересечении двух фланцев с базовым фланцем." />
+	<label commandName="CornerTwoBendReliefPlacementTangent" devLabel="Tangent" translation="Касательность" />
+	<label commandName="CornerTwoBendReliefPlacementTangentDesc" devLabel="Places a rounded relief shape so that it is tangent to the edges of 2 flanges where they meet the base flange." translation="Размещает закругленную рельефную форму так, чтобы она касалась кромок двух фланцев в месте их соединения с базовым фланцем." />
+	<label commandName="CornerTwoBendReliefPlacementVertex" devLabel="Vertex" translation="Вершина" />
+	<label commandName="CornerTwoBendReliefPlacementVertexDesc" devLabel="Centers the relief shape on the vertex where 2 flanges meet the base flange." translation="Центрирует форму рельефа по вершине, где два фланца соприкасаются с базовым фланцем." />
+	<label commandName="CornerTwoBendReliefShapeArcWeld" devLabel="Arc weld" translation="Дуговая сварка" />
+	<label commandName="CornerTwoBendReliefShapeArcWeldDesc" devLabel="Creates a blunt notch bend relief with spline edges limited by the bending area." translation="Создает рельеф сгиба тупого выреза с рёбрами сплайна, ограниченными областью сгиба." />
+	<label commandName="CornerTwoBendReliefShapeLaserWeld" devLabel="Laser weld" translation="Лазерная сварка" />
+	<label commandName="CornerTwoBendReliefShapeLaserWeldDesc" devLabel="Creates a circular notch bend relief with spline edges limited by the bending area." translation="Создает рельеф сгиба круглого выреза с рёбрами сплайна, ограниченными областью сгиба." />
+	<label commandName="CornerTwoBendReliefShapeLinearWeld" devLabel="Linear weld" translation="Линейный сварной шов" />
+	<label commandName="CornerTwoBendReliefShapeLinearWeldDesc" devLabel="Creates a V-notch bend relief limited by the bending area." translation="Создает рельеф сгиба с V-образным вырезом, ограниченный областью сгиба." />
+	<label commandName="CornerTwoBendReliefShapeOption" devLabel="Relief shape" translation="Форма рельефа" />
+	<label commandName="CornerTwoBendReliefShapeRound" devLabel="Round" translation="Круглый" />
+	<label commandName="CornerTwoBendReliefShapeRoundDesc" devLabel="Creates a circular bend relief of a specified size." translation="Создает круговой рельеф сгиба заданного размера." />
+	<label commandName="CornerTwoBendReliefShapeSquare" devLabel="Square" translation="Площадь" />
+	<label commandName="CornerTwoBendReliefShapeSquareDesc" devLabel="Creates a square bend relief of a specified size." translation="Создает квадратный изгиб заданного размера." />
+	<label commandName="CornerTwoBendReliefShapeTear" devLabel="Tear" translation="Рвать" />
+	<label commandName="CornerTwoBendReliefShapeTearDesc" devLabel="Creates no bend relief, so the material is torn at the corner." translation="Не создает рельефа при изгибе, поэтому материал рвется в углах." />
+	<label commandName="CornerTwoBendReliefShapeTrimToBend" devLabel="Trim to bend" translation="Обрезать, чтобы согнуть" />
+	<label commandName="CornerTwoBendReliefShapeTrimToBendDesc" devLabel="Creates a square bend relief limited by the bending area." translation="Создает квадратный рельеф сгиба, ограниченный областью сгиба." />
+	<label commandName="CornerTwoBendReliefSize" devLabel="Relief size" translation="Размер рельефа" />
+	<label commandName="CornerTwoBendReliefSizeDesc" devLabel="Specifies the size of the bend-relief cutout measured in the flat pattern." translation="Задание размера выреза для разгрузки сгиба, измеренного в развертке." />
+	<label commandName="CornerWidthExtents" devLabel="Width extents" translation="Ширина" />
+	<label commandName="CornerWidthExtentsDesc" devLabel="" translation="" />
+	<label commandName="CornerinfoThreeBendReliefShapeOption" devLabel="Relief shape" translation="Форма рельефа" />
+	<label commandName="CosmeticBendAngle" devLabel="Bend angle" translation="Угол изгиба" />
+	<label commandName="CosmeticBendAngleDesc" devLabel="Specifies the angle of the bend for manufacturing reference.
+Doesn't change the folded model." translation="Указывает угол изгиба для справки при производстве.
+Не меняет сложенную модель." />
+	<label commandName="CosmeticBendCmd" devLabel="Cosmetic Bend" translation="Косметический изгиб" />
+	<label commandName="CosmeticBendCreaseDirection" devLabel="Direction" translation="Направление" />
+	<label commandName="CosmeticBendCreaseDirectionDown" devLabel="Down" translation="Вниз" />
+	<label commandName="CosmeticBendCreaseDirectionDownDesc" devLabel="Specifies that the crease is shown on the bottom side of the flat pattern for manufacturing reference." translation="Указывает, что складка отображается на нижней стороне развертки для справки при изготовлении." />
+	<label commandName="CosmeticBendCreaseDirectionUp" devLabel="Up" translation="Вверх" />
+	<label commandName="CosmeticBendCreaseDirectionUpDesc" devLabel="Specifies that the crease is shown on the top side of the flat pattern for manufacturing reference." translation="Указывает, что складка отображается на верхней стороне развертки для справки при изготовлении." />
+	<label commandName="CosmeticBendEditCmd" devLabel="Edit Cosmetic Bend" translation="Редактировать косметический изгиб" />
+	<label commandName="CosmeticBendLineSelection" devLabel="Profiles" translation="Профили" />
+	<label commandName="CosmeticBendLineSelectionDesc" devLabel="Select sketch profiles to create bend line on the flat pattern." translation="Выберите профили эскиза, чтобы создать линию сгиба на развертке." />
+	<label commandName="CosmeticBendNotes" devLabel="Notes" translation="Примечания" />
+	<label commandName="CosmeticBendPressBrakeDirection" devLabel="Direction" translation="Направление" />
+	<label commandName="CosmeticBendPressBrakeDirectionDown" devLabel="Down" translation="Вниз" />
+	<label commandName="CosmeticBendPressBrakeDirectionDownDesc" devLabel="Specifies that the bend is folded downward from the flat pattern for manufacturing reference." translation="Указывает, что изгиб сгибается вниз от развертки для справки при изготовлении." />
+	<label commandName="CosmeticBendPressBrakeDirectionUp" devLabel="Up" translation="Вверх" />
+	<label commandName="CosmeticBendPressBrakeDirectionUpDesc" devLabel="Specifies that the bend is folded upward from the flat pattern for manufacturing reference." translation="Указывает, что изгиб сгибается вверх от развертки для справки при изготовлении." />
+	<label commandName="CosmeticBendRadius" devLabel="Bend radius" translation="Радиус изгиба" />
+	<label commandName="CosmeticBendRadiusDefaultState" devLabel="Bend radius is default" translation="Радиус изгиба установлен по умолчанию." />
+	<label commandName="CosmeticBendRadiusDefaultStateDesc" devLabel="Hidden state used by presets to store whether bend radius follows the active sheet metal rule." translation="Скрытое состояние, используемое стилями для хранения информации о том, соответствует ли радиус сгиба активному правилу обработки листового металла." />
+	<label commandName="CosmeticBendRadiusDesc" devLabel="Specifies the bend radius for manufacturing reference.
+Doesn't change the folded model." translation="Указывает радиус изгиба для справки при производстве.
+Не меняет сложенную модель." />
+	<label commandName="CosmeticBendType" devLabel="Bend type" translation="Тип изгиба" />
+	<label commandName="CosmeticBendTypeCrease" devLabel="Crease" translation="Складка" />
+	<label commandName="CosmeticBendTypeCreaseDesc" devLabel="Represents the bend as a sharp line for manufacturing representation." translation="Представляет изгиб в виде резкой линии для обозначения производства." />
+	<label commandName="CosmeticBendTypePressBrake" devLabel="Press brake" translation="Гибочный тормоз" />
+	<label commandName="CosmeticBendTypePressBrakeDesc" devLabel="Represents the bend with a defined radius and angle for manufacturing representation." translation="Представляет изгиб с определенным радиусом и углом для представления производства." />
+	<label commandName="CreateFlatPatternCmd" devLabel="Create Flat Pattern" translation="Создать развертку" />
+	<label commandName="CutPasteNotSupportedForSheetMetalBodies" devLabel="Cut and paste of a sheet metal body is not supported. The selected sheet metal bodies will not be included in the operation." translation="Вырезание и вставка тела из листового металла не поддерживаются. Выбранные тела из листового металла не будут включены в операцию." />
+	<label commandName="DieFormDesc" devLabel="Creates sheet metal flanges that will be formed using a stamping die as the manufacturing method." translation="Создает фланцы из листового металла, которые будут формироваться с использованием штампа в качестве метода производства." />
+	<label commandName="DieFormInfo" devLabel="Die form" translation="Форма штампа" />
+	<label commandName="Distance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="DistanceTooltip" devLabel="Specifies the overall distance of the flange, centered on the mid-point of the selected edge." translation="Указывает общее расстояние фланца по центру выбранной кромки." />
+	<label commandName="DoubleHemDesc" devLabel="Creates a double-folded edge by rolling the material twice, resulting in a layered hem with two internal gaps." translation="Создает двойной сложенный ребро путем двойного прокатывания материала, в результате чего получается многослойный ребро с двумя внутренними зазорами." />
+	<label commandName="DoubleHemGap" devLabel="Gap" translation="Зазор" />
+	<label commandName="DoubleHemGapDesc" devLabel="Specify the space between layers of sheet metal after folding." translation="Укажите расстояние между слоями листового металла после складывания." />
+	<label commandName="DoubleHemLength" devLabel="Length" translation="Длина" />
+	<label commandName="DoubleHemLengthDesc" devLabel="Specifies the distance to extrude the hem from the selected edge." translation="Указывает расстояние выдавливания рёбра от выбранного рёбра." />
+	<label commandName="DoubleHemSetback" devLabel="Setback" translation="Неудача" />
+	<label commandName="DoubleHemSetbackDesc" devLabel="Specifies the distance from the edge to the inner side of the first fold, placed between the connecting edge and the start of the double fold." translation="Указывает расстояние от рёбра до внутренней стороны первого сгиба, расположенное между соединительным краем и началом двойной складки." />
+	<label commandName="DoubleHemType" devLabel="Double" translation="Двойной" />
+	<label commandName="EFExtrudeDistanceInput" devLabel="Height" translation="Высота" />
+	<label commandName="EFExtrudeDistanceInputDesc" devLabel="Specifies the distance to extrude the flange from the height datum." translation="Указывает расстояние выдавливания фланца от базовой точки высоты." />
+	<label commandName="EdgeExtentsType" devLabel="Extent type" translation="Тип экстента" />
+	<label commandName="EdgeFlangeDeleteTooltip" devLabel="Remove edge" translation="Удалить ребро" />
+	<label commandName="EdgeFlangeFirstOffset" devLabel="Offset 1" translation="Смещение 1" />
+	<label commandName="EdgeFlangeFirstOffsetDesc" devLabel="Specifies the distance from Reference 1 to extend the flange on one side." translation="Указывает расстояние от ссылки 1 для удлинения фланца с одной стороны." />
+	<label commandName="EdgeFlangeFirstOffsetReference" devLabel="Reference 1" translation="Ссылка 1" />
+	<label commandName="EdgeFlangeFirstOffsetReferenceDesc" devLabel="Select a face, point, or plane to define the reference for one side's offset." translation="Выберите грань, точку или плоскость, чтобы определить привязку для смещения одной стороны." />
+	<label commandName="EdgeFlangeInputSelsDesc" devLabel="Select sheet metal edges or sketch profiles to create flange." translation="Выберите кромки листового металла или эскизные профили для создания фланца." />
+	<label commandName="EdgeFlangeOption" devLabel="Full edge" translation="Полный ребро" />
+	<label commandName="EdgeFlangeOptionDesc" devLabel="Creates a flange along the entire length of the selected edge." translation="Создает фланец по всей длине выбранного ребра." />
+	<label commandName="EdgeFlangeRef1Tooltip" devLabel="Select reference 1" translation="Выберите ссылку 1" />
+	<label commandName="EdgeFlangeRef2Tooltip" devLabel="Select reference 2" translation="Выберите ссылку 2" />
+	<label commandName="EdgeFlangeSecondOffset" devLabel="Offset 2" translation="Смещение 2" />
+	<label commandName="EdgeFlangeSecondOffsetDesc" devLabel="Specifies the distance from Reference 2 to extend the flange on other side." translation="Указывает расстояние от ссылки 2 для удлинения фланца с другой стороны." />
+	<label commandName="EdgeFlangeSecondOffsetReference" devLabel="Reference 2" translation="Ссылка 2" />
+	<label commandName="EdgeFlangeSecondOffsetReferenceDesc" devLabel="Select a face, point, or plane to define the reference for other side's offset." translation="Выберите грань, точку или плоскость, чтобы определить привязку для смещения другой стороны." />
+	<label commandName="EdgeFlangeTable" devLabel="Edge Flange table" translation="Таблица рёбер-фланцев" />
+	<label commandName="EdgeFlangeTitle" devLabel="Edge Flange" translation="Рёберой фланец" />
+	<label commandName="EdgeFlangeWidth1" devLabel="Distance 1" translation="Расстояние 1" />
+	<label commandName="EdgeFlangeWidth1Desc" devLabel="Specifies the distance to extend one side of the flange from the mid-point of selected edge." translation="Указывает расстояние удлинения одной стороны фланца от средней точки выбранного ребра." />
+	<label commandName="EdgeFlangeWidth2" devLabel="Distance 2" translation="Расстояние 2" />
+	<label commandName="EdgeFlangeWidth2Desc" devLabel="Specifies the distance to extend other side of the flange from the mid-point of selected edge." translation="Указывает расстояние удлинения другой стороны фланца от средней точки выбранного ребра." />
+	<label commandName="EdgeNumberString" devLabel="EdgeNumberString" translation="EdgeNumberString" />
+	<label commandName="EdgeSelDeleteBtn" devLabel="RemoveEdge" translation="Удалить ребро" />
+	<label commandName="EdgeSelRow" devLabel="Edge %1%" translation="Ребро %1%" />
+	<label commandName="EditBaseFlangeTitle" devLabel="Edit Base Flange" translation="Редактировать базовый фланец" />
+	<label commandName="EditContourFlangeTitle" devLabel="Edit Contour Flange" translation="Редактировать контурный фланец" />
+	<label commandName="EditEdgeFlangeTitle" devLabel="Edit Edge Flange" translation="Редактировать реброний фланец" />
+	<label commandName="EditFlangeTitle" devLabel="Edit Flange" translation="Редактировать фланец" />
+	<label commandName="EditHemFlangeTitle" devLabel="Edit Hem" translation="Редактировать подол" />
+	<label commandName="EditLoftedFlangeTitle" devLabel="Edit Lofted Flange" translation="Редактировать лофт-фланец" />
+	<label commandName="EditUnfold" devLabel="Edit Unfold" translation="Редактировать Развернуть" />
+	<label commandName="ErrorsDuringUpdateAllFlats" devLabel="Errors in one or more Flat Patterns." translation="Ошибки в одном или нескольких развертках." />
+	<label commandName="ErrorsDuringUpdateFlat" devLabel="Errors in Flat Pattern." translation="Ошибки в развертке." />
+	<label commandName="ErrorsInFlatDuringSaveMain" devLabel="Saving the design recomputed the flat pattern. There were errors in the recompute of the flat pattern that affect the geometry." translation="При сохранении проекта развертка была пересчитана. При перерасчете развертки возникли ошибки, влияющие на геометрию." />
+	<label commandName="ErrorsInFlatDuringSaveSub" devLabel="You can save the design with the errors or cancel the save to check the errors." translation="Вы можете сохранить проект с ошибками или отменить сохранение, чтобы проверить ошибки." />
+	<label commandName="ExitFlatPatternCmdTT" devLabel="Finish Flat Pattern" translation="Отделка развертки" />
+	<label commandName="ExportFileType" devLabel="File type" translation="Тип файла" />
+	<label commandName="ExportFlatPatternCaption" devLabel="Export Flat Pattern" translation="Экспорт развертки" />
+	<label commandName="ExportFlatPatternCmd" devLabel="Export Flat Pattern" translation="Экспорт развертки" />
+	<label commandName="ExportFlatPatternFileTypeDesc" devLabel="Specifies the export file format. DXF and DWG export profiles, bend lines, and text to separate layers. STEP exports the flat pattern as 3D geometry with all bend lines included in a single sketch." translation="Указывает формат файла экспорта. DXF и DWG экспортируют профили, линии сгиба и текст в отдельные слои. STEP экспортирует развертку как трехмерную геометрию со всеми линиями сгиба, включенными в один эскиз." />
+	<label commandName="ExportFlatPatternFilterDWG" devLabel="DWG files (*.dwg)" translation="Файлы DWG (*.dwg)" />
+	<label commandName="ExportFlatPatternFilterDXF" devLabel="DXF files (*.dxf)" translation="Файлы DXF (*.dxf)" />
+	<label commandName="ExportFlatPatternFilterSTEP" devLabel="STEP files (*.stp *.step)" translation="Файлы STEP (*.stp *.step)" />
+	<label commandName="ExportFlatPatternFilterUnknown" devLabel="All files (*.*)" translation="Все файлы (*.*)" />
+	<label commandName="ExportFlatPatternUnitsDesc" devLabel="Sets the units used in the exported DXF or DWG file." translation="Задает единицы измерения, используемые в экспортированном файле DXF или DWG." />
+	<label commandName="FaceForFlatten" devLabel="Stationary face" translation="Стационарное грань" />
+	<label commandName="FacetAngleDesc" devLabel="Lets you specify the maximum angle between the end points of each facet to determine the number of facets to create around the bend." translation="Позволяет указать максимальный угол между конечными точками каждой грани, чтобы определить количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FacetAngleInfo" devLabel="Facet angle" translation="Фасетный угол" />
+	<label commandName="FacetAngleValue" devLabel="Facet angle" translation="Фасетный угол" />
+	<label commandName="FacetAngleValueDesc" devLabel="Specify the maximum angle value to determine the number of facets to create around the bend." translation="Укажите максимальное значение угла, чтобы определить количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FacetControl" devLabel="Facet control" translation="Фасетный контроль" />
+	<label commandName="FacetDistanceDesc" devLabel="Lets you specify the maximum distance between the end points of each facet to determine the number of facets to create around the bend." translation="Позволяет указать максимальное расстояние между конечными точками каждой грани, чтобы определить количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FacetDistanceInfo" devLabel="Facet distance" translation="Фасетное расстояние" />
+	<label commandName="FacetDistanceValue" devLabel="Facet distance" translation="Фасетное расстояние" />
+	<label commandName="FacetDistanceValueDesc" devLabel="Specify the maximum facet distance value to determine the number of facets to create around the bend." translation="Укажите максимальное значение расстояния между гранями, чтобы определить количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FacetNumberDesc" devLabel="Lets you specify the number of facets to create around the bend." translation="Позволяет указать количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FacetNumberInfo" devLabel="Facet number" translation="Номер грани" />
+	<label commandName="FacetNumberValue" devLabel="Facet number" translation="Номер грани" />
+	<label commandName="FacetNumberValueDesc" devLabel="Specify the number of facets to create around the bend." translation="Укажите количество граней, которые необходимо создать вокруг изгиба." />
+	<label commandName="FailedToExportFlatPattern" devLabel="Failed to export the flat pattern. The file type is unknown." translation="Не удалось экспортировать развертку. Тип файла неизвестен." />
+	<label commandName="FailedToExportFlatPatternDWG" devLabel="Failed to export the flat pattern. The file must use the .dwg extension." translation="Не удалось экспортировать развертку. Файл должен иметь расширение .dwg." />
+	<label commandName="FailedToExportFlatPatternDXF" devLabel="Failed to export the flat pattern. The file must use the .dxf extension." translation="Не удалось экспортировать развертку. Файл должен иметь расширение .dxf." />
+	<label commandName="FailedToExportFlatPatternSTEP" devLabel="Failed to export the flat pattern. The file must use the .stp or .step extension." translation="Не удалось экспортировать развертку. Файл должен иметь расширение .stp или .step." />
+	<label commandName="FailedToExportFlatPatternUnknownExtension" devLabel="Failed to export the flat pattern. The file type is unknown." translation="Не удалось экспортировать развертку. Тип файла неизвестен." />
+	<label commandName="FilterRulesByThickness" devLabel="Show matching rules" translation="Показать правила соответствия" />
+	<label commandName="FlangeAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="FlangeAngleInputDesc" devLabel="Specifies the angle of the flange limited by plane of selected object." translation="Указывает угол фланца, ограниченный плоскостью выбранного объекта." />
+	<label commandName="FlangeChainingOption" devLabel="Chain selection" translation="Выбор цепи" />
+	<label commandName="FlangeEdgeLabel" devLabel="Edge label" translation="Рёберая этикетка" />
+	<label commandName="FlangeEdgeSelTable" devLabel="EdgeSelTable" translation="EdgeSelTable" />
+	<label commandName="FlangeEdgeSelectionsGroup" devLabel="Selections" translation="Выбор" />
+	<label commandName="FlangeExtentDropnDownOptions" devLabel="Flange extent" translation="Протяженность фланца" />
+	<label commandName="FlangeInputSels" devLabel="Edges/Profiles" translation="Рёбра/Профили" />
+	<label commandName="FlangeInputSelsDesc" devLabel="Select sheet metal edges or sketch profiles to create flange or hem." translation="Выберите кромки листового металла или эскизные профили, чтобы создать кромку или кромку." />
+	<label commandName="FlangeMetringOptionInput" devLabel="Miter corners" translation="Углы под углом" />
+	<label commandName="FlangeMetringOptionInputDesc" devLabel="Miters the corners where sheet metal corners would otherwise overlap." translation="Срезает углы там, где в противном случае углы листового металла перекрывались бы." />
+	<label commandName="FlangeTitle" devLabel="Flange" translation="Отбортовка" />
+	<label commandName="FlangeTypeLabel" devLabel="Type" translation="Тип" />
+	<label commandName="FlatAlreadyExistForBodyMain" devLabel="A flat pattern already exists for the selected body." translation="Развертка для выбранного тела уже существует." />
+	<label commandName="FlatAlreadyExistForBodySub" devLabel="Do you want to activate the existing flat pattern?" translation="Вы хотите активировать существующий развертку?" />
+	<label commandName="FlatAlreadyExistForCompMain" devLabel="The component that contains the selected body already contains a flat pattern." translation="Компонент, содержащий выбранное тело, уже содержит развертку." />
+	<label commandName="FlatAlreadyExistForCompSub" devLabel="A component can contain only one flat pattern. Sheet metal bodies need to be in separate components in order to create flat patterns." translation="Компонент может содержать только один развертку. Для создания разверток тела из листового металла должны быть отдельными компонентами." />
+	<label commandName="FlatHemDesc" devLabel="Creates a fold that rests tightly along the connected flange." translation="Создает сгиб, который плотно прилегает к соединенному фланцу." />
+	<label commandName="FlatHemLength" devLabel="Length" translation="Длина" />
+	<label commandName="FlatHemLengthDesc" devLabel="Specifies the distance to extrude the hem from the selected edge." translation="Указывает расстояние выдавливания рёбра от выбранного рёбра." />
+	<label commandName="FlatHemType" devLabel="Flat" translation="Плоский" />
+	<label commandName="FlatPattenFaceSelection" devLabel="Select Stationary side to create Flat Pattern" translation="Выберите «Неподвижная сторона», чтобы создать развертку." />
+	<label commandName="FlatPatternBoundingBoxFeatureFlagDescription" devLabel="Shows a dashed bounding box with width and height dimension annotations in the flat pattern workspace." translation="Показывает пунктирную ограничивающую рамку с примечаниями к размерам ширины и высоты в рабочей области развертки." />
+	<label commandName="FlatPatternBoundingBoxFeatureFlagName" devLabel="Flat pattern bounding box" translation="Ограничительная рамка с плоским узором" />
+	<label commandName="FlatPatternExportFileTypeDwg" devLabel="DWG" translation="DWG" />
+	<label commandName="FlatPatternExportFileTypeDxf" devLabel="DXF" translation="DXF" />
+	<label commandName="FlatPatternExportFileTypeStep" devLabel="STEP" translation="STEP" />
+	<label commandName="FlatPatternMisaligned" devLabel="This flat pattern appears to be misaligned due to a problem in an earlier version of Fusion. This issue has now been fixed. We suggest deleting and recreating this flat pattern to fix the issue." translation="Этот развертка выглядит смещенной из-за проблемы в более ранней версии Fusion. Теперь эта проблема устранена. Чтобы устранить проблему, мы предлагаем удалить и воссоздать этот развертку." />
+	<label commandName="FlatPatternName" devLabel="Flat pattern name" translation="Имя развертки" />
+	<label commandName="FlatPatternNameDesc" devLabel="Name of the exported flat pattern, based on the design name." translation="Имя экспортированного развертки, основанное на имени проекта." />
+	<label commandName="FlipBendDirection" devLabel="Flip" translation="Обратить" />
+	<label commandName="FlipBendDirectionCI" devLabel="FlipBendDirection%1%" translation="Флипбенддиректион %1%" />
+	<label commandName="FlipDirection" devLabel="Flip" translation="Обратить" />
+	<label commandName="FlipDirectionDesc" devLabel="Flips the flange 180 degrees over the base flange." translation="Переворачивает фланец на 180 градусов относительно базового фланца." />
+	<label commandName="FormingType" devLabel="Forming type" translation="Тип формовки" />
+	<label commandName="FusionConvertToSheetMetal" devLabel="Convert to Sheet Metal" translation="Преобразование в листовой металл" />
+	<label commandName="FusionCornerEdit" devLabel="Edit Corner Closure" translation="Редактировать закрытие углов" />
+	<label commandName="FusionJoinByBend" devLabel="Join by Bend" translation="Присоединяйтесь к Bend" />
+	<label commandName="FusionJoinByBendEdit" devLabel="Edit Join by Bend" translation="Редактировать Присоединиться по Bend" />
+	<label commandName="FusionSelectExtrudeToObject" devLabel="Select face, workplane or workpoint to extend to" translation="Выберите грань, рабочую плоскость или рабочую точку для удлинения." />
+	<label commandName="FusionSheetMetalChamfer" devLabel="Sheet Metal Chamfer" translation="Фаска листового металла" />
+	<label commandName="FusionSheetMetalChamferEdit" devLabel="Edit Sheet Metal Chamfer" translation="Редактировать фаску листового металла" />
+	<label commandName="FusionSheetMetalCorner" devLabel="Corner Closure" translation="Угловое закрытие" />
+	<label commandName="FusionSheetMetalFillet" devLabel="Sheet Metal Fillet" translation="Скругление листового металла" />
+	<label commandName="FusionSheetMetalFilletEdit" devLabel="Edit Sheet Metal Fillet" translation="Редактирование скругления листового металла" />
+	<label commandName="FusionSheetMetalFlange" devLabel="Flange (Base/Edge/Contour)" translation="Фланец (основание/ребро/контур)" />
+	<label commandName="FusionSheetMetalFold" devLabel="Fold" translation="Складывать" />
+	<label commandName="FusionSheetMetalHemFlange" devLabel="Hem" translation="Завальцовка" />
+	<label commandName="FusionSheetMetalLoftedFlange" devLabel="Lofted Flange" translation="Поднятый фланец" />
+	<label commandName="FusionSheetMetalRip" devLabel="Rip" translation="Разрез" />
+	<label commandName="FusionSheetMetalRules" devLabel="Sheet Metal Rules" translation="Правила листового металла" />
+	<label commandName="FusionSheetmetalRefold" devLabel="Refold" translation="Повторная гибка" />
+	<label commandName="FusionSheetmetalUnfold" devLabel="Unfold" translation="Развёртка" />
+	<label commandName="HectometerMetric" devLabel="Hectometer" translation="Гектометр" />
+	<label commandName="HemBendPositionOption" devLabel="Bend position" translation="Положение изгиба" />
+	<label commandName="HemDistanceTooltip" devLabel="Specify the overall distance of the hem, centered on the mid-point of the selected edge." translation="Укажите общее расстояние подгиба по центру выбранной кромки." />
+	<label commandName="HemEdgeFlangeFirstOffsetDesc" devLabel="Specifies the distance from Reference 1 to extend the hem on one side." translation="Указывает расстояние от ссылки 1 для удлинения края с одной стороны." />
+	<label commandName="HemEdgeFlangeOptionDesc" devLabel="Creates a hem along the entire length of the selected edge." translation="Создает подгибку по всей длине выбранного рёбра." />
+	<label commandName="HemEdgeFlangeSecondOffsetDesc" devLabel="Specifies the distance from Reference 2 to extend the hem on other side." translation="Указывает расстояние от ссылки 2 для удлинения края с другой стороны." />
+	<label commandName="HemEdgeFlangeWidth1Desc" devLabel="Specify the distance to extend one side of the hem from the mid-point of selected edge." translation="Укажите расстояние, на которое нужно продлить одну сторону подгиба от средней точки выбранного рёбра." />
+	<label commandName="HemEdgeFlangeWidth2Desc" devLabel="Specify the distance to extend other side of the hem from the mid-point of selected edge." translation="Укажите расстояние, на которое необходимо продлить другую сторону подгиба от середины выбранного рёбра." />
+	<label commandName="HemFlangeInfo" devLabel="Hem" translation="Завальцовка" />
+	<label commandName="HemFlangeInputSels" devLabel="Edges" translation="Рёбра" />
+	<label commandName="HemFlangeInputSelsDesc" devLabel="Select sheet metal edges to create hem." translation="Выберите кромки листового металла для создания подгиба." />
+	<label commandName="HemFlangeTable" devLabel="Hem Flange table" translation="Стол с кромкой и фланцем" />
+	<label commandName="HemFlangeTypeDesc" devLabel="Folds a sheet metal edge back onto itself." translation="Сгибает ребро листового металла обратно на себя." />
+	<label commandName="HemFlipDirectionDesc" devLabel="Flips the hem 180 degrees over the base flange." translation="Переворачивает край на 180 градусов над фланцем основания." />
+	<label commandName="HemSymmetricFlangeOptionDesc" devLabel="Creates a hem of a specified distance centered on the mid-point of the selected edge." translation="Создает кромку на указанном расстоянии с центром в средней точке выбранного рёбра." />
+	<label commandName="HemTwoOffsetFlangeOptionDesc" devLabel="Creates a hem positioned between two selected reference faces, with adjustable offsets from each face." translation="Создает кромку, расположенную между двумя выбранными справочными гранями, с регулируемыми смещениями от каждой грани." />
+	<label commandName="HemTwoSideFlangeOptionDesc" devLabel="Creates a hem centered on the mid-point of the selected edge with two adjustable width extents on both sides." translation="Создает подгибку с центром в средней точке выбранного рёбра с двумя регулируемыми границами ширины с обеих сторон." />
+	<label commandName="HemType" devLabel="Type" translation="Тип" />
+	<label commandName="Imperial" devLabel="Foot" translation="Ступня" />
+	<label commandName="InchImperial" devLabel="Inch" translation="Дюйм" />
+	<label commandName="Inches" devLabel="Inches" translation="Дюймы" />
+	<label commandName="IncludeCenterLine" devLabel="Center lines" translation="Центральные линии" />
+	<label commandName="IncludeCenterLineDesc" devLabel="Includes bend center lines in the exported DXF or DWG file." translation="Включает центральные линии сгиба в экспортированный файл DXF или DWG." />
+	<label commandName="IncludeExtentLine" devLabel="Extent lines" translation="Протяженность линий" />
+	<label commandName="IncludeExtentLineDesc" devLabel="Includes bend extent lines in the exported DXF or DWG file." translation="Включает линии протяженности сгиба в экспортированный файл DXF или DWG." />
+	<label commandName="InnerFaces" devLabel="Inner faces" translation="Внутренние грани" />
+	<label commandName="InnerFacesDesc" devLabel="Sets the height reference to the intersection on the inner faces of the base flange and the new flange." translation="Устанавливает привязку высоты к пересечению внутренних граней базового фланца и нового фланца." />
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="JBBendAlignedFaceExtension" devLabel="Aligned" translation="Выровнено" />
+	<label commandName="JBBendAlignedFaceExtensionDesc" devLabel="Creates join by bend with aligned face extension." translation="Создает соединение по сгибу с выровненным удлинением грани." />
+	<label commandName="JBBendEdgesSelection" devLabel="Edges" translation="Рёбра" />
+	<label commandName="JBBendEdgesSelectionDesc" devLabel="Select two edges to join separate sheet metal bodies into one." translation="Выберите два ребра, чтобы соединить отдельные тела из листового металла в одно." />
+	<label commandName="JBBendFaceExtension" devLabel="Face extension" translation="Расширение грани" />
+	<label commandName="JBBendFaceExtensionDesc" devLabel="Select face extension type." translation="Выберите тип расширения грани." />
+	<label commandName="JBBendPerpendicularFaceExtension" devLabel="Perpendicular" translation="Перпендикулярность" />
+	<label commandName="JBBendPerpendicularFaceExtensionDesc" devLabel="Creates join by bend with perpendicular face extension." translation="Создает соединение путем сгиба с перпендикулярным удлинением грани." />
+	<label commandName="JBBendRadiusDefaultState" devLabel="Bend radius is default" translation="Радиус изгиба установлен по умолчанию." />
+	<label commandName="JBBendRadiusDefaultStateDesc" devLabel="Hidden state used by presets to store whether bend radius is default from the active sheet metal rule." translation="Скрытое состояние, используемое стилями для сохранения того, является ли радиус сгиба по умолчанию из активного правила обработки листового металла." />
+	<label commandName="JBBendRadiusInput" devLabel="Bend radius" translation="Радиус изгиба" />
+	<label commandName="JBBendRadiusInputDesc" devLabel="Specifies the inside radius of the bend." translation="Указывает внутренний радиус сгиба." />
+	<label commandName="JBBendReliefDefaultRound" devLabel="Default (Round)" translation="По умолчанию (круглый)" />
+	<label commandName="JBBendReliefDefaultRoundDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="JBBendReliefDefaultStraight" devLabel="Default (Straight)" translation="По умолчанию (прямой)" />
+	<label commandName="JBBendReliefDefaultStraightDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="JBBendReliefDefaultTear" devLabel="Default (Tear)" translation="По умолчанию (Разрыв)" />
+	<label commandName="JBBendReliefDefaultTearDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="JBBendReliefDepth" devLabel="Relief depth" translation="Глубина рельефа" />
+	<label commandName="JBBendReliefDepthDesc" devLabel="Specifies the depth of the notch at the end of the bend." translation="Определяет глубину выреза в конце изгиба." />
+	<label commandName="JBBendReliefRemnant" devLabel="Relief remnant" translation="Рельефный остаток" />
+	<label commandName="JBBendReliefRemnantDesc" devLabel="Specifies the minimum stock that remains alongside a bend relief cut." translation="Указывает минимальный припуск, который остается рядом с вырезом под загиб сгиба." />
+	<label commandName="JBBendReliefRound" devLabel="Round" translation="Круглый" />
+	<label commandName="JBBendReliefRoundDesc" devLabel="Creates a round notch bend relief at the end of the bend." translation="Создает закругленный вырез на конце изгиба." />
+	<label commandName="JBBendReliefShape" devLabel="Relief shape" translation="Форма рельефа" />
+	<label commandName="JBBendReliefStraight" devLabel="Straight" translation="Прямой" />
+	<label commandName="JBBendReliefStraightDesc" devLabel="Creates a square notch bend relief at the end of the bend." translation="Создает рельеф сгиба с квадратным вырезом в конце сгиба." />
+	<label commandName="JBBendReliefTear" devLabel="Tear" translation="Рвать" />
+	<label commandName="JBBendReliefTearDesc" devLabel="Creates no bend relief, resulting in a tear at the end of the bend." translation="Не создает рельефа изгиба, что приводит к разрыву в конце изгиба." />
+	<label commandName="JBBendReliefWidth" devLabel="Relief width" translation="Ширина рельефа" />
+	<label commandName="JBBendReliefWidthDesc" devLabel="Specifies the width of the notch at the end of the bend." translation="Определяет ширину выреза в конце изгиба." />
+	<label commandName="JBBendSeparator" devLabel="Separator" translation="Сепаратор" />
+	<label commandName="Jog Restricted Message" devLabel="Creates a jog in a sheet metal flange" translation="Создает излом во фланце листового металла." />
+	<label commandName="JogAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="JogAngleDesc" devLabel="Specifies the connecting-wall angle for the jog." translation="Определяет угол соединительной стенки для уступа." />
+	<label commandName="JogBendRadius" devLabel="Bend radius" translation="Радиус изгиба" />
+	<label commandName="JogBendRadiusDefaultState" devLabel="Bend radius is default" translation="Радиус изгиба установлен по умолчанию." />
+	<label commandName="JogBendRadiusDefaultStateDesc" devLabel="Hidden state used by presets to store whether bend radius follows the active sheet metal rule." translation="Скрытое состояние, используемое стилями для хранения информации о том, соответствует ли радиус сгиба активному правилу обработки листового металла." />
+	<label commandName="JogBendRadiusDesc" devLabel="Specifies the bend radius for the jog." translation="Определяет радиус изгиба для излома." />
+	<label commandName="JogCmd" devLabel="Jog" translation="Бег трусцой" />
+	<label commandName="JogEditCmd" devLabel="Edit Jog" translation="Редактировать пробежку" />
+	<label commandName="JogFaceSelection" devLabel="Face" translation="Торцевание" />
+	<label commandName="JogFaceSelectionDesc" devLabel="Select the planar sheet metal face to jog." translation="Выберите плоскую грань листового металла для подсечки." />
+	<label commandName="JogLineSelection" devLabel="Profile" translation="Профиль" />
+	<label commandName="JogLineSelectionDesc" devLabel="Select a sketch line on the face to define the jog location." translation="Выберите линию эскиза на грани, чтобы определить место излома." />
+	<label commandName="JogOffsetDistance" devLabel="Offset distance" translation="Расстояние смещения" />
+	<label commandName="JogOffsetDistanceDesc" devLabel="Specifies the distance to offset the jog from the selected sketch line." translation="Указывает расстояние смещения излома от выбранной линии эскиза." />
+	<label commandName="JoinByBend Restricted Message" devLabel="Merge separate sheet metal bodies into a single continuous part, so you can create a Flat Pattern without manually rebuilding the model." translation="Объедините отдельные тела из листового металла в одну непрерывную деталь, чтобы можно было создать развертку без перестроения модели вручную." />
+	<label commandName="LoftedBendRadiusInputDesc" devLabel="Specifies a distance from the inner surface of the sheet to the center of the bend. This controls how tightly the material bends and affects both strength and appearance." translation="Задает расстояние от внутренней поверхности листа до центра сгиба. Это контролирует, насколько сильно материал сгибается, и влияет как на прочность, так и на внешний вид." />
+	<label commandName="LoftedFlangeChainingOptionDesc" devLabel="Selects connected chains of geometry automatically." translation="Автоматически выбирает связанные цепочки геометрии." />
+	<label commandName="LoftedFlangeInfo" devLabel="Lofted Flange" translation="Поднятый фланец" />
+	<label commandName="LoftedFlangeInputSels" devLabel="Profiles" translation="Профили" />
+	<label commandName="LoftedFlangeTypeDesc" devLabel="Creates a sheet metal flange that transitions between two sketch profiles." translation="Создает фланец из листового металла, который является переходом между двумя профилями эскиза." />
+	<label commandName="MMKS" devLabel="Meter" translation="Метр" />
+	<label commandName="MicronMetric" devLabel="Micron" translation="Микрон" />
+	<label commandName="MilImperial" devLabel="Mil" translation="Мил" />
+	<label commandName="MileImperial" devLabel="Mile" translation="Миля" />
+	<label commandName="Millimeters" devLabel="Millimeters" translation="Миллиметры" />
+	<label commandName="MmMKS" devLabel="Millimeter" translation="Миллиметр" />
+	<label commandName="NewBodyInNewCompType" devLabel="New component" translation="Новый компонент" />
+	<label commandName="NewBodyInNewCompTypeDesc" devLabel="Creates a new sheet metal body in a separate component." translation="Создает новое тело из листового металла в отдельном компоненте." />
+	<label commandName="NewBodyType" devLabel="New body" translation="Новое тело" />
+	<label commandName="NewBodyTypeDesc" devLabel="Creates a separate sheet metal body within the active component." translation="Создает отдельное тело из листового металла внутри активного компонента." />
+	<label commandName="NoteForThicknessChanged" devLabel="Note: Thickness will be changed to " translation="Примечание. Толщина будет изменена на" />
+	<label commandName="OODFlatsWillBeUpdated" devLabel="Saving the design updates any flat patterns that are out-of-date." translation="При сохранении проекта обновляются все устаревшие развертки." />
+	<label commandName="OneSide" devLabel="Side 1" translation="Сторона 1" />
+	<label commandName="OneSideDesc" devLabel="Extrudes a flat sheet metal material to one side of the sketch profile." translation="Выдавливает плоский листовой металл на одну сторону профиля эскиза." />
+	<label commandName="OneSideExtent" devLabel="One side" translation="Одна сторона" />
+	<label commandName="OneSideExtentDesc" devLabel="Extrudes flange on one side of the profile plane." translation="Выдавливает фланец на одной стороне плоскости профиля." />
+	<label commandName="OpenHemDesc" devLabel="Creates a fold with a small gap between the edge and connecting flange." translation="Создает сгиб с небольшим зазором между краем и соединительным фланцем." />
+	<label commandName="OpenHemGap" devLabel="Gap" translation="Зазор" />
+	<label commandName="OpenHemGapDesc" devLabel="Specify the space between layers of sheet metal after folding." translation="Укажите расстояние между слоями листового металла после складывания." />
+	<label commandName="OpenHemLength" devLabel="Length" translation="Длина" />
+	<label commandName="OpenHemLengthDesc" devLabel="Specifies the distance to extrude the hem from the selected edge." translation="Указывает расстояние выдавливания рёбра от выбранного рёбра." />
+	<label commandName="OpenHemType" devLabel="Open" translation="Открыть" />
+	<label commandName="Orientation" devLabel="Orientation" translation="Ориентация" />
+	<label commandName="OtherSide" devLabel="Side 2" translation="Сторона 2" />
+	<label commandName="OtherSideDesc" devLabel="Extrudes a flat sheet metal material to the opposite side of the sketch profile." translation="Вытягивает плоский листовой металл на противоположную сторону профиля эскиза." />
+	<label commandName="OuterFaces" devLabel="Outer faces" translation="Внешние грани" />
+	<label commandName="OuterFacesDesc" devLabel="Sets the height reference to the intersection on the outer faces of the base flange and the new flange." translation="Устанавливает привязку высоты к пересечению внешних граней базового фланца и нового фланца." />
+	<label commandName="Overlap gap Restricted Message" devLabel="Shape corner fit by controlling how much one flange overlaps the other." translation="Подгонка угла формы путем управления тем, насколько один фланец перекрывает другой." />
+	<label commandName="PartSMRuleDTT" devLabel="Select a rule to determine the sheet metal component’s material thickness, bend radius, and corner relief type." translation="Выберите правило, чтобы определить толщину материала компонента из листового металла, радиус сгиба и тип углового выреза." />
+	<label commandName="PartSMSubTypeDTT" devLabel="Creates a component that is subject to sheet metal rules and can be used to create flat patterns." translation="Создает компонент, на который распространяются правила обработки листового металла и который можно использовать для создания разверток." />
+	<label commandName="PressBrakeDesc" devLabel="Creates sheet metal flanges that will be formed using a press brake with a punch and die as the manufacturing method." translation="Создает фланцы из листового металла, которые будут формоваться с использованием листогибочного пресса с пуансоном и матрицей в качестве метода производства." />
+	<label commandName="PressBrakeInfo" devLabel="Brake form" translation="Тормозная форма" />
+	<label commandName="RemoveBaseFlangeSelection" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveBaseFlangeSelectionButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RemoveContourFlangeJoinSelection" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveContourFlangeJoinSelectionButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RemoveContourFlangeSelection" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveContourFlangeSelectionButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RemoveEdgeFlangeSelection" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveEdgeFlangeSelectionButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RemoveHemFlangeSelection" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveHemFlangeSelectionButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RemoveTCI" devLabel="Remove" translation="Удалить" />
+	<label commandName="RemoveTableSelectionSetButton" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="RipDistance" devLabel="Gap width" translation="Ширина зазора" />
+	<label commandName="RipFirstPoint" devLabel="Offset 1" translation="Смещение 1" />
+	<label commandName="RipGapWidthDesc" devLabel="Specify the Gap width value." translation="Укажите значение ширины зазора." />
+	<label commandName="RipInputSels" devLabel="Face/Edge/Vertex" translation="Грань/Ребро/Вершина" />
+	<label commandName="RipInputSelsDesc" devLabel="Select a face, edge or vertex to create a rip." translation="Выберите грань, ребро или вершину, чтобы создать разрыв." />
+	<label commandName="RipSecondPoint" devLabel="Offset 2" translation="Смещение 2" />
+	<label commandName="RolledHemAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="RolledHemAngleDesc" devLabel="Specifies how far the edge folds to form the rounded cavity." translation="Указывает, насколько далеко загибается ребро, образуя закругленную полость." />
+	<label commandName="RolledHemDesc" devLabel="Creates a rounded fold that provides a smooth edge for gripping or fastening." translation="Создает закругленную складку, обеспечивающую гладкий ребро для захвата или крепления." />
+	<label commandName="RolledHemRadius" devLabel="Radius" translation="Радиус" />
+	<label commandName="RolledHemRadiusDesc" devLabel="Specifies the curvature of the fold." translation="Определяет кривизну сгиба." />
+	<label commandName="RolledHemType" devLabel="Rolled" translation="Прокатанный" />
+	<label commandName="RopeHemDesc" devLabel="Creates a rounded fold with an extended flange edge and a small gap between the edge and the connecting flange, similar to an open hem." translation="Создает закругленную складку с расширенным краем полки и небольшим зазором между краем и соединительной полкой, как при открытой кромке." />
+	<label commandName="RopeHemGap" devLabel="Gap" translation="Зазор" />
+	<label commandName="RopeHemGapDesc" devLabel="Specify the space between layers of sheet metal after folding." translation="Укажите расстояние между слоями листового металла после складывания." />
+	<label commandName="RopeHemLength" devLabel="Length" translation="Длина" />
+	<label commandName="RopeHemLengthDesc" devLabel="Specifies the distance to extrude the hem from the selected edge." translation="Указывает расстояние выдавливания рёбра от выбранного рёбра." />
+	<label commandName="RopeHemRadius" devLabel="Radius" translation="Радиус" />
+	<label commandName="RopeHemRadiusDesc" devLabel="Specifies the curvature of the fold." translation="Определяет кривизну сгиба." />
+	<label commandName="RopeHemType" devLabel="Rope" translation="Веревка" />
+	<label commandName="RuleLCLZ" devLabel="Rule" translation="Правило" />
+	<label commandName="RuleNoteForThicknessChanged" devLabel="ThicknessChange" translation="Изменение толщины" />
+	<label commandName="RulesWidget" devLabel="Rules widget" translation="Виджет правил" />
+	<label commandName="SM Chamfer Restricted Message" devLabel="Bevel sheet metal thickness edges with Window Selection, so you can finish sharp corners faster without selecting each edge individually." translation="Срезайте кромки листового металла с помощью функции выбора окна, чтобы можно было быстрее обрабатывать острые углы, не выбирая каждую кромку по отдельности." />
+	<label commandName="SM Fillet Restricted Message" devLabel="Round sheet metal thickness edges with Window Selection, so you can finish sharp corners faster without selecting each edge individually." translation="Круглые кромки листового металла с функцией выбора окна позволяют быстрее обрабатывать острые углы, не выбирая каждую кромку по отдельности." />
+	<label commandName="SMChamferDistance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="SMChamferDistanceDesc" devLabel="Specifies how far the chamfer extends from the corner along the adjoining sheet metal faces." translation="Указывает, насколько далеко простирается фаска от угла вдоль прилегающих граней листового металла." />
+	<label commandName="SMChamferEdgeRowLabel" devLabel="Edges" translation="Рёбра" />
+	<label commandName="SMChamferEdgesSelection" devLabel="Edges" translation="Рёбра" />
+	<label commandName="SMChamferEdgesSelectionDesc" devLabel="Select sheet metal thickness edges to chamfer." translation="Выберите кромки толщины листового металла для снятия фаски." />
+	<label commandName="SMChamferMissingEdges" devLabel="missing edges" translation="недостающие рёбра" />
+	<label commandName="SMChamferNEdges" devLabel="%1% edges" translation="Рёбра %1%" />
+	<label commandName="SMChamferNoEdges" devLabel="No edges" translation="Нет рёбер" />
+	<label commandName="SMChamferOneEdge" devLabel="1 edge" translation="1 ребро" />
+	<label commandName="SMComponentType" devLabel="Sheet metal" translation="Листовой металл" />
+	<label commandName="SMExtComponentTypeDTT" devLabel="Creates a new Sheet Metal Part Design and inserts it into %1% as an external component." translation="Создает новый проект детали из листового металла и вставляет его в %1% в качестве внешнего компонента." />
+	<label commandName="SMFilletEdgeRowLabel" devLabel="Edges" translation="Рёбра" />
+	<label commandName="SMFilletEdgesSelection" devLabel="Edges" translation="Рёбра" />
+	<label commandName="SMFilletEdgesSelectionDesc" devLabel="Select sheet metal thickness edges to fillet." translation="Выберите кромки толщины листового металла для скругления." />
+	<label commandName="SMFilletMissingEdges" devLabel="missing edges" translation="недостающие рёбра" />
+	<label commandName="SMFilletNEdges" devLabel="%1% edges" translation="Рёбра %1%" />
+	<label commandName="SMFilletNoEdges" devLabel="No edges" translation="Нет рёбер" />
+	<label commandName="SMFilletOneEdge" devLabel="1 edge" translation="1 ребро" />
+	<label commandName="SMFilletRadius" devLabel="Radius" translation="Радиус" />
+	<label commandName="SMFilletRadiusDesc" devLabel="Specifies the radius of the fillet applied to sheet metal material corner." translation="Указывает радиус скругления, применяемого к углу материала листового металла." />
+	<label commandName="SMFlangeDirectionType" devLabel="Orientation" translation="Ориентация" />
+	<label commandName="SMFoldAllowBendReliefTooltip" devLabel="Turn off to skip creating any bend reliefs." translation="Выключите, чтобы пропустить создание рельефов изгиба." />
+	<label commandName="SMFoldAllowCornerReliefTooltip" devLabel="Turn off to skip creating any corner reliefs." translation="Выключите, чтобы пропустить создание угловых рельефов." />
+	<label commandName="SMFoldAngleCI" devLabel="SMFoldAngleCI%1%" translation="SMFoldAngleCI %1%" />
+	<label commandName="SMFoldBendReliefRowTooltipDesc" devLabel="Creates a small cut at the end of a bend.&lt;br/&gt;When deselected, bends are created without relief, resulting in material tearing.&lt;br/&gt;Use &lt;b&gt;Override Rules&lt;/b&gt; to customize the relief shape." translation="Создает небольшой разрез в конце изгиба. &lt;br/&gt; Если этот флажок снят, изгибы создаются без рельефа, что приводит к разрывам материала. &lt;br/&gt; Используйте правила переопределения &lt;b&gt; &lt;/b&gt; для настройки формы рельефа." />
+	<label commandName="SMFoldCmdBendRadiusTooltipDesc" devLabel="Specifies the inside radius of the bend." translation="Указывает внутренний радиус сгиба." />
+	<label commandName="SMFoldCornerReliefTooltipDesc" devLabel="Creates a small cut where bends meet.&lt;br/&gt;When deselected, bends are created without relief, resulting in a tear corner.&lt;br/&gt;Use &lt;b&gt;Override Rules&lt;/b&gt; to customize the relief shape." translation="Создается небольшой разрез на месте сгиба. &lt;br/&gt; Если этот флажок снят, изгибы создаются без рельефа, что приводит к образованию разрыва угла. &lt;br/&gt; Используйте правила переопределения &lt;b&gt; &lt;/b&gt; для настройки формы рельефа." />
+	<label commandName="SMFoldFeatAngleInput" devLabel="Bend angle" translation="Угол изгиба" />
+	<label commandName="SMFoldFeatCurveSelTooltip" devLabel="Select a sketch line over a sheet metal face." translation="Выберите линию эскиза на грани листового металла." />
+	<label commandName="SMFoldFeatFaceSelection" devLabel="Reference" translation="Ссылка" />
+	<label commandName="SMFoldFeatFaceSelectionTooltipDesc" devLabel="Selects the planar face that remains fixed while bends are created." translation="Выбирает плоскую грань, которая остается неподвижной при создании сгибов." />
+	<label commandName="SMFoldFeatLineSelectionCI" devLabel="Bend line" translation="Линия сгиба" />
+	<label commandName="SMFoldFeatLineSelectionTooltipDesc" devLabel="Defines the location of the bend." translation="Определяет место сгиба." />
+	<label commandName="SMFoldFeatureFaceSelection" devLabel="Click on the stationary side of a face on a sheet metal body." translation="Щелкните неподвижную сторону грани тела из листового металла." />
+	<label commandName="SMFoldFlipUpDownTooltip" devLabel="Flips the direction of the bend up / down." translation="Переворачивает направление изгиба вверх/вниз." />
+	<label commandName="SMFoldLinePositionTooltip" devLabel="Creates the bend at the start, end or center of the bend line." translation="Создает изгиб в начале, конце или центре линии сгиба." />
+	<label commandName="SMFoldRowLabelTooltipDesc" devLabel="Defines the location of the bend." translation="Определяет место сгиба." />
+	<label commandName="SMFoldTable" devLabel="SMFoldTable" translation="Смфолдтаблица" />
+	<label commandName="SMFoldTableAdd" devLabel="Add selection" translation="Добавить выбор" />
+	<label commandName="SMFoldTableAddTooltipDesc" devLabel="Select the sketch line to define the fold location." translation="Выберите линию эскиза, чтобы определить место сгиба." />
+	<label commandName="SMFoldTableRemove" devLabel="Remove selection" translation="Удалить выделение" />
+	<label commandName="SMFoldTableRemoveButton" devLabel="Remove" translation="Удалить" />
+	<label commandName="SMFoldTableRowLabel" devLabel="Row label" translation="Метка строки" />
+	<label commandName="SMIntComponentTypeDTT" devLabel="Creates a new internal sheet metal component in %1%." translation="Создает новый внутренний компонент из листового металла в %1%." />
+	<label commandName="SMOverrideBendDefaultRound" devLabel="Default (Round)" translation="По умолчанию (круглый)" />
+	<label commandName="SMOverrideBendDefaultRoundDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="SMOverrideBendDefaultStraight" devLabel="Default (Straight)" translation="По умолчанию (прямой)" />
+	<label commandName="SMOverrideBendDefaultStraightDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="SMOverrideBendDefaultTear" devLabel="Default (Tear)" translation="По умолчанию (Разрыв)" />
+	<label commandName="SMOverrideBendDefaultTearDesc" devLabel="The relief shape is defined by a sheet metal rule." translation="Форма рельефа определяется правилом листового металла." />
+	<label commandName="SMOverrideBendGroup" devLabel="Bend override" translation="Переопределение изгиба" />
+	<label commandName="SMOverrideBendGroupDesc" devLabel="Lets you override the relief shape, width, depth, and remnant values of bends.
+Select Default to use the Sheet Metal Rule value, or select a specific shape to override." translation="Позволяет переопределить форму рельефа, ширину, глубину и остаточные значения сгибов.
+Выберите «По умолчанию», чтобы использовать значение правила обработки листового металла, или выберите конкретную форму для переопределения." />
+	<label commandName="SMOverrideBendReliefShape" devLabel="Relief shape" translation="Форма рельефа" />
+	<label commandName="SelectFromLibrary" devLabel="Select from library..." translation="Выбрать из библиотеки..." />
+	<label commandName="SheetMetal Environment" devLabel="Sheet Metal" translation="Листовой металл" />
+	<label commandName="SheetMetalBaseFlangePreviewSuppressedTooltip" devLabel="Select or deselect closed sketch profiles" translation="Выбор или отмена выбора закрытых профилей эскиза" />
+	<label commandName="SheetMetalBaseFlangePreviewTooltipMac" devLabel="Select more closed sketch profiles, adjust settings, or hold Command to modify selection" translation="Выберите больше замкнутых профилей эскиза, отрегулируйте настройки или удерживайте Command, чтобы изменить выбор." />
+	<label commandName="SheetMetalBaseFlangePreviewTooltipWindows" devLabel="Select more closed sketch profiles, adjust settings, or hold Ctrl to modify selection" translation="Выберите больше замкнутых профилей эскиза, отрегулируйте настройки или удерживайте Ctrl, чтобы изменить выбор." />
+	<label commandName="SheetMetalCompName" devLabel="Component" translation="Компонент" />
+	<label commandName="SheetMetalContourFlangeJoinTooltip" devLabel="If the sketch starts on an edge, select additional edges" translation="Если эскиз начинается с ребра, выберите дополнительные ребра." />
+	<label commandName="SheetMetalContourFlangePreviewSuppressedTooltip" devLabel="Select or deselect open sketch profiles" translation="Выберите или отмените выбор открытых профилей эскиза." />
+	<label commandName="SheetMetalCurrentDefaultHubRuleSelectorLabel" devLabel="Default rule" translation="Правило по умолчанию" />
+	<label commandName="SheetMetalCurrentDefaultHubRuleSelectorToolTip" devLabel="Sets the rule applied to new sheet metal bodies by default." translation="Устанавливает правило, применяемое к новым телам из листового металла по умолчанию." />
+	<label commandName="SheetMetalCurrentHubDefaultRuleKFactorLabel" devLabel="K-factor" translation="К-фактор" />
+	<label commandName="SheetMetalCurrentHubDefaultRuleKFactorToolTip" devLabel="Shows the K-factor value set in the default rule." translation="Показывает значение К-фактора, установленное в правиле по умолчанию." />
+	<label commandName="SheetMetalCurrentHubDefaultRuleThicknessLabel" devLabel="Thickness" translation="Толщина" />
+	<label commandName="SheetMetalCurrentHubDefaultRuleThicknessToolTip" devLabel="Shows the material thickness of the default rule." translation="Показывает толщину материала правила по умолчанию." />
+	<label commandName="SheetMetalCurrentHubDefaultRuleUnitsLabel" devLabel="Units" translation="Единицы" />
+	<label commandName="SheetMetalCurrentHubDefaultRuleUnitsToolTip" devLabel="Shows the units used by the default rule." translation="Показывает единицы измерения, используемые правилом по умолчанию." />
+	<label commandName="SheetMetalDefaultHubRuleOptionGroupName" devLabel="Default sheet metal rule" translation="Правило листового металла по умолчанию" />
+	<label commandName="SheetMetalEdgeFlangePreviewSuppressedTooltip" devLabel="Select or deselect sheet metal edges" translation="Выбрать или отменить выбор кромок листового металла" />
+	<label commandName="SheetMetalEdgeFlangeTooltip" devLabel="Select more sheet metal edges or specify height to extrude" translation="Выберите больше кромок листового металла или укажите высоту для выдавливания." />
+	<label commandName="SheetMetalFlangeContourFlangeTooltip" devLabel="Select more open sketch profiles or specify height to extrude" translation="Выберите больше открытых профилей эскиза или укажите высоту для выдавливания." />
+	<label commandName="SheetMetalFlangeDefaultTooltip" devLabel="Select sheet metal edges or sketch geometry to use for flange profiles" translation="Выберите кромки листового металла или эскиз геометрии для использования в профилях фланцев." />
+	<label commandName="SheetMetalFlangePreviewTooltipMac" devLabel="Adjust settings or hold Command to modify selection" translation="Отрегулируйте настройки или удерживайте Command, чтобы изменить выбор." />
+	<label commandName="SheetMetalFlangePreviewTooltipWindows" devLabel="Adjust settings or hold Ctrl to modify selection" translation="Отрегулируйте настройки или удерживайте Ctrl, чтобы изменить выбор." />
+	<label commandName="SheetMetalFoldMissingStationaryEntity" devLabel="Missing stationary face." translation="Отсутствует неподвижное грань." />
+	<label commandName="SheetMetalHemFlangeDefaultTooltip" devLabel="Select an edge to hem" translation="Выберите ребро для подшивки" />
+	<label commandName="SheetMetalLoftedFlangeDefaultTooltip" devLabel="Select two sketch profiles to create flange." translation="Выберите два профиля эскиза, чтобы создать фланец." />
+	<label commandName="SheetMetalLoftedFlangePreviewSuppressedTooltip" devLabel="Select or deselect sketch profiles" translation="Выбор или отмена выбора профилей эскизов" />
+	<label commandName="SheetMetalLoftedFlangeTooltip" devLabel="Select second sketch profile to loft" translation="Выберите второй профиль эскиза для лофта" />
+	<label commandName="SheetMetalRipAlongEdgePreviewCursorPromptMac" devLabel="Adjust the Gap Width value or hold Command to modify selection" translation="Отрегулируйте значение ширины зазора или удерживайте команду, чтобы изменить выбор." />
+	<label commandName="SheetMetalRipAlongEdgePreviewCursorPromptWindows" devLabel="Adjust the Gap Width value or hold Ctrl to modify selection" translation="Отрегулируйте значение ширины зазора или удерживайте Ctrl, чтобы изменить выделение." />
+	<label commandName="SheetMetalRipBetweenPointsOneSelectionCursorPrompt" devLabel="Select the end point on an opposing external edge of the same face" translation="Выберите конечную точку на противоположном внешнем ребре той же грани." />
+	<label commandName="SheetMetalRipBetweenPointsPreviewCursorPromptMac" devLabel="Adjust the Gap Width value, point locations, or hold Command to modify selection" translation="Отрегулируйте значение ширины зазора, расположение точек или удерживайте команду, чтобы изменить выделение." />
+	<label commandName="SheetMetalRipBetweenPointsPreviewCursorPromptWindows" devLabel="Adjust the Gap Width value, point locations, or hold Ctrl to modify selection" translation="Отрегулируйте значение ширины зазора, расположение точек или удерживайте Ctrl, чтобы изменить выделение." />
+	<label commandName="SheetMetalRipDefaultCursorPrompt" devLabel="Select a face, an internal edge, or a start point on an external edge" translation="Выберите грань, внутреннюю кромку или начальную точку внешней кромки." />
+	<label commandName="SheetMetalRipDefaultTooltip" devLabel="Select a face, an internal edge, or a start point on an external edge" translation="Выберите грань, внутреннюю кромку или начальную точку внешней кромки." />
+	<label commandName="SheetMetalRipEdit" devLabel="Edit Rip" translation="Редактировать рип" />
+	<label commandName="SheetMetalRipFacePreviewCursorPromptMac" devLabel="Hold Command to modify selection" translation="Удерживайте команду, чтобы изменить выбор" />
+	<label commandName="SheetMetalRipFacePreviewCursorPromptWindows" devLabel="Hold Ctrl to modify selection" translation="Удерживайте Ctrl, чтобы изменить выделение" />
+	<label commandName="SheetMetalRule" devLabel="Sheet metal rule" translation="Правило листового металла" />
+	<label commandName="SheetMetalRuleDropDownLabel" devLabel="Rule" translation="Правило" />
+	<label commandName="SheetMetalRuleDropDownToolTip" devLabel="Selects a sheet metal rule for the active component." translation="Выбор правила обработки листового металла для активного компонента." />
+	<label commandName="SheetMetalRuleKFactorLabel" devLabel="K-factor" translation="К-фактор" />
+	<label commandName="SheetMetalRuleKFactorToolTip" devLabel="Shows the K-factor value used by the selected rule." translation="Показывает значение К-фактора, используемое выбранным правилом." />
+	<label commandName="SheetMetalRuleThicknessLabel" devLabel="Thickness" translation="Толщина" />
+	<label commandName="SheetMetalRuleThicknessToolTip" devLabel="Shows the material thickness used by the selected rule." translation="Показывает толщину материала, используемую выбранным правилом." />
+	<label commandName="SheetMetalRuleUnitsLabel" devLabel="Units" translation="Единицы" />
+	<label commandName="SheetMetalRuleUnitsToolTip" devLabel="Shows the units used by the selected rule." translation="Показывает единицы измерения, используемые выбранным правилом." />
+	<label commandName="SheetMetalRulesName" devLabel="Sheet metal rules" translation="Правила листового металла" />
+	<label commandName="SheetMetalRulesToolTip" devLabel="Sheet metal rules" translation="Правила листового металла" />
+	<label commandName="SheetMetalSettingsCmdInput" devLabel="SheetMetalSettingsCmdInput" translation="Листовой металлНастройкиCmdInput" />
+	<label commandName="SheetmetalSheetMetalFoldEdit" devLabel="Edit Fold" translation="Редактировать складку" />
+	<label commandName="SheetmetalUnfoldEdit" devLabel="Edit Unfold" translation="Редактировать Развернуть" />
+	<label commandName="SketchCurveLabel" devLabel="Sketch curve label" translation="Метка кривой эскиза" />
+	<label commandName="SketchNumberString" devLabel="SketchNumberString" translation="ЭскизНомерСтрока" />
+	<label commandName="SketchProfileLabel" devLabel="Sketch profile label" translation="Метка профиля эскиза" />
+	<label commandName="SketchSelRow" devLabel="Profile %1%" translation="Профиль %1%" />
+	<label commandName="SmrMRUFollowSMRule" devLabel="Follow sheet metal rule" translation="Следуйте правилам листового металла" />
+	<label commandName="SmrMRUFollowSMRuleActive" devLabel="Follow sheet metal rule" translation="Следуйте правилам листового металла" />
+	<label commandName="SmrMRUPresetValue" devLabel="Preset value" translation="Предустановленное значение" />
+	<label commandName="SplineToPolyline" devLabel="Splines to polylines" translation="Сплайны в полилинии" />
+	<label commandName="SplineToPolylineDesc" devLabel="Converts spline geometry to polylines in the exported DXF or DWG file." translation="Преобразует сплайновую геометрию в полилинии в экспортированном файле DXF или DWG." />
+	<label commandName="SplineToPolylineTolerance" devLabel="Tolerance" translation="Толерантность" />
+	<label commandName="SplineToPolylineToleranceDesc" devLabel="Sets the maximum allowed deviation between the converted polylines and the original splines." translation="Устанавливает максимально допустимое отклонение между преобразованными полилиниями и исходными сплайнами." />
+	<label commandName="StandardFlangeInfo" devLabel="Flange (Base/Edge/Contour)" translation="Фланец (основание/ребро/контур)" />
+	<label commandName="StandardFlangeTypeDesc" devLabel="Creates a flat or bent sheet metal flange." translation="Создает плоский или изогнутый фланец из листового металла." />
+	<label commandName="StationaryFaceSelection" devLabel="Stationary side" translation="Стационарная сторона" />
+	<label commandName="StationarySideSelCmdInput" devLabel="StationarySideType" translation="СтационарныйБоковойТип" />
+	<label commandName="SwitchSheetMetalDataCommand" devLabel="Switch Sheet Metal Rule" translation="Переключить правило листового металла" />
+	<label commandName="SymmetricEdgeRowGroupName" devLabel="Edge %1% (Symmetric)" translation="Ребро %1% (симметричный)" />
+	<label commandName="SymmetricExtent" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="SymmetricExtentDesc" devLabel="Creates identical extrusions on each side of the profile plane." translation="Создает одинаковые выдавливания на каждой стороне плоскости профиля." />
+	<label commandName="SymmetricFlangeOption" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="SymmetricFlangeOptionDesc" devLabel="Creates a flange of a specified distance centered on the mid-point of the selected edge." translation="Создает фланец на заданном расстоянии с центром в средней точке выбранного ребра." />
+	<label commandName="SymmetryWidth" devLabel="Distance" translation="Расстояние" />
+	<label commandName="SymmetryWidthDesc" devLabel="Specifies the overall distance of the flange, centered on the mid-point of the selected edge." translation="Указывает общее расстояние фланца по центру выбранной кромки." />
+	<label commandName="TangentToBend" devLabel="Tangent to bend" translation="Касательная для изгиба" />
+	<label commandName="TangentToBendDesc" devLabel="Sets the height reference tangent to the bend between the base flange and new flange, parallel to the new flange." translation="Устанавливает привязку высоты к изгибу между базовым фланцем и новым фланцем параллельно новому фланцу." />
+	<label commandName="TeardropHemDesc" devLabel="Creates a rounded fold with an extended flange edge, bent beyond 180 degrees to form a teardrop-like shape." translation="Создает закругленную складку с расширенным краем фланца, согнутым более чем на 180 градусов, образуя каплевидную форму." />
+	<label commandName="TeardropHemGap" devLabel="Gap" translation="Зазор" />
+	<label commandName="TeardropHemGapDesc" devLabel="Specify the space between layers of sheet metal after folding." translation="Укажите расстояние между слоями листового металла после складывания." />
+	<label commandName="TeardropHemLength" devLabel="Length" translation="Длина" />
+	<label commandName="TeardropHemLengthDesc" devLabel="Specifies the distance to extrude the hem from the selected edge." translation="Указывает расстояние выдавливания рёбра от выбранного рёбра." />
+	<label commandName="TeardropHemRadius" devLabel="Radius" translation="Радиус" />
+	<label commandName="TeardropHemRadiusDesc" devLabel="Specifies the curvature of the fold." translation="Определяет кривизну сгиба." />
+	<label commandName="TeardropHemType" devLabel="Teardrop" translation="Слезинка" />
+	<label commandName="ThicknessCmdInput" devLabel="ThicknessType" translation="Тип толщины" />
+	<label commandName="ThicknessId" devLabel="Thickness: " translation="Толщина:" />
+	<label commandName="ToObject" devLabel="To object" translation="Возражать" />
+	<label commandName="ToObjectOffsetInput" devLabel="Offset" translation="Смещение" />
+	<label commandName="ToObjectOffsetInputDesc" devLabel="Offsets extrusion from selected object." translation="Смещает выдавливание от выбранного объекта." />
+	<label commandName="ToObjectSelectInfo" devLabel="Object" translation="Объект" />
+	<label commandName="ToObjectSelectInfoDesc" devLabel="Select a face, plane, or point to extend the flange to." translation="Выберите грань, плоскость или точку, до которой нужно продлить фланец." />
+	<label commandName="ToObjectTooltip" devLabel="Extrudes to a body, face, or plane that you select." translation="Вытягивает к выбранному телу, грани или плоскости." />
+	<label commandName="TwoOffsetEdgeRowGroupName" devLabel="Edge %1% (Two offsets)" translation="Ребро %1% (два смещения)" />
+	<label commandName="TwoOffsetFlangeOption" devLabel="Two offsets" translation="Два смещения" />
+	<label commandName="TwoOffsetFlangeOptionDesc" devLabel="Creates a flange positioned between two selected reference faces, with adjustable offsets from each face." translation="Создает фланец, расположенный между двумя выбранными базовыми гранями, с регулируемыми смещениями от каждой грани." />
+	<label commandName="TwoOffsetRef1Label" devLabel="Reference 1" translation="Ссылка 1" />
+	<label commandName="TwoOffsetRef2Label" devLabel="Reference 2" translation="Ссылка 2" />
+	<label commandName="TwoOffsetRefOrder" devLabel="TwoOffsetRefOrder" translation="Дваоффсетрефордер" />
+	<label commandName="TwoSideEdgeRowGroupName" devLabel="Edge %1% (Two sides)" translation="Ребро %1% (две стороны)" />
+	<label commandName="TwoSideExtent" devLabel="Two sides" translation="Две стороны" />
+	<label commandName="TwoSideExtentDesc" devLabel="Creates a unique extrusion on each side of the profile plane." translation="Создает уникальное выдавливание на каждой стороне плоскости профиля." />
+	<label commandName="TwoSideFlangeOption" devLabel="Two sides" translation="Две стороны" />
+	<label commandName="TwoSideFlangeOptionDesc" devLabel="Creates a flange centered on the mid-point of the selected edge with two adjustable width extents on both sides." translation="Создает фланец с центром в средней точке выбранного рёбра с двумя регулируемыми границами ширины с обеих сторон." />
+	<label commandName="UISheetMetalRulesOptionGroupName" devLabel="Sheet metal rules" translation="Правила листового металла" />
+	<label commandName="UISheetMetalRulesOptionGroupTooltip" devLabel="Preferences controlling sheet metal rules" translation="Настройки, управляющие правилами обработки листового металла" />
+	<label commandName="UnfoldAllBendsInput" devLabel="Unfold all bends" translation="Развернуть все изгибы" />
+	<label commandName="UnfoldAllBendsInputDesc" devLabel="Flattens all bends in the model." translation="Сглаживает все изгибы модели." />
+	<label commandName="UnfoldBendFacesInput" devLabel="Bends" translation="Изгибы" />
+	<label commandName="UnfoldBendFacesInputDesc" devLabel="Select the bends to flatten." translation="Выберите изгибы, которые нужно сгладить." />
+	<label commandName="UnfoldEnvironment" devLabel="Unfold environment" translation="Развернуть среду" />
+	<label commandName="UnfoldInsideOtherGroup" devLabel="Unfold is not supported inside other custom group. Please come out of the group by roll back or roll forward on timeline, and try unfold." translation="Развертывание не поддерживается внутри другой пользовательской группы. Пожалуйста, выйдите из группы, откатившись назад или вперед по временной шкале, и попробуйте развернуться." />
+	<label commandName="UnfoldInsideUnfold" devLabel="You are already in Unfold mode. Would you like to edit the unfold feature to add bends?" translation="Вы уже находитесь в режиме разворачивания. Хотите отредактировать функцию развертывания, чтобы добавить изгибы?" />
+	<label commandName="UnfoldMissingStationaryEntity" devLabel="Missing stationary face." translation="Отсутствует неподвижное грань." />
+	<label commandName="UnfoldStationaryFace" devLabel="Reference" translation="Ссылка" />
+	<label commandName="UnfoldStationaryFaceDesc" devLabel="Select a face that remains fixed during unfold." translation="Выберите грань, которая остается неподвижной во время развертывания." />
+	<label commandName="UnitType" devLabel="Units" translation="Единицы" />
+	<label commandName="UpdateAllFlatPatternsCommand" devLabel="Update All Flat Patterns" translation="Обновить все развертки" />
+	<label commandName="UpdateFlatPatternCommand" devLabel="Update Flat Pattern" translation="Обновить развертку" />
+	<label commandName="UpdateFlatPatternFromMainDesignCommand" devLabel="Update Flat Pattern" translation="Обновить развертку" />
+	<label commandName="VisibleFPGeom" devLabel="Visible geometry" translation="Видимая геометрия" />
+	<label commandName="YardImperial" devLabel="Yard" translation="Площадка" />
+	<label commandName="allowBendReliefOptInput" devLabel="Bend relief" translation="Рельеф изгиба" />
+	<label commandName="allowCornerReliefOptInput" devLabel="Corner relief" translation="Угловой рельеф" />
+	<label commandName="bendAngleTooltipDescription" devLabel="Sets how far the sheet metal bends along the selected line." translation="Устанавливает, насколько далеко изгибается листовой металл вдоль выбранной линии." />
+	<label commandName="bendLinePosition" devLabel="bendLinePosition%1%" translation="BenLinePosition %1%" />
+	<label commandName="bendReliefDepth" devLabel="Relief depth" translation="Глубина рельефа" />
+	<label commandName="bendReliefDepthDesc" devLabel="Specify the relief depth value to override the sheet metal rule." translation="Укажите значение глубины рельефа, чтобы переопределить правило обработки листового металла." />
+	<label commandName="bendReliefWidth" devLabel="Relief width" translation="Ширина рельефа" />
+	<label commandName="bendReliefWidthDesc" devLabel="Specify the relief width value to override the sheet metal rule." translation="Укажите значение ширины рельефа, чтобы переопределить правило обработки листового металла." />
+	<label commandName="cornerMiterGapDefaultTooltip" devLabel=" (as rule)
+Defines the distance between the selected edges of the flanges at the corner." translation="(как правило)
+Определяет расстояние между выбранными рёбрами фланцев в углу." />
+	<label commandName="cornerMiterGapOverrideTooltip" devLabel=" (override)
+Defines the distance between the selected edges of the flanges at the corner." translation="(переопределить)
+Определяет расстояние между выбранными рёбрами фланцев в углу." />
+	<label commandName="cosmeticBendCreaseNotesTooltip" devLabel="
+Adds manufacturing notes for crease that are visible in drawings." translation="Добавляет производственные примечания для складок, которые видны на чертежах." />
+	<label commandName="cosmeticBendPressBrakeNotesTooltip" devLabel="
+Adds manufacturing notes for press brake that are visible in drawings." translation="Добавляет производственные примечания для листогибочного пресса, которые видны на чертежах." />
+	<label commandName="cosmeticBendRadiusDefaultTooltip" devLabel=" (As Rule)
+Specifies the bend radius for manufacturing reference.
+Doesn't change the folded model." translation="(Как правило)
+Указывает радиус изгиба для справки при производстве.
+Не меняет сложенную модель." />
+	<label commandName="cosmeticBendRadiusOverrideTooltip" devLabel=" (Override)
+Specifies the bend radius for manufacturing reference.
+Doesn't change the folded model." translation="(Переопределить)
+Указывает радиус изгиба для справки при производстве.
+Не меняет сложенную модель." />
+	<label commandName="flipBendTooltipDescription" devLabel="Reverses the bend direction relative to the reference's plane." translation="Меняет направление изгиба относительно базовой плоскости." />
+	<label commandName="infoAllowBendReliefOption" devLabel="infoAllowBendReliefOption%1%" translation="infoAllowBendReliefOption %1%" />
+	<label commandName="infoBendLineAtCenter" devLabel="Center" translation="Центр" />
+	<label commandName="infoBendLineAtCenterTooltipDesc" devLabel="Centers the bend at the selected sketch line.&lt;br/&gt;The bend position is defined in the unfolded state." translation="Центрирует изгиб по выбранной линии эскиза. &lt;br/&gt; Положение изгиба определяется в развернутом состоянии." />
+	<label commandName="infoBendLineAtEnd" devLabel="End" translation="Конец" />
+	<label commandName="infoBendLineAtEndTooltipDesc" devLabel="Sets the end of the bend at the selected sketch line.&lt;br/&gt;The bend position is defined in the unfolded state." translation="Устанавливает конец сгиба на выбранной линии эскиза. &lt;br/&gt; Положение изгиба определяется в развернутом состоянии." />
+	<label commandName="infoBendLineAtStart" devLabel="Start" translation="Начало" />
+	<label commandName="infoBendLineAtStartTooltipDesc" devLabel="Sets the start of the bend at the selected sketch line.&lt;br/&gt;The bend position is defined in the unfolded state." translation="Устанавливает начало сгиба на выбранной линии эскиза. &lt;br/&gt; Положение изгиба определяется в развернутом состоянии." />
+	<label commandName="infoBendLinePosition" devLabel="Line position" translation="Положение линии" />
+	<label commandName="infoBendPositionOption" devLabel="Bend position" translation="Положение изгиба" />
+	<label commandName="infoConvToSMFeatBodyThickness" devLabel="Thickness (detected)" translation="Толщина (обнаружена)" />
+	<label commandName="infoConvToSMFeatFaceSelection" devLabel="Source" translation="Источник" />
+	<label commandName="infoFlangeEdgeLabelRow" devLabel="infoFlangeEdgeLabel%1%" translation="infoFlangeEdgeLabel %1%" />
+	<label commandName="infoFlangeExtentsOptionsRow" devLabel="infoFlangeExtentsOptions%1%" translation="infoFlangeExtentsOptions %1%" />
+	<label commandName="infoHeightDatumOption" devLabel="Height datum" translation="Базовая высота" />
+	<label commandName="infoShapeRound" devLabel="Round" translation="Круглый" />
+	<label commandName="infoShapeRoundDesc" devLabel="Creates a bend relief with a rounded notch and a width, depth, and remnant that you specify." translation="Создает разгрузку сгиба с закругленной выемкой и заданной шириной, глубиной и остатком." />
+	<label commandName="infoShapeStraight" devLabel="Straight" translation="Прямой" />
+	<label commandName="infoShapeStraightDesc" devLabel="Creates a bend relief with a squared notch and a width, depth, and remnant that you specify." translation="Создает разгрузку сгиба с прямоугольным вырезом и заданной шириной, глубиной и остатком." />
+	<label commandName="infoShapeTear" devLabel="Tear" translation="Рвать" />
+	<label commandName="infoShapeTearDesc" devLabel="Creates no bend relief, so the material is torn and leaves a remnant that you specify." translation="Не создает рельеф изгиба, поэтому материал рвется и оставляет указанный вами остаток." />
+	<label commandName="infoSketchCurveUniqueLabelRow" devLabel="infoSketchCurveUniqueLabelRow%1%" translation="infoSketchCurveUniqueLabelRow %1%" />
+	<label commandName="infoSketchProfileLabelRow" devLabel="infoSketchProfileLabelRow%1%" translation="информацияSketchProfileLabelRow %1%" />
+	<label commandName="infoTableRowLabel" devLabel="infoTableRowLabel%1%" translation="infoTableRowLabel %1%" />
+	<label commandName="jogBendRadiusDefaultTooltip" devLabel=" (As Rule)
+Specifies the bend radius for the jog." translation="(Как правило)
+Определяет радиус изгиба для излома." />
+	<label commandName="jogBendRadiusOverrideTooltip" devLabel=" (Override)
+Specifies the bend radius for the jog." translation="(Переопределить)
+Определяет радиус изгиба для излома." />
+	<label commandName="lclzArc" devLabel="Arc" translation="Дуга" />
+	<label commandName="lclzAutomatePanelSketch" devLabel="AUTOMATE" translation="АВТОМАТИЗИРОВАТЬ" />
+	<label commandName="lclzCONSTRAINTS" devLabel="CONSTRAINTS" translation="ОГРАНИЧЕНИЯ" />
+	<label commandName="lclzCREATE" devLabel="CREATE" translation="СОЗДАТЬ" />
+	<label commandName="lclzChangeSheetMetalData1" devLabel="Displays sheet metal rule data." translation="Отображает данные правил обработки листового металла." />
+	<label commandName="lclzCircle" devLabel="Circle" translation="Окружность" />
+	<label commandName="lclzConstruction" devLabel="Construct" translation="Построения" />
+	<label commandName="lclzConvertToSheetMetalCmd1" devLabel="Converts a solid body of uniform thickness to a sheet metal body." translation="Преобразует твердое тело одинаковой толщины в тело из листового металла." />
+	<label commandName="lclzConvertToSheetMetalCmd2" devLabel="Select a face of a solid body for inferring thickness." translation="Выберите грань твердого тела для определения толщины." />
+	<label commandName="lclzCreate" devLabel="Create" translation="Создать" />
+	<label commandName="lclzExportFlatPatternCmdTooltip1" devLabel="Exports a sheet metal flat pattern to a DXF or STEP file." translation="Экспортирует развертку листового металла в файл DXF или STEP." />
+	<label commandName="lclzExportFlatPatternCmdTooltip2" devLabel="DXF exports assign profiles, bend lines, and text to layers. STEP exports the flat pattern as 3D geometry with bend lines in sketch." translation="При экспорте в DXF слоям назначаются профили, линии сгиба и текст. STEP экспортирует развертку в виде 3D-геометрии с линиями сгиба в эскиз." />
+	<label commandName="lclzFlatPatternSolidTab" devLabel="FLAT PATTERN SOLID" translation="ПЛОСКИЙ ШАБЛОН ТВЕРДЫЙ" />
+	<label commandName="lclzFlatPatternSurfaceTab" devLabel="FLAT PATTERN SURFACE" translation="ПЛОСКАЯ ПОВЕРХНОСТЬ" />
+	<label commandName="lclzFusionJoinByBendCommand1" devLabel="Joins two separate sheet metal bodies by creating a connecting bend." translation="Соединяет два отдельных тела из листового металла путем создания соединительного изгиба." />
+	<label commandName="lclzFusionJoinByBendCommand2" devLabel="Material may be added to one or both bodies to connect them." translation="Материал можно добавить к одному или обоим телам, чтобы соединить их." />
+	<label commandName="lclzFusionSheetMetalChamferCommand1" devLabel="Bevels thickness edges of sheet metal flanges by a specified distance." translation="Скашивает кромки по толщине фланцев из листового металла на заданное расстояние." />
+	<label commandName="lclzFusionSheetMetalChamferCommand2" devLabel="Chamfers remove sharp corners to improve safety, reduce edge stress, and help sheet metal parts fit and assemble more easily with other components." translation="Фаски снимают острые углы, повышая безопасность, уменьшая нагрузку на кромки и облегчая подгонку и сборку деталей из листового металла с другими компонентами." />
+	<label commandName="lclzFusionSheetMetalCornerCommand2" devLabel="Adjusts the gap and relief shape of a corner that is formed by two flanges." translation="Регулирует зазор и форму рельефа угла, образованного двумя фланцами." />
+	<label commandName="lclzFusionSheetMetalCosmeticBendCmd1" devLabel="Create lines that represent bends or creases in the flat pattern and drawing, without changing the folded model." translation="Создавайте линии, обозначающие изгибы или складки на развертке и чертеже, не изменяя сложенную модель." />
+	<label commandName="lclzFusionSheetMetalExitFlatPatternCmd1" devLabel="Return to the folded model." translation="Вернитесь к сложенной модели." />
+	<label commandName="lclzFusionSheetMetalFilletCommand1" devLabel="Rounds thickness edges of sheet metal flanges by a specified radius." translation="Скругляет кромки по толщине фланцев из листового металла по заданному радиусу." />
+	<label commandName="lclzFusionSheetMetalFilletCommand2" devLabel="Fillets remove sharp corners and can help distribute stress at corners, and improve coating or finishing by allowing more uniform coverage along edges." translation="Скругления удаляют острые углы и могут помочь распределить напряжение в углах, а также улучшить покрытие или отделку, обеспечивая более равномерное покрытие по рёбрам." />
+	<label commandName="lclzFusionSheetMetalFlatPatternCmd1" devLabel="Enters flat pattern mode and creates a flat pattern from a folded design." translation="Переход в режим развертки и создание развертки из сложенного рисунка." />
+	<label commandName="lclzFusionSheetMetalFlatPatternCmd2" devLabel="Select the face to position on the XY plane. All flanges are unfolded from that face. Select Finish flat pattern to exit out of the mode." translation="Выберите грань, которую нужно расположить на плоскости XY. Все фланцы развернуты от этой грани. Выберите Завершить развертку, чтобы выйти из режима." />
+	<label commandName="lclzFusionSheetMetalJogCmd1" devLabel="Creates a jog in a sheet metal flange." translation="Создает излом во фланце листового металла." />
+	<label commandName="lclzFusionSheetMetalJogCmd2" devLabel="Select a face to create the jog on, then select a sketch line on the face. Specify the jog angle and offset distance." translation="Выберите грань, на которой нужно создать излом, затем выберите линию эскиза на грани. Укажите угол наклона и расстояние смещения." />
+	<label commandName="lclzFusionSheetMetalRipCommand1" devLabel="Creates a rip on a sheet metal flange along an edge, between two points, or removes a face." translation="Создает разрыв на фланце из листового металла вдоль кромки между двумя точками или удаляет грань." />
+	<label commandName="lclzFusionSheetMetalRipCommand2" devLabel="Select a face to remove, an edge to rip along, or two points to define the start and end of the rip. If selecting two points or an edge, specify the Gap width value." translation="Выберите грань, которую нужно удалить, ребро, вдоль которого нужно разорвать, или две точки, чтобы определить начало и конец разрыва. При выборе двух точек или рёбра укажите значение ширины зазора." />
+	<label commandName="lclzFusionSheetmetalRefoldCommand1" devLabel="Returns the model to its folded shape." translation="Возвращает модели сложенную форму." />
+	<label commandName="lclzFusionSheetmetalRefoldCommand2" devLabel="Any changes made in the flat state remain in the folded model." translation="Любые изменения, внесенные в плоском состоянии, остаются в сложенной модели." />
+	<label commandName="lclzFusionSheetmetalUnfoldCommand1" devLabel="Flattens selected bends with one face fixed so you can add features across flanges." translation="Выравнивает выбранные изгибы с фиксированной одной гранью, что позволяет добавлять элементы через фланцы." />
+	<label commandName="lclzFusionSheetmetalUnfoldCommand2" devLabel="Any changes made in the flat state remain in the folded model." translation="Любые изменения, внесенные в плоском состоянии, остаются в сложенной модели." />
+	<label commandName="lclzInsert" devLabel="Insert" translation="Вставка" />
+	<label commandName="lclzInspect" devLabel="Inspect" translation="Проверка" />
+	<label commandName="lclzMODIFY" devLabel="MODIFY" translation="ИЗМЕНИТЬ" />
+	<label commandName="lclzModify" devLabel="Modify" translation="Изменить" />
+	<label commandName="lclzPattern" devLabel="Pattern" translation="Массив" />
+	<label commandName="lclzPolygon" devLabel="Polygon" translation="Многоугольник" />
+	<label commandName="lclzProjectInclude" devLabel="Project / Include" translation="Проект/Включить" />
+	<label commandName="lclzRectangle" devLabel="Rectangle" translation="Прямоугольник" />
+	<label commandName="lclzSelect" devLabel="Select" translation="Выбрать" />
+	<label commandName="lclzSelectionPriorityCommands" devLabel="Selection Priority" translation="Приоритет выбора" />
+	<label commandName="lclzSelectionTools" devLabel="Selection Tools" translation="Инструменты выделения" />
+	<label commandName="lclzSheetMetalFlange1" devLabel="Use different flange types to create various sheet metal forms:" translation="Используйте разные типы фланцев для создания различных форм из листового металла:" />
+	<label commandName="lclzSheetMetalFlange2" devLabel="&lt;img src=&quot;BASE_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt;Base Flange&lt;/b&gt; creates flat sheet metal face." translation="&lt;img src=&quot;BASE_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt; Базовый фланец &lt;/b&gt; создает плоскую поверхность из листового металла." />
+	<label commandName="lclzSheetMetalFlange3" devLabel="&lt;img src=&quot;EDGE_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt;Edge Flange&lt;/b&gt; creates bend and face on the edge of existing sheet metal face." translation="&lt;img src=&quot;EDGE_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt; Edge Flange &lt;/b&gt; создает изгиб и грань на кромке существующей грани листового металла." />
+	<label commandName="lclzSheetMetalFlange4" devLabel="&lt;img src=&quot;CONTOUR_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt;Contour Flange&lt;/b&gt; constructs multiple bends and faces based on open sketch profile." translation="&lt;img src=&quot;CONTOUR_FLANGE_ICON_PATH&quot; /&gt; &lt;b&gt; Контурный фланец &lt;/b&gt; создает несколько сгибов и граней на основе открытого профиля эскиза." />
+	<label commandName="lclzSheetMetalFlatPatternExitPanel" devLabel="Finish Flat Pattern" translation="Отделка развертки" />
+	<label commandName="lclzSheetMetalFlatPatternExport" devLabel="Export" translation="Экспорт" />
+	<label commandName="lclzSheetMetalFoldCmd1" devLabel="Bends the sheet metal model along the selected sketch lines with one face fixed." translation="Сгибает модель из листового металла по выбранным линиям эскиза с фиксированной одной гранью." />
+	<label commandName="lclzSheetMetalFoldCmd2" devLabel="Angle, position, and relief options control how the sheet metal is folded." translation="Параметры угла, положения и рельефа определяют способ сгиба листового металла." />
+	<label commandName="lclzSheetMetalFoldCmdTitle" devLabel="Fold" translation="Складывать" />
+	<label commandName="lclzSheetMetalHem2" devLabel="Folds sheet metal edge back onto itself.&lt;br/&gt;&lt;br/&gt;You can create the following hems: open, flat, double, rolled, teardrop, and rope." translation="Сгибает ребро листового металла обратно на себя. &lt;br/&gt; &lt;br/&gt; Можно создавать следующие подгибы: открытую, плоскую, двойную, закрученную, каплевидную и веревочную." />
+	<label commandName="lclzSheetMetalLoft2" devLabel="Creates a sheet metal flange that transitions between two sketch profiles.&lt;br/&gt;&lt;br/&gt;Commonly used in duct fabrication." translation="Создает фланец из листового металла, который является переходом между двумя профилями эскиза. &lt;br/&gt; &lt;br/&gt; Обычно используется при изготовлении воздуховодов." />
+	<label commandName="lclzSheetMetalRules1" devLabel="Rules control the thickness, bend radius, reliefs, and other settings related to sheet metal design." translation="Правила управляют толщиной, радиусом изгиба, рельефами и другими параметрами, связанными с проектированием листового металла." />
+	<label commandName="lclzSheetMetalRules2" devLabel="Create and edit rules in the active document to change your designs. Save rules to the library to make them accessible in other designs." translation="Создавайте и редактируйте правила в активном документе, чтобы изменить свои проекты. Сохраняйте правила в библиотеке, чтобы сделать их доступными в других проектах." />
+	<label commandName="lclzSheetMetalRulesTipsAndTricksDesc" devLabel="Rules 'In this design' are local to the active document. Rules in the 'Library' are saved in the cloud." translation="Правила «В этом дизайне» являются локальными для активного документа. Правила в «Библиотеке» сохраняются в облаке." />
+	<label commandName="lclzSheetMetalRulesTipsAndTricksTips" devLabel="Select a rule and click 'Edit rule' to change values. Right-click on the rule name to duplicate, set default, or delete a rule." translation="Выберите правило и нажмите «Изменить правило», чтобы изменить значения. Щелкните правой кнопкой мыши имя правила, чтобы дублировать, установить правило по умолчанию или удалить правило." />
+	<label commandName="lclzSheetMetalRulesTipsAndTricksTitle" devLabel="Rules information" translation="Информация о правилах" />
+	<label commandName="lclzSheetmetalCosmeticBend" devLabel="Modify" translation="Изменить" />
+	<label commandName="lclzSheetmetalWorkspaceName" devLabel="Sheet metal workspace" translation="Рабочее пространство из листового металла" />
+	<label commandName="lclzSheetmetalWorkspaceTitle" devLabel="Creates sheet metal designs. Use these commands to set rules, create sheet metal bodies, and produce manufacturing data." translation="Создает конструкции из листового металла. Используйте эти команды для установки правил, создания тел из листового металла и получения производственных данных." />
+	<label commandName="lclzSketchChamfer" devLabel="Chamfer" translation="Фаска" />
+	<label commandName="lclzSketchMeshMenu" devLabel="Mesh" translation="Сетка" />
+	<label commandName="lclzSketchTab" devLabel="SKETCH" translation="ЭСКИЗ" />
+	<label commandName="lclzSlot" devLabel="Slot" translation="Паз" />
+	<label commandName="lclzStopSketchTT" devLabel="Finish Sketch" translation="Завершить эскиз" />
+	<label commandName="lclzSurface" devLabel="Create" translation="Создать" />
+	<label commandName="losingBendLines" devLabel="Bend lines will be lost" translation="Линии сгиба будут потеряны" />
+	<label commandName="pInputBendFaces" devLabel="Select bends to unfold" translation="Выберите изгибы для развертывания" />
+	<label commandName="pInputStatinaryEntity" devLabel="Select stationary entity" translation="Выберите стационарный объект" />
+	<label commandName="removeFaceSelection" devLabel="This will also clear all bend line selections. 
+ Do you want to continue?" translation="При этом также будут удалены все выбранные линии сгиба. 
+ Хотите продолжить?" />
+</Resource>

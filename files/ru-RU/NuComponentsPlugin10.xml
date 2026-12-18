@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="CheckLogForMoreInfo" devLabel="Please check the log file for more information or click to view it: " translation="Пожалуйста, проверьте файл журнала для получения дополнительной информации или нажмите, чтобы просмотреть его:" />
+	<label commandName="CommentMessage" devLabel="Message" translation="Сообщение" />
+	<label commandName="CommentObject" devLabel="Body" translation="Тело" />
+	<label commandName="CommentObjectCommand" devLabel="CommentObject" translation="КомментарийОбъект" />
+	<label commandName="CommentSelectBody" devLabel="Select an object" translation="Выберите объект" />
+	<label commandName="CommentSelectPoint" devLabel="Select a point on an object" translation="Выбрать точку на объекте" />
+	<label commandName="CommmentsMissedObjectTitle" devLabel="Object does not exist in the current document" translation="Объект не существует в текущем документе" />
+	<label commandName="CommmentsMissedSetupHeader" devLabel="The object associated with this comment has been removed since the comment was posted." translation="Объект, связанный с этим комментарием, был удален после публикации комментария." />
+	<label commandName="CommmentsMissedSetupHeader2" devLabel="The setup associated with this comment has been removed since the comment was posted. Open version " translation="Настройка, связанная с этим комментарием, была удалена с момента публикации комментария. Открытая версия" />
+	<label commandName="CommmentsMissedSetupHeader2_ccy" devLabel="The setup associated with this comment has been removed since the comment was posted. Open change " translation="Настройка, связанная с этим комментарием, была удалена с момента публикации комментария. Открыть изменение" />
+	<label commandName="CommmentsMissedSetupTail" devLabel=" to view the setup." translation="чтобы просмотреть настройку." />
+	<label commandName="CommmentsMissedSetupTitle" devLabel="Setup does not exist in the current document" translation="Настройка не существует в текущем документе" />
+	<label commandName="CommmentsWarningAssetDoesNotExist" devLabel="Asset does not exist" translation="Актив не существует" />
+	<label commandName="CommmentsWarningDocumentClosed" devLabel="Document is closed" translation="Документ закрыт" />
+	<label commandName="DoNotAllowInstallIDEDuringUpdate" devLabel="Fusion is unable to install %1% because a software update is currently in progress.&lt;br&gt;&lt;br&gt;Please try again after the update completes." translation="Fusion не может установить %1%, поскольку в настоящее время выполняется обновление программного обеспечения. &lt;br&gt; &lt;br&gt; Повторите попытку после завершения обновления." />
+	<label commandName="DoNotAllowInstallIDEWithUnknownError" devLabel="Fusion is unable to install %1% due to unknown error.&lt;br&gt;&lt;br&gt;Please restart application and try again." translation="Fusion не может установить %1% из-за неизвестной ошибки. &lt;br&gt; &lt;br&gt; Перезапустите приложение и повторите попытку." />
+	<label commandName="DoNotAllowInstallIDEWithoutInternet" devLabel="Fusion is unable to install %1% due to network issues.&lt;br&gt;&lt;br&gt;Please try again after you are on a stable network connection." translation="Fusion не может установить %1% из-за проблем с сетью. &lt;br&gt; &lt;br&gt; Повторите попытку после того, как будет установлено стабильное сетевое соединение." />
+	<label commandName="DoNotAllowInstallIDEWithoutUpdateCheck" devLabel="Fusion is unable to install %1% because a software update may be pending.&lt;br&gt;&lt;br&gt;Please try again after the update check is done." translation="Fusion не может установить %1%, поскольку возможно ожидается обновление программного обеспечения. &lt;br&gt; &lt;br&gt; Повторите попытку после завершения проверки обновлений." />
+	<label commandName="InstallErrorTitleStr" devLabel="Unable to install %1%" translation="Невозможно установить %1%." />
+	<label commandName="RestartAppStr" devLabel="Restart Application" translation="Перезапустить приложение" />
+	<label commandName="RestartLinkStr" devLabel="Click to save your work and restart now." translation="Нажмите, чтобы сохранить работу и перезапустить сейчас." />
+	<label commandName="RestartMsgStr" devLabel="The %1% has been installed." translation="%1% установлен." />
+	<label commandName="ViewCommentCmd" devLabel="ViewComment" translation="ПосмотретьКомментарий" />
+</Resource>

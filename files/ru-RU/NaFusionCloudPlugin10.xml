@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Add Length" devLabel="Add Length" translation="Добавить длину" />
+	<label commandName="Add Size" devLabel="Add Size" translation="Добавить размер" />
+	<label commandName="BCNoTargetComponent" devLabel="No target component." translation="Нет целевого компонента." />
+	<label commandName="BCRequestError" devLabel="Error while creating fasteners." translation="Ошибка при создании крепежа." />
+	<label commandName="BCRequestError2" devLabel="Error while initializing the template documents." translation="Ошибка при инициализации документов шаблона." />
+	<label commandName="BCRequestError4" devLabel="Error while creating mates between fasteners." translation="Ошибка при создании сопряжений между крепежами." />
+	<label commandName="ErrFastenerMissingHubWritePermission2" devLabel="You don't have write permission to this hub.&lt;br&gt;&lt;br&gt;Contact the hub administrator to assign you &lt;b&gt;Hub Member&lt;/b&gt; or &lt;b&gt;Hub Administrator&lt;/b&gt; role." translation="У вас нет разрешения на запись в этот хаб. &lt;br&gt; &lt;br&gt; Обратитесь к администратору хаба, чтобы назначить вам роль члена хаба &lt;b&gt; &lt;/b&gt; или администратора хаба &lt;b&gt; &lt;/b&gt;." />
+	<label commandName="ErrFastenerPublishConflict" devLabel="A newer version of the &lt;b&gt;Fastener Family&lt;/b&gt; already exists in the target library.&lt;br&gt;&lt;br&gt;Dismiss and try again." translation="В целевой библиотеке уже существует более новая версия семейства крепежных изделий &lt;b&gt; &lt;/b&gt;. &lt;br&gt; &lt;br&gt; Отмените и повторите попытку." />
+	<label commandName="ErrFastenerSomethingWentWrong" devLabel="Something went wrong...&lt;br&gt;&lt;br&gt;If the problem persists, contact support." translation="Что-то пошло не так... &lt;br&gt; &lt;br&gt; Если проблема не устранена, обратитесь в службу поддержки." />
+	<label commandName="ErrFastenerTimedOut" devLabel="The operation has timed out.&lt;br&gt;&lt;br&gt;If the problem persists, contact support." translation="Время операции истекло. &lt;br&gt; &lt;br&gt; Если проблема не устранена, обратитесь в службу поддержки." />
+	<label commandName="ErrLibraryWorfklowUnknown" devLabel="Unknown Error." translation="Неизвестная ошибка." />
+	<label commandName="Fail2AddCnstr" devLabel="Failed to create an assembly constraint." translation="Не удалось создать зависимость сборки." />
+	<label commandName="FailToHydrateTemplate" devLabel="Fail to compute component from parameters provided." translation="Не удалось вычислить компонент на основе предоставленных параметров." />
+	<label commandName="FastenerStackUpdateFastenerCouldNotBeUpdated" devLabel="%1% could not be updated." translation="%1% не удалось обновить." />
+	<label commandName="FastenerStackUpdateFastenerSizeNotComputed" devLabel="The fastener replacement size could not be computed." translation="Не удалось вычислить размер замены крепежа." />
+	<label commandName="FastenerStackUpdateMisingFinish" devLabel="A matching finish was not found for the fastener replacement." translation="Подходящая отделка для замены крепежа не найдена." />
+	<label commandName="FastenerStackUpdateMissingDocumentName" devLabel="Missing document name for the fastener replacement." translation="Отсутствует название документа на замену крепежа." />
+	<label commandName="FastenerStackUpdateMissingFamily" devLabel="Missing fastener family." translation="Отсутствует семейство крепежа." />
+	<label commandName="FastenerStackUpdateMissingFilenameId" devLabel="Missing filename ID for the fastener replacement." translation="Отсутствует идентификатор имени файла для замены крепежа." />
+	<label commandName="FastenerStackUpdateMissingMaterial" devLabel="A matching material was not found for the fastener replacement." translation="Подходящий материал для замены крепежа не найден." />
+	<label commandName="FastenerStackUpdateMissingRefGeom" devLabel="Missing reference geometry." translation="Отсутствует справочная геометрия." />
+	<label commandName="FastenerStackUpdateMissmatchKeyColumns" devLabel="Missmatch in the key columns." translation="Несоответствие в ключевых столбцах." />
+	<label commandName="FastenerStackUpdateNoReplacementFound" devLabel="No suitable fastener replacement found." translation="Подходящей замены крепежу не найдено." />
+	<label commandName="FastenerStackUpdateUnableToGetMember" devLabel="Unable to get the fastener replacement based on the key column values." translation="Не удалось получить замену крепежа на основе значений ключевого столбца." />
+	<label commandName="FastenerStackUpdateUnableToGetTemplate" devLabel="Unable to get the fastener replacement template." translation="Не удалось получить шаблон для замены крепежа." />
+	<label commandName="FastenersUtils_findNearestLengthItem_IdealTooLong" devLabel="The ideal length is too long for the current family." translation="Идеальная длина слишком велика для нынешней семьи." />
+	<label commandName="FastenersUtils_findNearestLengthItem_IdealTooShort" devLabel="The ideal length is too short for the current family." translation="Идеальная длина слишком коротка для нынешней семьи." />
+	<label commandName="GenerateConfigGenerateFailed" devLabel="Failed to generate new Configuration document." translation="Не удалось создать новый документ конфигурации." />
+	<label commandName="InsertDesignSystemLoadMsg" devLabel="Inserting of &lt;b&gt;%1%&lt;/b&gt; into &lt;b&gt;%2%&lt;/b&gt; has failed due to high system load. Please try again in a few minutes." translation="Вставка &lt;b&gt; %1% &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; не удалась из-за высокой загрузки системы. Пожалуйста, повторите попытку через несколько минут." />
+	<label commandName="LibraryItemFacade1" devLabel="Unexpected Error - missing some information." translation="Непредвиденная ошибка: отсутствует некоторая информация." />
+	<label commandName="LibraryItemFacade2" devLabel="Error while creating fasteners - %1%." translation="Ошибка при создании крепежа — %1%." />
+	<label commandName="LibraryItemFacade3" devLabel="Error while creating the Fasteners folder where fasteners are stored." translation="Ошибка при создании папки «Крепежи», в которой хранятся крепежи." />
+	<label commandName="LibraryItemFacade4" devLabel="Project information management properties (PIM) weren't updated correctly." translation="Свойства управления информацией о проекте (PIM) не были обновлены правильно." />
+	<label commandName="LibraryItemFacade6" devLabel="You don't have access to the %1% project anymore. You were either removed from the project, or the project has been archived." translation="У вас больше нет доступа к проекту %1%. Вас либо удалили из проекта, либо проект был заархивирован." />
+	<label commandName="LibraryItemFacade7" devLabel="Unexpected Error - missing cloud file local path." translation="Непредвиденная ошибка: отсутствует локальный путь к облачному файлу." />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="Modify Fastener" devLabel="Modify Fastener" translation="Изменить крепеж" />
+	<label commandName="ParentCompIsNotFastener" devLabel="Selected component is not a fastener." translation="Выбранный компонент не является крепежом." />
+	<label commandName="TimelineBuilderDocumentSuffix" devLabel="AutoTimeline" translation="Автотаймлайн" />
+	<label commandName="TimelineBuilderFailedHeading" devLabel="Timeline reconstruction failed" translation="Реконструкция временной шкалы не удалась" />
+	<label commandName="TimelineBuilderFailedMessage" devLabel="An error occurred during timeline reconstruction" translation="Произошла ошибка во время реконструкции временной шкалы." />
+	<label commandName="TimelineBuilderJobName" devLabel="Timeline Builder" translation="Построитель временной шкалы" />
+	<label commandName="TimelineBuilderProgressTooltipInFailedMessage" devLabel="We couldn't generate the timeline. Please try again." translation="Нам не удалось создать временную шкалу. Пожалуйста, попробуйте еще раз." />
+	<label commandName="TimelineBuilderProgressTooltipInFailedTitle" devLabel="Timeline generation failed" translation="Не удалось создать временную шкалу." />
+	<label commandName="TimelineBuilderProgressTooltipInProgressMessage" devLabel="We're creating your timeline. You'll be notified when it's ready." translation="Мы создаем вашу ленту. Вы получите уведомление, когда оно будет готово." />
+	<label commandName="TimelineBuilderProgressTooltipInProgressTitle" devLabel="Timeline generation in progress" translation="Выполняется создание временной шкалы" />
+	<label commandName="TimelineBuilderStartedAction" devLabel="View job status" translation="Посмотреть статус задания" />
+	<label commandName="TimelineBuilderStartedHeading" devLabel="Generating Timeline" translation="Создание временной шкалы" />
+	<label commandName="TimelineBuilderStartedMessage" devLabel="Timeline generation started. This may take several minutes. You’ll be notified when it’s ready." translation="Началась генерация временной шкалы. Это может занять несколько минут. Вы получите уведомление, когда оно будет готово." />
+	<label commandName="TimelineBuilderSuccessAction" devLabel="Open timeline" translation="Открыть временную шкалу" />
+	<label commandName="TimelineBuilderSuccessMessage" devLabel="Timeline is ready to review." translation="Сроки готовы к просмотру." />
+	<label commandName="fileIsBeingUploaded" devLabel="Waiting for file being uploaded." translation="Ожидание загрузки файла." />
+</Resource>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="EcadFileFilterDescription" devLabel="KiCad Project Files (*.kicad_pro);;KiCad Schematic Files (*.kicad_sch);;KiCad Board Files (*.kicad_pcb);;KiCad Symbol Files (*.kicad_sym);;KiCad Footprint Files (*.kicad_mod);;Altium Project Files (*.PrjPcb);;Altium Schematic Files (*.SchDoc);;Altium Board Files (*.PcbDoc);;Altium Integrated Library Files (*.IntLib);;Altium Symbol Library Files (*.SchLib);;Altium Footprint Library Files (*.PcbLib)" translation="Файлы проекта KiCad (*.kicad_pro);;Файлы схем KiCad (*.kicad_sch);;Файлы плат KiCad (*.kicad_pcb);;Файлы символов KiCad (*.kicad_sym);;Файлы посадочных мест KiCad (*.kicad_mod);;Файлы проекта Altium (*.PrjPcb);;Файлы схем Altium (*.SchDoc);;Файлы платы Altium (*.PcbDoc);;Файлы интегрированной библиотеки Altium (*.IntLib);;Файлы библиотеки символов Altium (*.SchLib);;Файлы библиотеки Altium Footprint (*.PcbLib)" />
+</Resource>

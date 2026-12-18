@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="KicadFileFilterDescription" devLabel="Kicad Project Files (*.kicad_sch);:Kicad Schematic Files (*.kicad_sch);;Kicad Board Files (*.kicad_pck);;Kicad Symbol Files (*.kicad_sym);;Kicad Footprint Files (*.kicad_mod)" translation="KiCAD-Projektdateien (*.kicad_sch);:KiCAD-Schaltplandateien (*.kicad_sch);;KiCAD-Leiterplattendateien (*.kicad_pck);;KiCAD-Symboldateien (*.kicad_sym);;KiCAD-Footprint-Dateien (*.kicad_mod)" />
+</Resource>

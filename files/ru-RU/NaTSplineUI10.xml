@@ -1,0 +1,1003 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Absolute" devLabel="Bevel Width" translation="Ширина фаски" />
+	<label commandName="AddInput" devLabel="Grow  Selection" translation="Расширить выбор" />
+	<label commandName="AgainstExtrudeDistance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="All" devLabel="All" translation="Все" />
+	<label commandName="AlongExtrudeDistance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="AlternateAlignment" devLabel="Alternate Alignment" translation="Альтернативное выравнивание" />
+	<label commandName="AlternateTangent" devLabel="Alternate Tangent" translation="Альтернативная касательная" />
+	<label commandName="Angle" devLabel="Angle" translation="Угол" />
+	<label commandName="ArcLength" devLabel="Uniform" translation="Униформа" />
+	<label commandName="AssemblyInfoCommand" devLabel="Assembly Info" translation="Информация о сборке" />
+	<label commandName="AssemblyInfoCommandDesc" devLabel="Assembly Info" translation="Информация о сборке" />
+	<label commandName="AssociativeMode" devLabel="Associative" translation="Ассоциативный" />
+	<label commandName="AutoFeatureSelMode" devLabel="Auto Feature Selection" translation="Автоматический выбор функции" />
+	<label commandName="AutoJoin" devLabel="Auto Join" translation="Автоматическое присоединение" />
+	<label commandName="AutoRepair" devLabel="AutoRepair" translation="Авторемонт" />
+	<label commandName="BetterDisplay" devLabel="Better Display" translation="Улучшенный дисплей" />
+	<label commandName="BetterPerformance" devLabel="Enable Better Performance" translation="Включить лучшую производительность" />
+	<label commandName="Body" devLabel="Body" translation="Тело" />
+	<label commandName="BooleanInput" devLabel="Embed Symmetry" translation="Встроить симметрию" />
+	<label commandName="Both" devLabel="Both" translation="Оба" />
+	<label commandName="Box" devLabel="Wireframe Box" translation="Каркасная параллелепипед" />
+	<label commandName="BoxDisplayInput" devLabel="Box Display" translation="Коробочный дисплей" />
+	<label commandName="BridgeCurveRotation" devLabel="Curve Rotation" translation="Вращение кривой" />
+	<label commandName="BridgeErrBridgeFailed" devLabel="Bridge failed" translation="Мост провалился" />
+	<label commandName="BridgeErrNumSegments" devLabel="Number of segments should be greater than twists" translation="Количество сегментов должно быть больше количества витков." />
+	<label commandName="BridgeErrSameTSpline" devLabel="Please select faces or boundary edges from same body" translation="Пожалуйста, выберите грани или граничные кромки одного и того же тела." />
+	<label commandName="BridgeFlipDirectionInput1" devLabel="Flip Side 1" translation="Обратная сторона 1" />
+	<label commandName="BridgeFlipDirectionInput2" devLabel="Flip Side 2" translation="Обратная сторона 2" />
+	<label commandName="BridgeFollowCurve" devLabel="Follow Curve" translation="Следуйте кривой" />
+	<label commandName="BridgeGuideCurve" devLabel="Select bridge guide curve" translation="Выберите направляющую кривую моста" />
+	<label commandName="BridgeInputOrientVertex" devLabel="OrientVertex" translation="ОриентВертекс" />
+	<label commandName="BridgeSegmentsInput" devLabel="Faces" translation="Грани" />
+	<label commandName="BridgeShowPreview" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="BridgeSideE1" devLabel="Select side one boundary edges" translation="Выберите граничные рёбра первой стороны" />
+	<label commandName="BridgeSideE2" devLabel="Select side two boundary edges" translation="Выберите граничные рёбра второй стороны" />
+	<label commandName="BridgeSideEF1" devLabel="Select side one faces or boundary edges" translation="Выберите грани первой стороны или граничные кромки" />
+	<label commandName="BridgeSideEF2" devLabel="Select side two faces or boundary edges" translation="Выберите две грани или граничные кромки стороны." />
+	<label commandName="BridgeSideF1" devLabel="Select side one faces" translation="Выберите сторону первой грани" />
+	<label commandName="BridgeSideF2" devLabel="Select side two faces" translation="Выберите сторону две грани" />
+	<label commandName="BridgeSideOne" devLabel="Side 1" translation="Сторона 1" />
+	<label commandName="BridgeSideTwo" devLabel="Side 2" translation="Сторона 2" />
+	<label commandName="BridgeSideVE1" devLabel="Select side one boundary edges or direction vertex" translation="Выберите граничные рёбра первой стороны или вершину направления." />
+	<label commandName="BridgeSideVE2" devLabel="Select side two boundary edges or direction vertex" translation="Выберите граничные кромки двух сторон или вершину направления." />
+	<label commandName="BridgeSideVEF1" devLabel="Select side one faces or boundary edges or direction vertex" translation="Выберите грани первой стороны, граничные кромки или вершину направления." />
+	<label commandName="BridgeSideVEF2" devLabel="Select side two faces or boundary edges or direction vertex" translation="Выберите грани двух сторон, граничные кромки или вершину направления." />
+	<label commandName="BridgeSideVF1" devLabel="Select side one faces or direction vertex" translation="Выберите сторону первой грани или вершину направления" />
+	<label commandName="BridgeSideVF2" devLabel="Select side two faces or direction vertex" translation="Выберите две стороны или вершину направления." />
+	<label commandName="BridgeTwistsInput" devLabel="Twists" translation="Повороты" />
+	<label commandName="CancelOrUnfreezeBrokenFreeze" devLabel="To apply this change, the affected regions need to be unfrozen. Do you wish to continue?" translation="Чтобы применить это изменение, затронутые регионы необходимо разморозить. Хотите продолжить?" />
+	<label commandName="Circular Symmetry Warning" devLabel="%1% is a large number of circular instances that could impact performance.  You can proceed or modify the number of instances." translation="%1% — это большое количество циклических экземпляров, которые могут повлиять на производительность.  Вы можете продолжить или изменить количество экземпляров." />
+	<label commandName="CircularAxis" devLabel="Axis" translation="Ось" />
+	<label commandName="CircularGrid" devLabel="Circular Grid" translation="Круговая сетка" />
+	<label commandName="CircularSymmetryPossibleLoop" devLabel="Possible symmetries" translation="Возможные симметрии" />
+	<label commandName="ClearSymmetrySeperateBody" devLabel="Separate Bodies" translation="Отдельные тела" />
+	<label commandName="Continuity" devLabel="Continuity" translation="Непрерывность" />
+	<label commandName="ContinuityCurvature" devLabel="Curvature (G2)" translation="Кривизна (G2)" />
+	<label commandName="ContinuityPositional" devLabel="Connected (G0)" translation="Подключено (G0)" />
+	<label commandName="ContinuityTangential" devLabel="Tangent (G1)" translation="Касательная (G1)" />
+	<label commandName="ControlFrameDisplayInput" devLabel="Control Frame Display" translation="Отображение каркаса управления" />
+	<label commandName="ControlFrameEntity" devLabel="ControlFrameEntity" translation="ControlFrameEntity" />
+	<label commandName="ControlFrameEntitySelection2" devLabel="T-Spline Face, Edge or Surface" translation="Т-образный сплайн: грань, кромка или поверхность" />
+	<label commandName="ControlFrameEntitySelection3" devLabel="T-Spline Vertices or Edges" translation="Вершины или ребра Т-сплайна" />
+	<label commandName="ControlFrameEntitySelection4" devLabel="T-Spline Vertices or Edges" translation="Вершины или ребра Т-сплайна" />
+	<label commandName="ControlFrameEntitySelection5" devLabel="T-Spline Edges" translation="Т-образные рёбра" />
+	<label commandName="CoordinateSpace" devLabel="Coordinate Space" translation="Координатное пространство" />
+	<label commandName="Crease edges/vertices" devLabel="Select edges or vertices" translation="Выбрать ребра или вершины" />
+	<label commandName="CreateFaceChainNoPossible" devLabel="Chain creation failed, select edge to start new chain" translation="Не удалось создать цепочку. Выберите ребро, чтобы начать новую цепочку." />
+	<label commandName="CrvSensitive" devLabel="Curvature" translation="Кривизна" />
+	<label commandName="CurvatureMode" devLabel="Curvature" translation="Кривизна" />
+	<label commandName="CurveFit" devLabel="Curve Fit" translation="Подгонка кривой" />
+	<label commandName="CurveInterfaceExport" devLabel="Curve Interface Export" translation="Экспорт интерфейса кривой" />
+	<label commandName="CurveSplit" devLabel="Display Curve Splits" translation="Отображение разделения кривой" />
+	<label commandName="CurveToleranceValueInput" devLabel="Curve Tolerance" translation="Допуск кривой" />
+	<label commandName="DeformJoint" devLabel="Deform" translation="Деформировать" />
+	<label commandName="Degree" devLabel="Degree" translation="Степень" />
+	<label commandName="DeleteGlobalHandle" devLabel="Global sections may not be deleted" translation="Глобальные разделы нельзя удалить" />
+	<label commandName="DeleteKeyPressed" devLabel="Delete Key" translation="Удалить ключ" />
+	<label commandName="DeviationToggle" devLabel="Deviation" translation="Отклонение" />
+	<label commandName="Diameter1Faces" devLabel="Diameter 1 Faces" translation="Диаметр 1 Грани" />
+	<label commandName="DiameterFaces" devLabel="Diameter Faces" translation="Диаметр грани" />
+	<label commandName="DirectionType" devLabel="Direction" translation="Направление" />
+	<label commandName="DirectionTypeTowards" devLabel="Towards" translation="Навстречу" />
+	<label commandName="DisplayMode" devLabel="Display Mode" translation="Режим отображения" />
+	<label commandName="DisplayType" devLabel="Display" translation="Дисплей" />
+	<label commandName="Distribution" devLabel="Distribution" translation="Распространение" />
+	<label commandName="DragPreviewToShiftPosition" devLabel="Move manipulator or enter parameter value" translation="Переместите манипулятор или введите значение параметра" />
+	<label commandName="DrivingCurveCVSelection" devLabel="Curve Control Points" translation="Контрольные точки кривой" />
+	<label commandName="EFillHoleMode" devLabel="Fill Hole Mode" translation="Режим заполнения отверстия" />
+	<label commandName="ELayoutDisplayErrorStarInput" devLabel="Error Star" translation="Ошибка Звезда" />
+	<label commandName="ELayoutDisplayLPointsInput" devLabel="L Points" translation="L очков" />
+	<label commandName="ELayoutDisplayNGonsInput" devLabel="NGons" translation="НГоны" />
+	<label commandName="ELayoutDisplayNakedEdgesInput" devLabel="Free Edges" translation="Свободные рёбра" />
+	<label commandName="ELayoutDisplaySeaShellsInput" devLabel="Error T Points" translation="Ошибка Т-баллов" />
+	<label commandName="ELayoutDisplayStarPointsInput" devLabel="Star Points" translation="Звездные очки" />
+	<label commandName="ELayoutDisplayTPointsInput" devLabel="T Points" translation="Т-очки" />
+	<label commandName="Edge" devLabel="Edge" translation="Ребро" />
+	<label commandName="EdgeGroupOneNotConnected" devLabel="Edge Group One is not connected." translation="Edge Group One не подключена." />
+	<label commandName="EdgeGroupTwoNotConnected" devLabel="Edge Group Two is not connected." translation="Edge Group Two не подключена." />
+	<label commandName="EdgeSelection" devLabel="EdgeSelection" translation="EdgeSelection" />
+	<label commandName="EdgeSelectionForBevel" devLabel="T-Spline Edges" translation="Т-образные рёбра" />
+	<label commandName="EdgeSelectionForInsertion" devLabel="T-Spline Edge" translation="Т-образный ребро" />
+	<label commandName="EditFormSelectionA" devLabel="Select vertex, edge or face. Alt Key to extrude" translation="Выберите вершину, ребро или грань. Клавиша Alt для выдавливания" />
+	<label commandName="EditFormSelectionE" devLabel="Select edges. Alt Key to extrude" translation="Выберите рёбра. Клавиша Alt для выдавливания" />
+	<label commandName="EditFormSelectionF" devLabel="Select faces. Alt Key to extrude" translation="Выберите грани. Клавиша Alt для выдавливания" />
+	<label commandName="EditFormSelectionS" devLabel="Select T-Spline" translation="Выберите Т-сплайн" />
+	<label commandName="EditFormSelectionV" devLabel="Select vertices or tangency handles" translation="Выберите вершины или маркеры касания" />
+	<label commandName="EnableBetterDisplay" devLabel="Enable Better Display" translation="Включить лучшее отображение" />
+	<label commandName="EntitySelection" devLabel="Profile" translation="Профиль" />
+	<label commandName="ErrorlabelGroup" devLabel="Error Labels" translation="Метки ошибок" />
+	<label commandName="Exact Mode" devLabel="Select point on edge" translation="Выберите точку на ребре" />
+	<label commandName="ExtrudeBackSegmentsInput" devLabel="Back Faces" translation="Задние грани" />
+	<label commandName="ExtrudeFailed" devLabel="Curve Extraction failed" translation="Не удалось извлечь кривую" />
+	<label commandName="ExtrudeFrontSegmentsInput" devLabel="Front Faces" translation="Передние грани" />
+	<label commandName="ExtrudeLengthSegmentsInput" devLabel="Length Faces" translation="Длина грани" />
+	<label commandName="ExtrudeSelection" devLabel="Select sketch profiles or planar faces to extrude" translation="Выберите профили эскиза или плоские грани для выдавливания." />
+	<label commandName="ExtrudeSubD" devLabel="Extrude" translation="Выдавливание" />
+	<label commandName="ExtrudeTaperAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="ExtrudeWidthSegmentsInput" devLabel="Width Faces" translation="Ширина грани" />
+	<label commandName="Face" devLabel="Face" translation="Грань" />
+	<label commandName="Face/Edge" devLabel="Face/Edge" translation="Грань/ребро" />
+	<label commandName="FaceEdgeVertSelectionForSmooth" devLabel="Faces" translation="Грани" />
+	<label commandName="FaceSelection" devLabel="Select Face" translation="Выберите грань" />
+	<label commandName="FaceSelectionForSubSet" devLabel="T-Spline Faces" translation="Т-образные грани" />
+	<label commandName="FalloffValue" devLabel="Falloff Distance" translation="Расстояние спада" />
+	<label commandName="FasterBetterPerformance" devLabel="Switching to faster performance mode.  Editing will be faster.  Display and analysis may be compromised." translation="Переключение в более быстрый режим производительности.  Редактирование будет быстрее.  Отображение и анализ могут быть нарушены." />
+	<label commandName="FasterModeling" devLabel="Faster Modeling" translation="Более быстрое моделирование" />
+	<label commandName="FeatSelInput" devLabel="Feature Selection" translation="Выбор функции" />
+	<label commandName="FewerLabel" devLabel="Fewer" translation="Меньше" />
+	<label commandName="FillHoleCollapse" devLabel="Collapse" translation="Свернуть" />
+	<label commandName="FillHoleNGON" devLabel="Fill Star" translation="Заполните звезду" />
+	<label commandName="FillHoleTessellation" devLabel="Reduced Star" translation="Уменьшенная звезда" />
+	<label commandName="FilterType" devLabel="Selection Filter" translation="Фильтр выбора" />
+	<label commandName="FitDirection" devLabel="Fit" translation="Вписать" />
+	<label commandName="FlattenSelectPlane" devLabel="Select a work plane or planar B-rep face" translation="Выберите рабочую плоскость или плоскую грань B-образа." />
+	<label commandName="FlattenSelectVertices" devLabel="Select vertices and/or tangency handles to flatten" translation="Выберите вершины и/или маркеры касания для выравнивания." />
+	<label commandName="FlattenType" devLabel="Flatten Type" translation="Сплющенный тип" />
+	<label commandName="FlipFollowCurve" devLabel="Flip Curve" translation="Перевернуть кривую" />
+	<label commandName="ForgeSelectAxisSymmetry" devLabel="Select axis or edge" translation="Выберите ось или ребро" />
+	<label commandName="ForgeSelectAxisThicken" devLabel="Select axis or edge" translation="Выберите ось или ребро" />
+	<label commandName="ForgeSelectChainEdge" devLabel="Select Edge" translation="Выберите ребро" />
+	<label commandName="ForgeSelectCorner" devLabel="Specify next corner or Select first point to complete" translation="Укажите следующий угол или выберите первую точку для завершения" />
+	<label commandName="ForgeSelectEdgeFillHole" devLabel="Select boundary edges" translation="Выберите граничные рёбра" />
+	<label commandName="ForgeSelectFaceSymmetry" devLabel="Select face for symmetry." translation="Выберите грань для симметрии." />
+	<label commandName="ForgeSelectFirstCorner" devLabel="Specify first corner" translation="Укажите первый угол" />
+	<label commandName="ForgeSelectFirstEdgeSymmetry" devLabel="Select edge on master side" translation="Выберите кромку на главной стороне" />
+	<label commandName="ForgeSelectFirstFaceSymmetry" devLabel="Select face on master side" translation="Выберите грань на главной стороне" />
+	<label commandName="ForgeSelectFirstPoint" devLabel="Specify first corner" translation="Укажите первый угол" />
+	<label commandName="ForgeSelectFirstRetopoCorner" devLabel="Specify first corner" translation="Укажите первый угол" />
+	<label commandName="ForgeSelectFirstVertexSymmetry" devLabel="Select vertex on master side" translation="Выберите вершину на главной стороне" />
+	<label commandName="ForgeSelectFourthCorner" devLabel="Specify fourth corner" translation="Укажите четвертый угол" />
+	<label commandName="ForgeSelectFourthRetopoCorner" devLabel="Specify fourth corner" translation="Укажите четвертый угол" />
+	<label commandName="ForgeSelectInterpolateSurface" devLabel="Select body" translation="Выберите тело" />
+	<label commandName="ForgeSelectPlaneSymmetry" devLabel="Select a plane or planar face" translation="Выберите плоскость или плоскую грань" />
+	<label commandName="ForgeSelectPullFaces" devLabel="Select target" translation="Выберите цель" />
+	<label commandName="ForgeSelectRetoPoint" devLabel="Specify first corner" translation="Укажите первый угол" />
+	<label commandName="ForgeSelectRetopoCorner" devLabel="Specify next corner or Select first point to complete" translation="Укажите следующий угол или выберите первую точку для завершения" />
+	<label commandName="ForgeSelectSecondCorner" devLabel="Specify second corner" translation="Укажите второй угол" />
+	<label commandName="ForgeSelectSecondEdgeSymmetry" devLabel="Select edge on mirror side" translation="Выберите ребро на зеркальной стороне" />
+	<label commandName="ForgeSelectSecondFaceSymmetry" devLabel="Select face on mirror side" translation="Выберите грань на зеркальной стороне" />
+	<label commandName="ForgeSelectSecondPoint" devLabel="Specify size of rectangle" translation="Укажите размер прямоугольника" />
+	<label commandName="ForgeSelectSecondRetopoCorner" devLabel="Specify second corner" translation="Укажите второй угол" />
+	<label commandName="ForgeSelectSecondVertexSymmetry" devLabel="Select vertex on mirror side" translation="Выберите вершину на зеркальной стороне" />
+	<label commandName="ForgeSelectSizeOfRectangle" devLabel="Specify size of rectangle" translation="Укажите размер прямоугольника" />
+	<label commandName="ForgeSelectSketchPlane" devLabel="" translation="" />
+	<label commandName="ForgeSelectSketchPlaneClear" devLabel="" translation="" />
+	<label commandName="ForgeSelectSketchPlaneFirst" devLabel="Select plane or Snap first point" translation="Выберите плоскость или привяжите первую точку" />
+	<label commandName="ForgeSelectSketchPlaneFourth" devLabel="Select plane or Snap fourth point" translation="Выберите плоскость или привяжите четвертую точку." />
+	<label commandName="ForgeSelectSketchPlaneNoValue" devLabel="" translation="" />
+	<label commandName="ForgeSelectSketchPlaneSecond" devLabel="Select plane or Snap second point" translation="Выберите плоскость или привяжите вторую точку." />
+	<label commandName="ForgeSelectSketchPlaneThird" devLabel="Select plane or Snap third point" translation="Выберите плоскость или привяжите третью точку." />
+	<label commandName="ForgeSelectSurfaceForThicken" devLabel="Select body" translation="Выберите тело" />
+	<label commandName="ForgeSelectSurfaceSymmetry" devLabel="Select T-Spline body" translation="Выберите тело Т-образного сплайна" />
+	<label commandName="ForgeSelectThirdCorner" devLabel="Specify third corner" translation="Укажите третий угол" />
+	<label commandName="ForgeSelectThirdRetopoCorner" devLabel="Specify third corner" translation="Укажите третий угол" />
+	<label commandName="ForgeSelectVertices" devLabel="Select vertices" translation="Выберите вершины" />
+	<label commandName="ForgeSpecifyCenterPoint" devLabel="Specify center point" translation="Укажите центральную точку" />
+	<label commandName="ForgeSpecifyFirstCorner" devLabel="Specify first corner" translation="Укажите первый угол" />
+	<label commandName="ForgeSpecifyRadiusOfCircle" devLabel="Specify Diameter of Cylinder" translation="Укажите диаметр цилиндра" />
+	<label commandName="ForgeSpecifyRadiusOfTorus" devLabel="Specify diameter of torus" translation="Укажите диаметр тора" />
+	<label commandName="ForgeSpecifySizeOfRectangle" devLabel="Specify size of rectangle" translation="Укажите размер прямоугольника" />
+	<label commandName="ForgeTSplineUpgradeSurfaceVersionCmd" devLabel="Select T-Spline bodies" translation="Выберите тела Т-образного сплайна" />
+	<label commandName="FrameTransformInput" devLabel="coordinate" translation="координировать" />
+	<label commandName="FreezeInput" devLabel="T-Spline Faces/Edges" translation="Т-образные грани/кромки" />
+	<label commandName="FrozenSurfChangedNonPreview" devLabel="The last operation unfroze a frozen region to make the requested shape change. Undo this operation to revert the shape change and restore the frozen region" translation="Последняя операция разморозила замороженную область, чтобы внести запрошенное изменение формы. Отмените эту операцию, чтобы отменить изменение формы и восстановить замороженную область." />
+	<label commandName="FrozenSurfChangedPreview" devLabel="This operation will need to unfreeze a frozen region to make the requested shape change." translation="Эта операция должна будет разморозить замороженную область, чтобы изменить запрошенную форму." />
+	<label commandName="Full" devLabel="Full" translation="Полный" />
+	<label commandName="FusionSelectAxis" devLabel="Select sketch curve, edge or axis" translation="Выберите кривую эскиза, ребро или ось" />
+	<label commandName="FusionSelectPathPipe" devLabel="Select sketch curves or edges" translation="Выбор кривых или кромок эскиза" />
+	<label commandName="FusionSelectPathSweep" devLabel="Select sketch curves or edges" translation="Выбор кривых или кромок эскиза" />
+	<label commandName="FusionSelectProfileCurveSweep" devLabel="Select sketch profiles or planar faces to sweep" translation="Выберите профили эскиза или плоские грани для сдвига." />
+	<label commandName="FusionSelectSketchPlane" devLabel="Select a plane or planar face" translation="Выберите плоскость или плоскую грань" />
+	<label commandName="GeometrylabelGroup" devLabel="Geometry Labels" translation="Метки геометрии" />
+	<label commandName="GlobalSetting" devLabel="Global Settings" translation="Глобальные настройки" />
+	<label commandName="GrowShrinkInput" devLabel="Grow/Shrink" translation="Рост/Уменьшение" />
+	<label commandName="HeightFaces" devLabel="Height Faces" translation="Высота грани" />
+	<label commandName="HeightSymmetry" devLabel="Height Symmetry" translation="Симметрия высоты" />
+	<label commandName="High Face Count Warning" devLabel="%1% is a large number of faces that could impact performance.  You can proceed or modify the number of faces." translation="%1% — это большое количество граней, которые могут повлиять на производительность.  Вы можете продолжить или изменить количество граней." />
+	<label commandName="HoldShiftSelectDrivingCurveCVs" devLabel="Hold Shift to select multiple control points or edit driving curve" translation="Удерживайте Shift, чтобы выбрать несколько контрольных точек или отредактировать кривую движения." />
+	<label commandName="InputType" devLabel="Input Type" translation="Тип входа" />
+	<label commandName="InputTypeFace" devLabel="Face" translation="Торцевание" />
+	<label commandName="InputTypeFaceEdgeVertices" devLabel="Face Edge Vertices" translation="Вершины ребер грани" />
+	<label commandName="Insert T-Spline" devLabel="Insert" translation="Вставка" />
+	<label commandName="InsertEdgeMode" devLabel="Insertion Mode" translation="Режим вставки" />
+	<label commandName="InsertEdgeModeExact" devLabel="Exact" translation="Точный" />
+	<label commandName="InsertEdgeModeSimple" devLabel="Simple" translation="Простой" />
+	<label commandName="InsertEdgeSide" devLabel="Insertion Side" translation="Сторона вставки" />
+	<label commandName="InsertPointCommandInput" devLabel="Insertion Point" translation="Точка вставки" />
+	<label commandName="InsertPointMode" devLabel="Insertion Mode" translation="Режим вставки" />
+	<label commandName="InsertPointModeExact" devLabel="Exact" translation="Точный" />
+	<label commandName="InsertPointModeSimple" devLabel="Simple" translation="Простой" />
+	<label commandName="InsertPointOnPathCommand" devLabel="Insert Section" translation="Вставить раздел" />
+	<label commandName="InvertInput" devLabel="Invert  Selection" translation="Инвертировать выделение" />
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="IsolateSymmetry3" devLabel="Select faces, edges or vertices" translation="Выберите грани, ребра или вершины" />
+	<label commandName="JointInput" devLabel="Handle" translation="Ручка" />
+	<label commandName="JointType" devLabel="End Type" translation="Тип окончания" />
+	<label commandName="LengthSymmetry" devLabel="Length Symmetry" translation="Симметрия длины" />
+	<label commandName="Line" devLabel="Line" translation="Отрезок" />
+	<label commandName="LoopGrowInput" devLabel="Loop Grow Selection" translation="Циклическое увеличение выбора" />
+	<label commandName="LoopGrowShrinkInput" devLabel="Loop Grow/Shrink" translation="Цикл увеличения/сжатия" />
+	<label commandName="LoopInput" devLabel="Loop  Selection" translation="Выбор петли" />
+	<label commandName="LoopShrinkInput" devLabel="Loop Shrink Selection" translation="Выбор сокращения цикла" />
+	<label commandName="MaintainCreaseEdgesOption" devLabel="Keep Creases" translation="Сохраняйте складки" />
+	<label commandName="Make Uniform" devLabel="Make Uniform" translation="Сделать равномерной" />
+	<label commandName="MatchToleranceValue" devLabel="Edge Tolerance" translation="Допуск рёбра" />
+	<label commandName="MaxErrorDeviationKey" devLabel="MaxErrorDeviation" translation="Максимальное отклонение ошибки" />
+	<label commandName="MaxErrorDeviationString" devLabel="Max Deviation: " translation="Максимальное отклонение:" />
+	<label commandName="MergeEdgeSelection1" devLabel="Select side one boundary edges" translation="Выберите граничные рёбра первой стороны" />
+	<label commandName="MergeEdgeSelection2" devLabel="Select side two boundary edges" translation="Выберите граничные рёбра второй стороны" />
+	<label commandName="MergeEdgeSideOne" devLabel="Edge Group One" translation="Рёберая группа первая" />
+	<label commandName="MergeEdgeSideTwo" devLabel="Edge Group Two" translation="Рёберая группа вторая" />
+	<label commandName="MoreLabel" devLabel="More" translation="Более" />
+	<label commandName="NGons" devLabel="Number of Sides" translation="Количество сторон" />
+	<label commandName="NewBodyInNewCompType" devLabel="New Component" translation="Новый компонент" />
+	<label commandName="NewBodyType" devLabel="New Body" translation="Новое тело" />
+	<label commandName="NextUInput1" devLabel="NextU  Selection" translation="Следующий выбор U" />
+	<label commandName="NextUInput2" devLabel="Next U Selection" translation="Следующий выбор U" />
+	<label commandName="NextUInput3" devLabel="NextU  Selection" translation="Следующий выбор U" />
+	<label commandName="NextUInput4" devLabel="Next U Selection" translation="Следующий выбор U" />
+	<label commandName="NextVInput1" devLabel="NextV  Selection" translation="Следующий V Выбор" />
+	<label commandName="NextVInput2" devLabel="Next V Selection" translation="Следующий V выбор" />
+	<label commandName="NextVInput3" devLabel="NextV  Selection" translation="Следующий V Выбор" />
+	<label commandName="NextVInput4" devLabel="Next V Selection" translation="Следующий V выбор" />
+	<label commandName="No Edge" devLabel="No Edge" translation="Нет рёбра" />
+	<label commandName="NoComponentsExist1" devLabel="This operation affects one or more frozen regions." translation="Эта операция затрагивает один или несколько замороженных регионов." />
+	<label commandName="NumericalInputsGroup" devLabel="Numerical Inputs" translation="Числовые входы" />
+	<label commandName="OneSide" devLabel="One Side" translation="В одну сторону" />
+	<label commandName="OpenType" devLabel="Open" translation="Открыть" />
+	<label commandName="Operation" devLabel="Operation" translation="Операция" />
+	<label commandName="ParametricMode" devLabel="Parametric" translation="Параметрический" />
+	<label commandName="Performance" devLabel="Performance" translation="Производительность" />
+	<label commandName="PipeJoints" devLabel="End Types" translation="Типы концов" />
+	<label commandName="PipePathInput" devLabel="Path" translation="Путь" />
+	<label commandName="PipeSections" devLabel="Sections" translation="Разделы" />
+	<label commandName="PipeSegments" devLabel="Segments" translation="Сегменты" />
+	<label commandName="PlanarCurve" devLabel="Planar Curve" translation="Плоская кривая" />
+	<label commandName="Plane" devLabel="Plane" translation="Плоскость" />
+	<label commandName="PlaneSelection" devLabel="Mirror Plane" translation="Зеркальная плоскость" />
+	<label commandName="PossibleSymmetry" devLabel="%1% sided symmetry [%2%]" translation="%1% двусторонняя симметрия [ %2% ]" />
+	<label commandName="PossibleSymmetry1" devLabel="%1% sided symmetry" translation="%1% двусторонняя симметрия" />
+	<label commandName="PossibleSymmetryKey" devLabel="%1%%2%" translation="%1%%2%" />
+	<label commandName="PossibleSymmetryKey1" devLabel="%1%" translation="%1%" />
+	<label commandName="PrevUInput1" devLabel="PrevU  Selection" translation="Предыдущий выбор" />
+	<label commandName="PrevUInput2" devLabel="Prev U Selection" translation="Предыдущий U Выбор" />
+	<label commandName="PrevUInput3" devLabel="PrevU  Selection" translation="Предыдущий выбор" />
+	<label commandName="PrevUInput4" devLabel="Prev U Selection" translation="Предыдущий U Выбор" />
+	<label commandName="PrevVInput1" devLabel="PrevV  Selection" translation="Предыдущий выбор" />
+	<label commandName="PrevVInput2" devLabel="Prev V Selection" translation="Предыдущий V Выбор" />
+	<label commandName="PrevVInput3" devLabel="PrevV  Selection" translation="Предыдущий выбор" />
+	<label commandName="PrevVInput4" devLabel="Prev V Selection" translation="Предыдущий V Выбор" />
+	<label commandName="ProfileChainSelection" devLabel="Chain Selection" translation="Выбор цепочки" />
+	<label commandName="ProfileChainSelectionOption" devLabel="Chain Selection" translation="Выбор цепочки" />
+	<label commandName="ProfileChainSelectionOption2" devLabel="Chain Selection" translation="Выбор цепочки" />
+	<label commandName="PullType" devLabel="Pull Type" translation="Тип тяги" />
+	<label commandName="RangeInput" devLabel="Range  Selection" translation="Выбор диапазона" />
+	<label commandName="RangeSelection" devLabel="Range Selection" translation="Выбор диапазона" />
+	<label commandName="ReapirBodySelectBody" devLabel="Select body" translation="Выберите тело" />
+	<label commandName="ReapirBodySelectBodyVertex" devLabel="Select body or vertex" translation="Выберите тело или вершину" />
+	<label commandName="RectType" devLabel="Rectangle" translation="Прямоугольник" />
+	<label commandName="RectType2Point" devLabel="2-Point" translation="2-точечный" />
+	<label commandName="RectTypeCenter" devLabel="Center" translation="Центр" />
+	<label commandName="Relative" devLabel="Relative Offset" translation="Относительное смещение" />
+	<label commandName="RemoveInput" devLabel="Shrink  Selection" translation="Сжать выделение" />
+	<label commandName="RemoveSection" devLabel="Remove Section" translation="Удалить раздел" />
+	<label commandName="RemoveTPointsMode" devLabel="Convert T-Points" translation="Конвертировать Т-поинты" />
+	<label commandName="ResetJoint" devLabel="Reset End Type" translation="Сбросить тип окончания" />
+	<label commandName="ResetSection" devLabel="Reset Section" translation="Сбросить раздел" />
+	<label commandName="ResetSegment" devLabel="Reset Segment" translation="Сбросить сегмент" />
+	<label commandName="RetopoOptionGroup" devLabel="Object Snap" translation="Объектная привязка" />
+	<label commandName="RetopoOptionInput" devLabel="Object Snap" translation="Объектная привязка" />
+	<label commandName="RetopoPointInput" devLabel="Retopo Point" translation="Ретопо Точка" />
+	<label commandName="RevolveAgainstAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="RevolveAlongAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="RevolveAxisInput" devLabel="Axis" translation="Ось" />
+	<label commandName="RevolveFailed" devLabel="Curve Extraction failed" translation="Не удалось извлечь кривую" />
+	<label commandName="RevolveProfileInput" devLabel="Profile" translation="Профиль" />
+	<label commandName="RevolveSelection" devLabel="Select sketch profiles, planar faces or T-Spline edges to revolve" translation="Выберите профили эскиза, плоские грани или кромки Т-образного сплайна для вращения." />
+	<label commandName="RingGrowInput" devLabel="Ring Grow Selection" translation="Выбор кольца для выращивания" />
+	<label commandName="RingGrowShrinkInput" devLabel="Ring Grow/Shrink" translation="Увеличение/уменьшение кольца" />
+	<label commandName="RingInput" devLabel="Ring  Selection" translation="Выбор кольца" />
+	<label commandName="RingShrinkInput" devLabel="Ring Shrink Selection" translation="Выбор усадки кольца" />
+	<label commandName="RotateXAngle" devLabel="X Angle" translation="X-угол" />
+	<label commandName="RotateYAngle" devLabel="Y Angle" translation="Угол Y" />
+	<label commandName="RotateZAngle" devLabel="Z Angle" translation="Z-угол" />
+	<label commandName="S" devLabel="S" translation="С" />
+	<label commandName="SamplePointMapping" devLabel="Sample Point Mapping" translation="Пример картирования точек" />
+	<label commandName="SamplingType" devLabel="Spacing" translation="Расстояние" />
+	<label commandName="SectionAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="SectionDefaultDiameter" devLabel="Global Diameter" translation="Глобальный диаметр" />
+	<label commandName="SectionDiameter" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="SectionInput" devLabel="Section" translation="Раздел" />
+	<label commandName="SectionPosition" devLabel="Position" translation="Позиция" />
+	<label commandName="SegmentAspectRatioInput" devLabel="Density" translation="Плотность" />
+	<label commandName="SegmentCountInput" devLabel="Segments" translation="Сегменты" />
+	<label commandName="SegmentInput" devLabel="Segment" translation="Сегмент" />
+	<label commandName="SelOptionGroup" devLabel="Selection Options" translation="Параметры выбора" />
+	<label commandName="SelectBevelEdges" devLabel="Select edges between non-parallel faces" translation="Выбор ребер между непараллельными гранями" />
+	<label commandName="SelectDirection" devLabel="Select Plane" translation="Выберите самолет" />
+	<label commandName="SelectDirectionAxis" devLabel="Axis" translation="Ось" />
+	<label commandName="SelectDirectionNormal" devLabel="Normal" translation="Нормальный" />
+	<label commandName="SelectDrivingCurveCVs" devLabel="Select control points" translation="Выберите контрольные точки" />
+	<label commandName="SelectEdge" devLabel="Select Edge" translation="Выберите ребро" />
+	<label commandName="SelectEdgeToInsert" devLabel="Select edges" translation="Выбрать рёбра" />
+	<label commandName="SelectEdges" devLabel="Select edges" translation="Выбрать рёбра" />
+	<label commandName="SelectFacesEraseFill" devLabel="Select faces to erase and fill" translation="Выберите грани для стирания и заливки" />
+	<label commandName="SelectInsertEdge" devLabel="Select edges" translation="Выбрать рёбра" />
+	<label commandName="SelectLine" devLabel="Select Line" translation="Выбрать линию" />
+	<label commandName="SelectMoreBevelEdges" devLabel="Select more edges to bevel or modify bevel settings" translation="Выберите больше кромок для скоса или измените настройки скоса." />
+	<label commandName="SelectParallelDirection" devLabel="Select Parallel Plane" translation="Выберите параллельную плоскость" />
+	<label commandName="SelectParallelLine" devLabel="Select Parallel Line" translation="Выберите параллельную линию" />
+	<label commandName="SelectPlaneOrSnapNextPointOrSnapFirstPointToComplete" devLabel="Select Plane or Snap next point or Snap first point to complete" translation="Для завершения выберите «Плоскость», «Привязать следующую точку» или «Привязать первую точку»." />
+	<label commandName="SelectPointOnCurveToInsertSection" devLabel="Insert Section " translation="Вставить раздел" />
+	<label commandName="SelectPointOnEdgeOrVertexToInsert" devLabel="Select vertex or edge" translation="Выберите вершину или ребро" />
+	<label commandName="SelectSecondVertexWeld" devLabel="Select vertices" translation="Выберите вершины" />
+	<label commandName="SelectSurfaceClearSymmetry" devLabel="Select T-Spline body" translation="Выберите тело Т-образного сплайна" />
+	<label commandName="SelectTwoPoints" devLabel="Select Two Points" translation="Выберите две точки" />
+	<label commandName="SelectTwoVertexToWeld" devLabel="Select vertices" translation="Выберите вершины" />
+	<label commandName="SelectionForIsolateSymmetry" devLabel="Isolate Symmetry" translation="Изолировать симметрию" />
+	<label commandName="SelectionForSymmetry" devLabel="Symmetry" translation="Симметрия" />
+	<label commandName="SelectionReorderCommandInput" devLabel="ProfileOrder" translation="ПрофильЗаказ" />
+	<label commandName="SelectionSpaceMode" devLabel="Selection Space" translation="Пространство выбора" />
+	<label commandName="ShadedBox" devLabel="Box" translation="Параллелепипед" />
+	<label commandName="ShadedSmooth" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="Sharp" devLabel="Sharp" translation="Острый" />
+	<label commandName="Simple Mode" devLabel="Select vertex or edge" translation="Выберите вершину или ребро" />
+	<label commandName="Single" devLabel="Single" translation="Одинокий" />
+	<label commandName="SketchFirstPointInput" devLabel="Sketch first point" translation="Нарисуйте первую точку" />
+	<label commandName="SketchSecondPointInput" devLabel="Sketch second point" translation="Нарисуйте вторую точку" />
+	<label commandName="SmoothDisplayInput" devLabel="Smooth Display" translation="Сглаженное отображение" />
+	<label commandName="SmoothModeBrush" devLabel="Brush" translation="Щетка" />
+	<label commandName="SmoothModeSelection" devLabel="Selection" translation="Выбор" />
+	<label commandName="SnapDirection" devLabel="Snap direction" translation="Направление привязки" />
+	<label commandName="Soft" devLabel="Soft" translation="Мягкий" />
+	<label commandName="SoftBulgeFalloff" devLabel="Bulge" translation="Выпуклость" />
+	<label commandName="SoftLinearFalloff" devLabel="Linear" translation="Линейный" />
+	<label commandName="SoftSelDistance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="SoftSelExtent" devLabel="Extent" translation="Граница" />
+	<label commandName="SoftSelFaceCount" devLabel="Face Count" translation="Количество лиц" />
+	<label commandName="SoftSelOptionGroup" devLabel="Soft Modification" translation="Мягкая модификация" />
+	<label commandName="SoftSelRectFaceCount" devLabel="Rectangular Face Count" translation="Прямоугольное количество лиц" />
+	<label commandName="SoftSelTransition" devLabel="Transition" translation="Переход" />
+	<label commandName="SoftSmoothFalloff" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="SomePossibleSymmetry" devLabel="%1%%2%" translation="%1%%2%" />
+	<label commandName="SomePossibleSymmetry1" devLabel="%1%" translation="%1%" />
+	<label commandName="SourceEdges" devLabel="T-Spline Edges" translation="Т-образные рёбра" />
+	<label commandName="Spacing" devLabel="Spacing" translation="Расстояние" />
+	<label commandName="Specify" devLabel="Specify" translation="Укажите" />
+	<label commandName="SpecifyFalloff" devLabel="Falloff" translation="Спад" />
+	<label commandName="SpecifyTolerance" devLabel="Tolerance" translation="Толерантность" />
+	<label commandName="SpikeType" devLabel="Spike" translation="Шип" />
+	<label commandName="SquareType" devLabel="Square" translation="Площадь" />
+	<label commandName="StraightenSelectLine" devLabel="Select a line to straighten along" translation="Выберите линию, вдоль которой необходимо выпрямить" />
+	<label commandName="StraightenSelectParallelLine" devLabel="Select a parallel line to straighten along" translation="Выберите параллельную линию, вдоль которой необходимо выпрямить" />
+	<label commandName="StraightenSelectTwoPoints" devLabel="Select two points to define a line to straighten along" translation="Выберите две точки, чтобы определить линию для выпрямления." />
+	<label commandName="StraightenSelectVertices" devLabel="Select vertices to straighten" translation="Выберите вершины для выпрямления" />
+	<label commandName="StraightenType" devLabel="Straighten Type" translation="Тип выпрямления" />
+	<label commandName="StrutHoleSelTip" devLabel="Strut/Hole Selection" translation="Выбор стойки/отверстия" />
+	<label commandName="SubDivideFailed" devLabel="Subdivide operation can be applied only on manifold Surfaces." translation="Операцию разделения можно применять только к многообразным поверхностям." />
+	<label commandName="SubSetMode" devLabel="Insert Mode" translation="Режим вставки" />
+	<label commandName="SubSetModeExact" devLabel="Exact" translation="Точный" />
+	<label commandName="SubSetModeSimple" devLabel="Simple" translation="Простой" />
+	<label commandName="Subdivide" devLabel="Subdivide" translation="Разделить" />
+	<label commandName="SubdivideFaceSpanCountInput" devLabel="Faces" translation="Грани" />
+	<label commandName="SurfaceSelection" devLabel="Select Surface" translation="Выберите поверхность" />
+	<label commandName="SweepFullPathInput" devLabel="Full Path" translation="Полный путь" />
+	<label commandName="SweepOrientationType" devLabel="Orientation" translation="Ориентация" />
+	<label commandName="SweepPOPAgainstInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="SweepPOPAlongInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="SweepParallel" devLabel="Parallel" translation="Параллельная обработка" />
+	<label commandName="SweepPathInput" devLabel="Path" translation="Путь" />
+	<label commandName="SweepPerpendicular" devLabel="Perpendicular" translation="Перпендикулярность" />
+	<label commandName="SweepProfileInput" devLabel="Profile" translation="Профиль" />
+	<label commandName="SymSegmentInput" devLabel="Symmetric Faces" translation="Симметричные грани" />
+	<label commandName="Symmetric" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="SymmetricFaces" devLabel="Symmetric Faces" translation="Симметричные грани" />
+	<label commandName="SymmetryCircular" devLabel="Circular" translation="Круговой" />
+	<label commandName="SymmetryMirror" devLabel="Mirror" translation="Зеркало" />
+	<label commandName="SymmetryNone" devLabel="None" translation="Нет" />
+	<label commandName="SymmetryToleranceValue" devLabel="Weld Tolerance" translation="Допуск сварного шва" />
+	<label commandName="SymmetryType" devLabel="Symmetry" translation="Симметрия" />
+	<label commandName="SymmetryWeldType" devLabel="Weld" translation="Сварка" />
+	<label commandName="TSpline Environment TT" devLabel="Form" translation="Форма" />
+	<label commandName="TSplineAppendFaceCommand" devLabel="Face" translation="Торцевание" />
+	<label commandName="TSplineBetterDisplay" devLabel="Switching to T-Spline Better Display mode.  Large models could edit more slowly.  Display and analysis will be best quality." translation="Переключение в режим T-Spline Better Display.  Большие модели могут редактироваться медленнее.  Отображение и анализ будут лучшего качества." />
+	<label commandName="TSplineBevelEdge" devLabel="Bevel Edge" translation="Снять фаску с ребра" />
+	<label commandName="TSplineBody" devLabel="T-Spline Body" translation="Т-образный корпус" />
+	<label commandName="TSplineBoxHtSegErr" devLabel="Height faces should be greater than or equal to 1" translation="Высота грани должна быть больше или равна 1." />
+	<label commandName="TSplineBoxLenSegErr" devLabel="Length faces should be greater than or equal to 1" translation="Длина граней должна быть больше или равна 1." />
+	<label commandName="TSplineBoxTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplineBoxWidSegErr" devLabel="Width faces should be greater than or equal to 1" translation="Ширина граней должна быть больше или равна 1." />
+	<label commandName="TSplineBridgeSubDCmd" devLabel="Bridge" translation="Мост" />
+	<label commandName="TSplineCancelLastOperation" devLabel="Cancel" translation="Отмена" />
+	<label commandName="TSplineClearSymmetryCommand" devLabel="Clear Symmetry" translation="Четкая симметрия" />
+	<label commandName="TSplineClosedEdgeLoopWarning" devLabel="The selection formed a closed loop, which cannot be used for Edit by Curve. The last selected edge has been deselected." translation="Выбор образовал замкнутый цикл, который нельзя использовать для редактирования по кривой. Выбор последнего выбранного ребра отменен." />
+	<label commandName="TSplineCreasedEdge" devLabel="Crease" translation="Складка" />
+	<label commandName="TSplineCylCirSymErr" devLabel="To apply circular symmetry, symmetric faces should be greater than or equal to 1" translation="Чтобы применить круговую симметрию, симметричные грани должны быть больше или равны 1." />
+	<label commandName="TSplineCylDiaSegErr" devLabel="Radius faces should be greater than or equal to 3" translation="Радиус грани должен быть больше или равен 3." />
+	<label commandName="TSplineCylDiaSegSymErr" devLabel="To apply X or Y symmetry, radius faces should be greater than or equal to 4" translation="Чтобы применить симметрию X или Y, радиус граней должен быть больше или равен 4." />
+	<label commandName="TSplineCylHtSegErr" devLabel="Height faces should be greater than or equal to 1" translation="Высота грани должна быть больше или равна 1." />
+	<label commandName="TSplineCylHtSegSymErr" devLabel="To apply Z symmetry, height faces should be greater than or equal to 1" translation="Чтобы применить Z-симметрию, высота граней должна быть больше или равна 1." />
+	<label commandName="TSplineCylMirSymErr" devLabel="To apply both X and Y symmetry, radius faces should be multiples of 4" translation="Чтобы применить симметрию как по X, так и по Y, радиус граней должен быть кратен 4." />
+	<label commandName="TSplineCylTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplineCylindrifyCmd" devLabel="Cylindrify" translation="Цилиндрифицировать" />
+	<label commandName="TSplineDiagnosticCommand" devLabel="T-Spline Diagnostics" translation="Диагностика Т-сплайна" />
+	<label commandName="TSplineDiagnosticCommandDesc" devLabel="T-Spline Diagnostics Info" translation="Диагностическая информация Т-сплайна" />
+	<label commandName="TSplineDumpEntityCommand" devLabel="T-Spline Entity Info" translation="Информация об объекте Т-сплайна" />
+	<label commandName="TSplineDumpEntityCommandDesc" devLabel="T-Spline Entity Info" translation="Информация об объекте Т-сплайна" />
+	<label commandName="TSplineEdge" devLabel="T-Spline Edge" translation="Т-образный ребро" />
+	<label commandName="TSplineEdges" devLabel="T-Spline Edges" translation="Т-образные рёбра" />
+	<label commandName="TSplineEditByCurve" devLabel="Edit By Curve" translation="Редактировать по кривой" />
+	<label commandName="TSplineEditCommand" devLabel="Edit Form" translation="Редактировать форму" />
+	<label commandName="TSplineEntity" devLabel="T-Spline Entity" translation="Т-образный сплайн" />
+	<label commandName="TSplineEntitySelection" devLabel="T-Spline Entity" translation="Т-образный сплайн" />
+	<label commandName="TSplineEraseAndFillCmd" devLabel="Erase And Fill" translation="Стереть и заполнить" />
+	<label commandName="TSplineFaces" devLabel="T-Spline Faces" translation="Т-образные грани" />
+	<label commandName="TSplineFilesFilter" devLabel="All Supported Files (*.tsm *.tss *.fbx);;T-Spline Mesh File (*.tsm);;T-Spline Scene File (*.tss);;FBX File (*.fbx)" translation="Все поддерживаемые файлы (*.tsm *.tss *.fbx);;Файл сетки T-Spline (*.tsm);;Файл сцены T-Spline (*.tss);;Файл FBX (*.fbx)" />
+	<label commandName="TSplineFillHoleCmd" devLabel="Fill Hole" translation="Заполнить отверстие" />
+	<label commandName="TSplineFlattenSubDCmd" devLabel="Flatten" translation="Выровнять" />
+	<label commandName="TSplineFreezeCmd" devLabel="Freeze" translation="Заморозить" />
+	<label commandName="TSplineFreezeSelection" devLabel="Select faces or edges to freeze" translation="Выберите грани или ребра для заморозки" />
+	<label commandName="TSplineImpCantFindComp" devLabel="Cannot find appropriate component for adding T-Spline!" translation="Невозможно найти подходящий компонент для добавления T-Spline!" />
+	<label commandName="TSplineImportCommand" devLabel="Insert T-Spline" translation="Вставить Т-образный сплайн" />
+	<label commandName="TSplineInsertEdge" devLabel="Insert Edge" translation="Вставить ребро" />
+	<label commandName="TSplineInsertPointCommand" devLabel="Insert Point" translation="Вставить точку" />
+	<label commandName="TSplineInternalCircularSymmetryCmd" devLabel="Circular - Internal" translation="Круглый - Внутренний" />
+	<label commandName="TSplineInternalMirrorSymmetryCmd" devLabel="Mirror - Internal" translation="Зеркало - внутреннее" />
+	<label commandName="TSplineInterpolateSubDCmd" devLabel="Interpolate" translation="Интерполировать" />
+	<label commandName="TSplineIsolateSymmetryCmd" devLabel="Isolate Symmetry" translation="Изолировать симметрию" />
+	<label commandName="TSplineIsolateSymmetryWarningSelection" devLabel="Only entities lying on symmetric surfaces can be selected for isolate symmetry command." translation="Для команды «Изолировать симметрию» можно выбрать только объекты, лежащие на симметричных поверхностях." />
+	<label commandName="TSplineMatchCmd" devLabel="Match" translation="Согласовать" />
+	<label commandName="TSplineMatchEdit" devLabel="Edit Match" translation="Редактировать матч" />
+	<label commandName="TSplineMatchTarCrvCantJoin" devLabel="Target curves can't be joined together." translation="Целевые кривые не могут быть объединены вместе." />
+	<label commandName="TSplineMergeEdgeCmd" devLabel="Merge Edge" translation="Объединить рёбра" />
+	<label commandName="TSplineNonManifoldWarning" devLabel="Selected T-Spline surface is not manufacturable. Modify the T-Spline surface." translation="Выбранная поверхность T-Spline не подлежит изготовлению. Измените поверхность T-Spline." />
+	<label commandName="TSplinePipe" devLabel="TSpline Pipe" translation="TSpline трубы" />
+	<label commandName="TSplinePipeEdit" devLabel="Edit Pipe" translation="Редактировать трубу" />
+	<label commandName="TSplinePlnLenSegErr" devLabel="Length faces should be greater than or equal to 1" translation="Длина граней должна быть больше или равна 1." />
+	<label commandName="TSplinePlnLenSymErr" devLabel="To apply X symmetry, length faces should be greater than or equal to 2" translation="Чтобы применить X-симметрию, длина граней должна быть больше или равна 2." />
+	<label commandName="TSplinePlnTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplinePlnWidSegErr" devLabel="Width faces should be greater than or equal to 1" translation="Ширина граней должна быть больше или равна 1." />
+	<label commandName="TSplinePlnWidSymErr" devLabel="To apply Y symmetry, width faces should be greater than or equal to 2" translation="Чтобы применить симметрию Y, ширина граней должна быть больше или равна 2." />
+	<label commandName="TSplinePrimitiveBoxCommand" devLabel="Box" translation="Параллелепипед" />
+	<label commandName="TSplinePrimitiveCylinderCommand" devLabel="Cylinder" translation="Цилиндр" />
+	<label commandName="TSplinePrimitivePipe" devLabel="Pipe" translation="Труба" />
+	<label commandName="TSplinePrimitivePlaneCommand" devLabel="Plane" translation="Плоскость" />
+	<label commandName="TSplinePrimitiveQuadBallCommand" devLabel="Quadball" translation="Квадбол" />
+	<label commandName="TSplinePrimitiveSphereCommand" devLabel="Sphere" translation="Сфера" />
+	<label commandName="TSplinePrimitiveTorusCommand" devLabel="Torus" translation="Тор" />
+	<label commandName="TSplinePullSubDCmd" devLabel="Pull" translation="Вытянуть" />
+	<label commandName="TSplineQuadSpnSegErr" devLabel="Span faces should be greater than or equal to 1" translation="Грани промежутка должны быть больше или равны 1." />
+	<label commandName="TSplineQuadTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplineReflectionCircularSymmetryCmd" devLabel="Circular - Duplicate" translation="Круглый - Дубликат" />
+	<label commandName="TSplineReflectionMirrorSymmetryCmd" devLabel="Mirror - Duplicate" translation="Зеркало - Дубликат" />
+	<label commandName="TSplineRepairBodyCmd" devLabel="Repair Body" translation="Ремонт кузова" />
+	<label commandName="TSplineRevCreateFailed" devLabel="Failed to create the revolve for selected profile and axis" translation="Не удалось создать вращение для выбранного профиля и оси." />
+	<label commandName="TSplineRevolveCommand" devLabel="Revolve" translation="Вращение" />
+	<label commandName="TSplineSaveAsTSMCommand" devLabel="Save *.tsm file" translation="Сохранить файл *.tsm" />
+	<label commandName="TSplineSelectSketchPlaneInput" devLabel="Select a plane or planar face" translation="Выберите плоскость или плоскую грань" />
+	<label commandName="TSplineSelectSketchPlaneOrSnapPoint" devLabel="Select a plane, planar face or vertex" translation="Выберите плоскость, плоскую грань или вершину" />
+	<label commandName="TSplineSketchPlaneInput" devLabel="Sketch plane" translation="Эскиз плоскости" />
+	<label commandName="TSplineSlideEdge" devLabel="Slide Edge" translation="Сдвинуть ребро" />
+	<label commandName="TSplineSmooth" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="TSplineSmoothBrushSizeInput" devLabel="Brush Size" translation="Размер кисти" />
+	<label commandName="TSplineSmoothDisplayWarning" devLabel="Cannot display selected T-Spline surface in Smooth Display Mode. Try the Repair Body command or modify the T-Spline surface." translation="Невозможно отобразить выбранную поверхность Т-образного сплайна в режиме сглаженного отображения. Попробуйте использовать команду «Ремонт тела» или измените поверхность Т-образного сплайна." />
+	<label commandName="TSplineSmoothRateInput" devLabel="Smoothing" translation="Сглаживание" />
+	<label commandName="TSplineSmoothSelectionFacets" devLabel="Select Faces" translation="Выберите грани" />
+	<label commandName="TSplineSmoothingMode" devLabel="Smoothing Mode" translation="Режим сглаживания" />
+	<label commandName="TSplineSphereTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplineSprCirSymErr" devLabel="To apply circular symmetry, symmetric faces should be greater than or equal to 1" translation="Чтобы применить круговую симметрию, симметричные грани должны быть больше или равны 1." />
+	<label commandName="TSplineSprLanSegErr" devLabel="Longitude faces should be greater than or equal to 3" translation="Долгота грани должна быть больше или равна 3." />
+	<label commandName="TSplineSprLatSegErr" devLabel="Latitude faces should be greater than or equal to 2" translation="Широта граней должна быть больше или равна 2." />
+	<label commandName="TSplineSprMirSymBothErr" devLabel="To apply both X and Y symmetry, longitude faces should be multiples of 4" translation="Чтобы применить симметрию как по X, так и по Y, долгота граней должна быть кратна 4." />
+	<label commandName="TSplineSprMirSymErr" devLabel="To apply X or Y symmetry, longitude faces should be greater than or equal to 4" translation="Чтобы применить симметрию X или Y, долгота граней должна быть больше или равна 4." />
+	<label commandName="TSplineStraighten" devLabel="Straighten" translation="Выпрямить" />
+	<label commandName="TSplineStraigtenSurfacePointsError" devLabel="Straighten operation failed. When you use the Surface Points option, ensure that the T-Spline surface can be displayed in Smooth display mode." translation="Операция по выпрямлению не удалась. При использовании параметра «Точки поверхности» убедитесь, что поверхность Т-образного сплайна может отображаться в режиме «Сглаживание»." />
+	<label commandName="TSplineStraigtenTwoPointsError" devLabel="Could not find a line from the given inputs." translation="Не удалось найти строку из заданных входов." />
+	<label commandName="TSplineSurfaceVersionUpdateAllWarning" devLabel="Upgrade all T-Spline bodies in this document" translation="Обновите все тела T-Spline в этом документе." />
+	<label commandName="TSplineSurfaceVersionWarning" devLabel="This body can be upgraded to take advantage of improved T-Spline modeling capabilities.  Some modification to the shape may occur.  Upgrade this body?" translation="Это тело можно модернизировать, чтобы воспользоваться улучшенными возможностями моделирования T-Spline.  Могут произойти некоторые изменения формы.  Улучшить это тело?" />
+	<label commandName="TSplineSurfaceVersionWarningTitle" devLabel="T-Spline Surface Version Upgrade" translation="Обновление версии поверхности T-Spline" />
+	<label commandName="TSplineSurfacesInterpolate" devLabel="T-Spline Body" translation="Т-образный корпус" />
+	<label commandName="TSplineSweepCommand" devLabel="Sweep" translation="Сдвиг" />
+	<label commandName="TSplineThicken" devLabel="Thicken" translation="Придать толщину" />
+	<label commandName="TSplineToggleCommand" devLabel="Select T-Spline Entities" translation="Выберите объекты Т-сплайна" />
+	<label commandName="TSplineTorCirSymErr" devLabel="To apply circular symmetry, symmetric faces should be greater than or equal to 1" translation="Чтобы применить круговую симметрию, симметричные грани должны быть больше или равны 1." />
+	<label commandName="TSplineTorDiaSegErr" devLabel="Radius faces should be greater than or equal to 3" translation="Радиус грани должен быть больше или равен 3." />
+	<label commandName="TSplineTorDiaSegSymErr" devLabel="To apply mirror symmetry, radius faces should be greater than or equal to 4" translation="Чтобы применить зеркальную симметрию, радиус граней должен быть больше или равен 4." />
+	<label commandName="TSplineTorMirSymBothErr" devLabel="To apply both X and Y symmetry, radius segments should be multiples of 4" translation="Чтобы применить симметрию как по X, так и по Y, сегменты радиуса должны быть кратны 4." />
+	<label commandName="TSplineTorRngSegErr" devLabel="Ring faces should be greater than or equal to 3" translation="Число граней кольца должно быть больше или равно 3." />
+	<label commandName="TSplineTorRngSegSymErr" devLabel="To apply mirror symmetry, ring faces should be greater than or equal to 4" translation="Чтобы применить зеркальную симметрию, грани кольца должны быть больше или равны 4." />
+	<label commandName="TSplineTorusTotalSegErr" devLabel="The total number of faces cannot exceed 100,000" translation="Общее количество лиц не может превышать 100 000." />
+	<label commandName="TSplineUnCreasedEdge" devLabel="UnCrease" translation="Развернуть" />
+	<label commandName="TSplineUnFreeze" devLabel="Unfreeze" translation="Разморозить" />
+	<label commandName="TSplineUnFreezeCmd" devLabel="UnFreeze" translation="Разморозить" />
+	<label commandName="TSplineUnWeldCommand" devLabel="UnWeld Edges" translation="Разварить рёбра" />
+	<label commandName="TSplineVertices" devLabel="T-Spline Vertices" translation="Вершины Т-сплайна" />
+	<label commandName="TSplineWeldCommand" devLabel="Weld Vertices" translation="Сварить вершины" />
+	<label commandName="TSplinesVertices" devLabel="T-Spline Vertices" translation="Вершины Т-сплайна" />
+	<label commandName="TangencyWeight" devLabel="Tangency Weight" translation="Тангенциальный вес" />
+	<label commandName="TangentChain" devLabel="Tangent Chain" translation="Касательная цепочка" />
+	<label commandName="TargetEdges" devLabel="Match Edges" translation="Сопоставить рёбра" />
+	<label commandName="TargetFaces" devLabel="Targets" translation="Цели" />
+	<label commandName="TargetSelectType" devLabel="Target Select" translation="Выбор цели" />
+	<label commandName="Thicken Type" devLabel="Thicken Type" translation="Утолщенный тип" />
+	<label commandName="ThickenAxis" devLabel="Axis" translation="Ось" />
+	<label commandName="ThickenAxisSelect" devLabel="Select axis or edge" translation="Выберите ось или ребро" />
+	<label commandName="ToggleDisplayMode" devLabel="Display Mode" translation="Режим отображения" />
+	<label commandName="ToggleLink" devLabel="Link tangent handle" translation="Связать ручку касательной" />
+	<label commandName="ToleranceValue" devLabel="Weld Tolerance" translation="Допуск сварного шва" />
+	<label commandName="TransformManip" devLabel="Transform Manipulator" translation="Преобразование манипулятора" />
+	<label commandName="TransformMode" devLabel="Transform Mode" translation="Режим преобразования" />
+	<label commandName="TsplineExtrudeSpanCount" devLabel="Faces" translation="Грани" />
+	<label commandName="TwoPoints" devLabel="Two Points" translation="Два очка" />
+	<label commandName="TwoSide" devLabel="Two Side" translation="Две стороны" />
+	<label commandName="Type" devLabel="Type" translation="Тип" />
+	<label commandName="UVNormalMatrix" devLabel="Local Per Entity" translation="Локальный на объект" />
+	<label commandName="UnCrease edges/vertices" devLabel="Select edges or vertices" translation="Выбрать ребра или вершины" />
+	<label commandName="UnFreezeInput" devLabel="T-Spline Entity" translation="Т-образный сплайн" />
+	<label commandName="UnWeld Edges" devLabel="Select edges" translation="Выбрать рёбра" />
+	<label commandName="UnfreezeBodiesCursorPrompt" devLabel="Select T-Spline bodies to unfreeze" translation="Выберите тела Т-сплайна, которые нужно разморозить." />
+	<label commandName="UnfreezeBrokenFreeze" devLabel="To apply this change, the affected regions need to be unfrozen." translation="Чтобы применить это изменение, затронутые регионы необходимо разморозить." />
+	<label commandName="UnfreezeFaceEdgeCursorPrompt" devLabel="Select frozen faces or edges to unfreeze" translation="Выберите замороженные грани или рёбра, чтобы разморозить их." />
+	<label commandName="Uniform" devLabel="Uniform" translation="Униформа" />
+	<label commandName="UniformMode" devLabel="Uniform" translation="Униформа" />
+	<label commandName="Upgrade Surface Version" devLabel="Upgrade Surface Version" translation="Обновить версию Surface" />
+	<label commandName="VertRangeSelToolTip" devLabel="Click to select a range of vertices" translation="Нажмите, чтобы выбрать диапазон вершин" />
+	<label commandName="Vertex" devLabel="Vertex" translation="Вершина" />
+	<label commandName="VertexSelection" devLabel="Select Vertex" translation="Выберите вершину" />
+	<label commandName="ViewSpaceMatrix" devLabel="View Space" translation="Посмотреть пространство" />
+	<label commandName="Weld" devLabel="Weld" translation="Сварка" />
+	<label commandName="Weld Vertices" devLabel="Select vertices" translation="Выберите вершины" />
+	<label commandName="WeldCenterVerticesOption" devLabel="Weld Center Vertices" translation="Вершины центра сварки" />
+	<label commandName="WeldMode" devLabel="Weld Mode" translation="Режим сварки" />
+	<label commandName="WeldModeVertex" devLabel="Vertex to Vertex" translation="От вершины к вершине" />
+	<label commandName="WidthSymmetry" devLabel="Width Symmetry" translation="Симметрия ширины" />
+	<label commandName="WireframeSmooth" devLabel="Wireframe Smooth" translation="Каркасный гладкий" />
+	<label commandName="WorldSpaceMatrix" devLabel="World Space" translation="Мировое Пространство" />
+	<label commandName="WrongEntity" devLabel="Entity can't be selected from this surface" translation="Объект не может быть выбран на этой поверхности" />
+	<label commandName="absoluteDistance" devLabel="Width" translation="Ширина" />
+	<label commandName="alternateAlignmentTooltip" devLabel="Switches the direction of control
+points around the match edge,
+clockwise or counterclockwise." translation="Переключает направление управления
+точки вокруг рёбра спички,
+по часовой стрелке или против часовой стрелки." />
+	<label commandName="alternateTangentTooltip" devLabel="Switches the direction of tangency
+across the match transition." translation="Переключает направление касания
+во время перехода матча." />
+	<label commandName="associativeModeTooltip" devLabel="Creates an associative relationship
+between the T-Spline geometry and the
+parametric solid or surface geometry." translation="Создает ассоциативную связь
+между геометрией T-Spline и
+параметрическая геометрия твердого тела или поверхности." />
+	<label commandName="autoFeatureSelTooltip" devLabel="Automatically select and preview entire features." translation="Автоматически выбирайте и просматривайте все функции." />
+	<label commandName="autoSelect" devLabel="Auto" translation="Авто" />
+	<label commandName="bevelAbsoluteTooltip" devLabel="Lets you specify a distance to determine the bevel width to create a bevel with sides of equal distance." translation="Позволяет указать расстояние для определения ширины скоса, чтобы создать скос со сторонами на одинаковом расстоянии." />
+	<label commandName="bevelCrown" devLabel="Crown" translation="Корона" />
+	<label commandName="bevelDlgTooltipAbsoluteDistance" devLabel="Specify the distance between the outer edges of the bevel." translation="Укажите расстояние между внешними рёбрами фаски." />
+	<label commandName="bevelDlgTooltipCrown" devLabel="Specify a value between 0 and 2 to create a rounded bevel,
+0 for a flat bevel, or 2 for a sharp bevel." translation="Укажите значение от 0 до 2, чтобы создать закругленный скос.
+0 для плоского скоса или 2 для острого скоса." />
+	<label commandName="bevelDlgTooltipRelativeDistance" devLabel="Specify a ratio value between 0 and 1 to determine
+the offset of the outer edges relative to the original edge." translation="Укажите значение отношения от 0 до 1, чтобы определить
+смещение внешних рёбер относительно исходного рёбра." />
+	<label commandName="bevelDlgTooltipSegments" devLabel="Specify the number of faces to insert between the new edges." translation="Укажите количество граней, которые будут вставлены между новыми ребрами." />
+	<label commandName="bevelDlgTooltipTSplineEdges" devLabel="Select edges between two faces
+that are at an angle to each other." translation="Выбор ребер между двумя гранями
+которые находятся под углом друг к другу." />
+	<label commandName="bevelParametricTooltip" devLabel="Spaces segments parametrically along the bevel so the inner segments are narrower than the outer segments." translation="Разделяет сегменты параметрически вдоль скоса, поэтому внутренние сегменты уже, чем внешние." />
+	<label commandName="bevelRelativeTooltip" devLabel="Lets you specify the offset ratio of the outer edges relative to the original edge." translation="Позволяет указать коэффициент смещения внешних кромок относительно исходной кромки." />
+	<label commandName="bevelSegments" devLabel="Segments" translation="Сегменты" />
+	<label commandName="bevelUniformTooltip" devLabel="Spaces segments are spaced equally across the bevel." translation="Сегменты пробелов равномерно распределены по скосу." />
+	<label commandName="chainMode" devLabel="Chain" translation="Цепь" />
+	<label commandName="circularAxisSelect" devLabel="Select axis or edge" translation="Выберите ось или ребро" />
+	<label commandName="controlPointsType" devLabel="Control Points" translation="Контрольные точки" />
+	<label commandName="controlPointsTypeTip" devLabel="Fits control points of selected edges to driving curve" translation="Подгоняет контрольные точки выбранных ребер к кривой движения." />
+	<label commandName="convertTPointsTooltip" devLabel="Check to convert all T-Points to star points." translation="Установите этот флажок, чтобы преобразовать все T-Points в звездные баллы." />
+	<label commandName="createMode" devLabel="Mode" translation="Режим" />
+	<label commandName="cursorPromptBodySelected" devLabel="Select additional T-Spline bodies to make uniform" translation="Выберите дополнительные тела T-Spline, чтобы сделать их однородными." />
+	<label commandName="cursorPromptModify" devLabel="Adjust match settings,
+or uncheck Preview
+to modify selection" translation="Отрегулируйте настройки соответствия,
+или снимите флажок Предварительный просмотр
+изменить выбор" />
+	<label commandName="cursorPromptNoBodySelected" devLabel="Select T-Spline bodies to make uniform" translation="Выберите тела T-Spline, чтобы сделать их однородными." />
+	<label commandName="cursorPromptSourceEdges" devLabel="Select T-Spline edges" translation="Выберите ребра Т-сплайна" />
+	<label commandName="cursorPromptTargetEdges" devLabel="Select sketch curves
+or edges on a solid or
+surface body" translation="Выбор кривых эскиза
+или ребра на твердом теле или
+поверхностное тело" />
+	<label commandName="curvatureContinuityTooltip" devLabel="Applies G2 curvature continuity
+across the match transition." translation="Применяет непрерывность кривизны G2
+во время перехода матча." />
+	<label commandName="curvatureSamplingTooltip" devLabel="Distributes control points based on
+the curvature of the match edge.
+Higher curvature areas receive
+more control points." translation="Распределяет контрольные точки на основе
+кривизна рёбра спички.
+Области с более высокой кривизной получают
+больше контрольных точек." />
+	<label commandName="curveInterfaceExportTooltip" devLabel="Toggles export of the underlying T-Splines curve interface." translation="Переключает экспорт базового интерфейса кривой T-Splines." />
+	<label commandName="cylindrifyFaceSelCursorPromptAutoOff" devLabel="Select faces to cylindrify" translation="Выберите грани для цилиндрификации" />
+	<label commandName="cylindrifyFaceSelCursorPromptAutoOn" devLabel="Select faces on features to cylindrify" translation="Выберите грани на объектах для цилиндрификации" />
+	<label commandName="cylindrifyFaceSelTooltip" devLabel="Select faces to cylindrify." translation="Выберите грани для цилиндрификации." />
+	<label commandName="degreeTooltip" devLabel="Select degree of driving curve" translation="Выберите степень кривой движения" />
+	<label commandName="deviationTooltip" devLabel="Displays the amount and location of
+maximum deviation of the T-Spline
+edge from the match edge." translation="Отображает количество и местоположение
+максимальное отклонение Т-сплайна
+ребро от рёбра спички." />
+	<label commandName="distanceMode" devLabel="Distance Mode" translation="Дистанционный режим" />
+	<label commandName="drivingCurveCVSelTooltip" devLabel="Select control points to edit on driving curve" translation="Выберите контрольные точки для редактирования на кривой движения." />
+	<label commandName="edgeLengthDistrib" devLabel="Edge Length" translation="Длина рёбра" />
+	<label commandName="edgeLengthDistribTip" devLabel="Distributes control points in proportion to lengths of T-Spline edges" translation="Распределяет контрольные точки пропорционально длинам ребер Т-сплайна." />
+	<label commandName="edgeMode" devLabel="Edge" translation="Ребро" />
+	<label commandName="edgeSelTooltip" devLabel="Select edges on a T-Spline body" translation="Выбор ребер на теле Т-образного сплайна" />
+	<label commandName="edgeSelection" devLabel="Edge" translation="Ребро" />
+	<label commandName="falloffTooltip" devLabel="Specify a distance from the match
+edge to control how much of the
+T-Spline body is influenced by
+the match." translation="Укажите расстояние от матча
+ребро, чтобы контролировать, сколько
+На тело T-Spline влияют
+матч." />
+	<label commandName="forwardDirectionType" devLabel="Control Points" translation="Контрольные точки" />
+	<label commandName="heightDirection" devLabel="Direction" translation="Направление" />
+	<label commandName="heightDirectionOneSide" devLabel="One Side" translation="В одну сторону" />
+	<label commandName="heightDirectionSymmetry" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="infoWeldMidPointMode" devLabel="Vertex to Midpoint" translation="От вершины до средней точки" />
+	<label commandName="infoWeldToToleranceMode" devLabel="Weld to Tolerance" translation="Сварка до допуска" />
+	<label commandName="lclTSplineBevelEdgeTipsAndTricksDesc" devLabel="For bevels with 2 or more &lt;b&gt;Segments&lt;/b&gt;, adjust the &lt;b&gt;Crown&lt;/b&gt; ratio value to flatten or round the bevel surface:&lt;ul&gt;&lt;li&gt;To create a flat bevel, enter a value of &lt;b&gt;0&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;To create a rounded profile, enter a value between &lt;b&gt;0&lt;/b&gt; and &lt;b&gt;2&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;A value less than &lt;b&gt;1.0&lt;/b&gt; creates a flatter profile and a value more than &lt;b&gt;1.0&lt;/b&gt; creates a more convex profile.&lt;/li&gt;&lt;/ul&gt;" translation="Для скосов с двумя или более сегментами &lt;b&gt; &lt;/b&gt; отрегулируйте значение коэффициента &lt;b&gt; Crown &lt;/b&gt;, чтобы сгладить или скруглить поверхность скоса: &lt;ul&gt; &lt;li&gt; Чтобы создать плоский скос, введите значение &lt;b&gt; 0 &lt;/b&gt; . &lt;/li&gt; &lt;li&gt; Чтобы создать закругленный профиль, введите значение между &lt;b&gt; 0 &lt;/b&gt; и &lt;b&gt; 2 &lt;/b&gt; . &lt;/li&gt; &lt;li&gt; Значение меньше &lt;b&gt; 1,0 &lt;/b&gt; создает более плоский профиль, а значение больше &lt;b&gt; 1,0 &lt;/b&gt; создает более выпуклый профиль. &lt;/li&gt; &lt;/ul&gt;" />
+	<label commandName="lclTSplineBridgeTipsAndTricksDesc" devLabel="You can specify the number of faces between the edges. The Follow Curve option will use a sketch curve to influence the shape of the bridged faces." translation="Вы можете указать количество граней между ребрами. Параметр «Следовать за кривой» будет использовать кривую эскиза, чтобы влиять на форму соединенных граней." />
+	<label commandName="lclTSplineConvertTipsAndTricksDesc" devLabel="BRep faces, T-Spline bodies or Mesh bodies can be filtered for selection.  The options available depends on the filter selected." translation="Грани BRep, тела T-Spline или тела-сетки можно фильтровать для выбора.  Доступные параметры зависят от выбранного фильтра." />
+	<label commandName="lclTSplineCreaseEdgeTipsAndTricksDesc" devLabel="Regions around star/cap points (highlighted yellow) will cause edge creases to end abruptly. Boundary corner vertices (indicated by yellow dots at the surface boundary) can also be creased and uncreased." translation="Области вокруг точек звездочки/конца (выделены желтым цветом) приведут к резкому исчезновению рёберых складок. Граничные угловые вершины (обозначенные желтыми точками на границе поверхности) также можно сгибать и разгибать." />
+	<label commandName="lclTSplineCylindrifyTipsAndTricksDesc" devLabel="You can use Cylindrify to smooth uneven struts and holes from generative design results." translation="Вы можете использовать Cylindriify для сглаживания неровных стоек и отверстий в результатах генеративного проектирования." />
+	<label commandName="lclTSplineDisplayModeTipsAndTricksDesc" devLabel="Toggle between modes by holding Ctrl (Windows) or Control (Mac) and the 1, 2, or 3 key. This function is also available in the Edit Form dialog box in Selection Options." translation="Переключайтесь между режимами, удерживая Ctrl (Windows) или Control (Mac) и клавишу 1, 2 или 3. Эта функция также доступна в диалоговом окне «Редактировать форму» в параметрах выбора." />
+	<label commandName="lclTSplineEditByCurveTipsAndTricksDesc" devLabel="Adjust the Display Mode to see the effect of Curve Fit more easily. Use Box Display for Control Points and Smooth Display for Surface Points. Control Points (curve fitting only) performs faster than Surface Points (curve and surface fitting)." translation="Настройте режим отображения, чтобы легче увидеть эффект подгонки кривой. Используйте прямоугольное отображение для контрольных точек и плавное отображение для точек поверхности. Функция «Контрольные точки» (только аппроксимация кривой) работает быстрее, чем «Поверхностные точки» (подбор кривой и поверхности)." />
+	<label commandName="lclTSplineEraseAndFillTipsAndTricksDesc" devLabel="Fill Star will fill using a single face.  Reduced Star will fill with mulitple faces to minimize star points." translation="Fill Star заполнит одну грань.  Уменьшенная звезда заполнится несколькими гранями, чтобы минимизировать количество звездочек." />
+	<label commandName="lclTSplineFillHoleTipsAndTricksDesc" devLabel="Fill Star will fill using a single face.  Reduced Star will fill with mulitple faces to minimize star points. Collapse brings all vertices together at a single vertex." translation="Fill Star заполнит одну грань.  Уменьшенная звезда заполнится несколькими гранями, чтобы минимизировать количество звездочек. Свертывание объединяет все вершины в одну вершину." />
+	<label commandName="lclTSplineFlattenTipsAndTricksDesc" devLabel="The minimum number of vertices per surface for Flatten operation depends on Direction type: 4 for Fit, 1 for Plane, and 2 for Parallel Plane. If you flatten linked tangency handles, they will get unlinked from their vertices. The more vertices in the region the better the flatten result will look. Use the Subdivide command to add more geometry for better flattening." translation="Минимальное количество вершин на поверхность для операции «Сглаживание» зависит от типа направления: 4 для «Подгонка», 1 для «Плоскость» и 2 для «Параллельная плоскость». Если вы сгладите связанные маркеры касания, они потеряют связь со своими вершинами. Чем больше вершин в регионе, тем лучше будет выглядеть результат сглаживания. Используйте команду «Разделение», чтобы добавить больше геометрии для лучшего выравнивания." />
+	<label commandName="lclTSplineFreezeCmdTipsAndTricksDesc" devLabel="Light blue edges represent user-frozen regions. Darker blue edges show the buffer regions that are automatically locked to prevent shape changes in the user-frozen regions." translation="Голубые рёбра обозначают замороженные пользователем области. Темно-синие рёбра показывают буферные области, которые автоматически блокируются, чтобы предотвратить изменение формы в замороженных пользователем областях." />
+	<label commandName="lclTSplineInsertEdgeTipsAndTricksDesc" devLabel="Set the Insertion Mode to Exact to insert the edge without changing the shape of the T-Spline, however this will add more faces to maintain the shape." translation="Установите режим вставки на «Точный», чтобы вставить ребро без изменения формы Т-образного сплайна, однако при этом будет добавлено больше граней для сохранения формы." />
+	<label commandName="lclTSplineInsertPointTipsAndTricksDesc" devLabel="Slide the pointer along the edge until a red dot is shown, this is the midpoint of the edge. Set the Insertion Mode to Exact to insert the point without changing the shape of the T-Spline body, however this will add more faces to maintain the shape." translation="Сдвиньте указатель вдоль рёбра, пока не появится красная точка — это середина рёбра. Установите режим вставки на «Точный», чтобы вставить точку без изменения формы тела Т-образного сплайна, однако при этом будет добавлено больше граней для сохранения формы." />
+	<label commandName="lclTSplineInternalCircularTipsAndTricksDesc" devLabel="The possible areas of symmetry are calculated automatically based on the selected face and the body." translation="Возможные области симметрии рассчитываются автоматически на основе выбранного грани и тела." />
+	<label commandName="lclTSplineInternalMirrorTipsAndTricksDesc" devLabel="Symmetry lines are displayed in green." translation="Линии симметрии отображаются зеленым цветом." />
+	<label commandName="lclTSplineInterpolateTipsAndTricksDesc" devLabel="Interpolate is best used in conjunction with the Control Frame Display mode (Ctrl + 2)." translation="Интерполяцию лучше всего использовать совместно с режимом «Отображение контрольной рамки» (Ctrl+2)." />
+	<label commandName="lclTSplineIsolateSymmetryTipsAndTricksDesc" devLabel="The non-symmetric faces are displayed in red." translation="Несимметричные грани отображаются красным цветом." />
+	<label commandName="lclTSplineMakeUniformTipsAndTricksDesc" devLabel="Use the Convert T-Points option as a repair tool when T-Points cause undesirable surface quality or conversion from T-Spline form body to solid or surface body fails." translation="Используйте параметр «Преобразовать Т-образные точки» в качестве инструмента ремонта, когда Т-образные точки вызывают нежелательное качество поверхности или происходит сбой преобразования тела формы Т-образного сплайна в твердое тело или тело поверхности." />
+	<label commandName="lclTSplineMatchTipsAndTricksDesc" devLabel="Use the &lt;b&gt;Tolerance&lt;/b&gt; settings to control the deviation of the T-Spline edge from the match edge." translation="Используйте настройки &lt;b&gt; Tolerance &lt;/b&gt;, чтобы контролировать отклонение рёбра Т-образного сплайна от соответствующего рёбра." />
+	<label commandName="lclTSplineMergeEdgeTipsAndTricksDesc" devLabel="Use Merge Edge in place of Weld Vertices when connecting multiple vertices along the selected edges." translation="Используйте «Объединить ребра» вместо «Сварить вершины» при соединении нескольких вершин вдоль выбранных ребер." />
+	<label commandName="lclTSplinePullTipsAndTricksDesc" devLabel="Change the Target Select to specify targets. Set the Pull Type to move surface points or control points." translation="Измените «Выбор цели», чтобы указать цели. Установите тип притягивания для перемещения точек поверхности или контрольных точек." />
+	<label commandName="lclTSplineReflectionCircularTipsAndTricksDesc" devLabel="The weld option will join the bodies where they intersect within the specified tolerance." translation="Опция сварки соединяет тела там, где они пересекаются в пределах указанного допуска." />
+	<label commandName="lclTSplineReflectionMirrorTipsAndTricksDesc" devLabel="The weld option will join the bodies where they intersect within the specified tolerance." translation="Опция сварки соединяет тела там, где они пересекаются в пределах указанного допуска." />
+	<label commandName="lclTSplineRepairBodyTipsAndTricksDesc" devLabel="Clicking on a Star will convert it to a T-Point and vise versa. Use Autorepair to let the software try to repair the model." translation="Нажатие на звезду преобразует ее в Т-точку и наоборот. Используйте функцию автоматического восстановления, чтобы программа попыталась восстановить модель." />
+	<label commandName="lclTSplineSlideEdgeTipsAndTricksDesc" devLabel="Slide the selected edge closer to another to make the transition between the two sharper." translation="Сдвиньте выбранный ребро ближе к другому, чтобы сделать переход между ними более резким." />
+	<label commandName="lclTSplineSmoothTipsAndTricksDesc" devLabel="Select the faces and set smoothing rate." translation="Выберите грани и установите скорость сглаживания." />
+	<label commandName="lclTSplineStraightenTipsAndTricksDesc" devLabel="If you straighten linked tangency handles, they will unlink from their vertices." translation="Если вы выпрямите связанные маркеры касания, они отсоединятся от своих вершин." />
+	<label commandName="lclTSplineThickenTipsAndTricksDesc" devLabel="Thicken tool does not check for self intersections during creating and can create surfaces that will not convert to a solid." translation="Инструмент «Утолщение» не проверяет наличие самопересечений во время создания и может создавать поверхности, которые не преобразуются в твердое тело." />
+	<label commandName="lclTSplineUnCreaseEdgeTipsAndTricksDesc" devLabel="Regions around star/cap points (highlighted yellow) will cause edge creases to end abruptly. Boundary corner vertices (indicated by yellow dots at the surface boundary) can also be creased and uncreased." translation="Области вокруг точек звездочки/конца (выделены желтым цветом) приведут к резкому исчезновению рёберых складок. Граничные угловые вершины (обозначенные желтыми точками на границе поверхности) также можно сгибать и разгибать." />
+	<label commandName="lclTSplineUnFreezeCmdTipsAndTricksDesc" devLabel="Light blue edges represent user-frozen regions. Darker blue edges show the buffer regions that are automatically locked to prevent shape changes in the user-frozen regions." translation="Голубые рёбра обозначают замороженные пользователем области. Темно-синие рёбра показывают буферные области, которые автоматически блокируются, чтобы предотвратить изменение формы в замороженных пользователем областях." />
+	<label commandName="lclTSplineUnWeldTipsAndTricksDesc" devLabel="A darker line indicates that the edge has been unwelded and is no longer connected." translation="Более темная линия указывает на то, что ребро не приварен и больше не соединен." />
+	<label commandName="lclTSplineWeldTipsAndTricksDesc" devLabel="Use the Weld Mode to weld the first vertex to the second or weld both selections to the midpoint." translation="Используйте режим сварки, чтобы соединить первую вершину со второй или соединить оба выделенных фрагмента со средней точкой." />
+	<label commandName="lclzMergeEdgeTipsAndTricksTips" devLabel="Select the first set of edges then the second set of edges." translation="Выберите первый набор ребер, затем второй набор ребер." />
+	<label commandName="lclzSTSplineSlideEdgeipsAndTricksTips" devLabel="Select the edges then specify the new position." translation="Выберите рёбра, затем укажите новое положение." />
+	<label commandName="lclzSculptWorkspaceName" devLabel="Sculpt Workspace" translation="Скульптурное рабочее пространство" />
+	<label commandName="lclzSculptWorkspaceTitle" devLabel="Creates organic geometry. Access commands to create T-Spline bodies." translation="Создает органичную геометрию. Доступ к командам для создания тел T-Spline." />
+	<label commandName="lclzTSpline2BRepDesc1" devLabel="Changes the body type of the selected object. Converts BRep (solid or surface) faces to a T-Spline face. Converts a T-Spline body to a BRep body. Converts a quad mesh to a T-Spline body." translation="Изменяет тип тела выбранного объекта. Преобразует грани BRep (тела или поверхности) в грань T-Spline. Преобразует тело T-Spline в тело BRep. Преобразует четырехугольную сетку в тело T-Spline." />
+	<label commandName="lclzTSpline2BRepDesc2" devLabel="Select the object to convert." translation="Выберите объект для преобразования." />
+	<label commandName="lclzTSplineAppendFace1" devLabel="Creates individual T-Spline faces." translation="Создает отдельные грани T-сплайна." />
+	<label commandName="lclzTSplineAppendFace2" devLabel="Select a plane to begin defining vertices or select vertices from a T-Spline body." translation="Выберите плоскость, чтобы начать определять вершины, или выберите вершины из тела Т-образного сплайна." />
+	<label commandName="lclzTSplineAppendFaceTipsAndTricksDesc" devLabel="Pick existing vertices to connect the face to that geometry. Enable Object Snap to position new vertices on the closest solid, surface, or mesh body." translation="Выберите существующие вершины, чтобы соединить грань с этой геометрией. Включите объектную привязку, чтобы расположить новые вершины на ближайшем твердом теле, поверхности или сетчатом теле." />
+	<label commandName="lclzTSplineAppendFaceTipsAndTricksTitle" devLabel="Face Information" translation="Информация о лице" />
+	<label commandName="lclzTSplineAppendTipsAndTricksTips" devLabel="Select a plane or existing vertex to begin. Continue setting points to define the face." translation="Чтобы начать, выберите плоскость или существующую вершину. Продолжайте устанавливать точки, чтобы определить грань." />
+	<label commandName="lclzTSplineBevelEdgeDesc1" devLabel="Creates a bevel on a T-spline body along selected edges." translation="Создает фаску на теле Т-образного шлица вдоль выбранных кромок." />
+	<label commandName="lclzTSplineBevelEdgeDesc2" devLabel="Select the edges and specify the distance to offset the new edges, then specify the number of segments to insert, spacing method, and crown value." translation="Выберите ребра и укажите расстояние смещения новых ребер, затем укажите количество вставляемых сегментов, метод размещения и значение короны." />
+	<label commandName="lclzTSplineBevelEdgeTipsAndTricksTips" devLabel="You can bevel edges between two faces that are at an angle to each other. To create a sharper corner, reduce the &lt;b&gt;Width&lt;/b&gt; or the &lt;b&gt;Offset Ratio&lt;/b&gt; value." translation="Вы можете скосить рёбра между двумя гранями, расположенными под углом друг к другу. Чтобы создать более острый угол, уменьшите значение &lt;b&gt; Width &lt;/b&gt; или &lt;b&gt; Offset Ratio &lt;/b&gt;." />
+	<label commandName="lclzTSplineBevelEdgeTipsAndTricksTitle" devLabel="Bevel Edge Information" translation="Информация о скошенной кромке" />
+	<label commandName="lclzTSplineBoxTipsAndTricksDesc" devLabel="Direction changes how the box is built releative to your original input rectangle.  Mirror allows you to maintain symmetry in subsequent modeling edits" translation="Направление изменяет способ построения поля относительно исходного входного прямоугольника.  Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineBoxTipsAndTricksTips" devLabel="Select a plane and draw a rectangle.  Use the manipulators or input fields to specify the height and number of faces." translation="Выберите плоскость и нарисуйте прямоугольник.  Используйте манипуляторы или поля ввода, чтобы указать высоту и количество граней." />
+	<label commandName="lclzTSplineBoxTipsAndTricksTitle" devLabel="Box Information" translation="Информация о коробке" />
+	<label commandName="lclzTSplineBridgeSubDDesc1" devLabel="Creates segments to connect two opposing faces within a body or between two bodies." translation="Создает сегменты для соединения двух противоположных граней внутри тела или между двумя телами." />
+	<label commandName="lclzTSplineBridgeSubDDesc2" devLabel="Select the first set of edges then select the second set of edges." translation="Выберите первый набор ребер, затем выберите второй набор ребер." />
+	<label commandName="lclzTSplineBridgeTipsAndTricksTips" devLabel="Select the first set of edges then select the second set of edges. The number of edges on each side must be equal to or a multiple of each other. " translation="Выберите первый набор ребер, затем выберите второй набор ребер. Количество ребер на каждой стороне должно быть равно или кратно друг другу." />
+	<label commandName="lclzTSplineBridgeTipsAndTricksTitle" devLabel="Bridge Information" translation="Информация о мосте" />
+	<label commandName="lclzTSplineCapSettingCommand" devLabel="Toggles between better performance or better display. Better display shows the bodies at highest quality (G1 conditions at star points). Better performance calculates modification by applying G0 conditions at star points." translation="Переключает между лучшей производительностью и лучшим отображением. Лучшее отображение показывает тела в самом высоком качестве (условия G1 в звездных точках). Более высокая производительность рассчитывает модификацию, применяя условия G0 в звездных точках." />
+	<label commandName="lclzTSplineClearSymmetry1" devLabel="Remove symmetry constraint from individual bodies or a series of bodies." translation="Удалите ограничение симметрии с отдельных тел или серии тел." />
+	<label commandName="lclzTSplineClearSymmetry2" devLabel="Select the symmetric bodies." translation="Выберите симметричные тела." />
+	<label commandName="lclzTSplineClearSymmetryTipsAndTricksTips" devLabel="Select the symmetric bodies." translation="Выберите симметричные тела." />
+	<label commandName="lclzTSplineClearSymmetryTipsAndTricksTitle" devLabel="Clear Symmetry Information" translation="Очистить информацию о симметрии" />
+	<label commandName="lclzTSplineConvertTipsAndTricksTips" devLabel="Select the object to convert." translation="Выберите объект для преобразования." />
+	<label commandName="lclzTSplineConvertTipsAndTricksTitle" devLabel="Convert Information" translation="Преобразование информации" />
+	<label commandName="lclzTSplineCreaseEdgeTipsAndTricksTips" devLabel="Select edges to crease." translation="Выберите рёбра, которые нужно сложить." />
+	<label commandName="lclzTSplineCreaseEdgeTipsAndTricksTitle" devLabel="Crease Information" translation="Информация о складках" />
+	<label commandName="lclzTSplineCreasedEdgeDesc1" devLabel="Creates a sharp edge between faces." translation="Создает острый ребро между гранями." />
+	<label commandName="lclzTSplineCreasedEdgeDesc2" devLabel="Select edges to crease." translation="Выберите рёбра, которые нужно сложить." />
+	<label commandName="lclzTSplineCylinderTipsAndTricksDesc" devLabel="Direction changes how the cylinder is built releative to your original input circle. Mirror allows you to maintain symmetry in subsequent modeling edits" translation="Направление изменяет способ построения цилиндра относительно исходного входного круга. Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineCylinderTipsAndTricksTips" devLabel="Select a plane and draw a circle.  Use the manipulators or input fields to specify the height and number of faces." translation="Выберите плоскость и нарисуйте круг.  Используйте манипуляторы или поля ввода, чтобы указать высоту и количество граней." />
+	<label commandName="lclzTSplineCylinderTipsAndTricksTitle" devLabel="Cylinder Information" translation="Информация о цилиндре" />
+	<label commandName="lclzTSplineCylindrifyDesc1" devLabel="Forms uneven T-Spline geometry into a smooth cylindrical shape." translation="Формирует неровную геометрию Т-образного сплайна в гладкую цилиндрическую форму." />
+	<label commandName="lclzTSplineCylindrifyDesc2" devLabel="Select a face on the feature to cylindrify. The preview displays automatically. Uncheck Auto Feature Selection to select individual faces." translation="Выберите грань на объекте для цилиндрификации. Предварительный просмотр отображается автоматически. Снимите флажок «Автоматический выбор функций», чтобы выбрать отдельные грани." />
+	<label commandName="lclzTSplineCylindrifyTipsAndTricksTips" devLabel="Cylindrify applies to all selected faces on a T-Spline body. You can select multiple strut or hole features on a T-Spline body at once, or uncheck Auto Feature Selection to select individual faces." translation="Cylindriify применяется ко всем выбранным граням тела T-Spline. Вы можете выбрать несколько элементов стойки или отверстия на теле Т-образного сплайна одновременно или снять флажок «Автоматический выбор элемента», чтобы выбрать отдельные грани." />
+	<label commandName="lclzTSplineCylindrifyTipsAndTricksTitle" devLabel="Cylindrify Information" translation="Информация о Цилиндрификации" />
+	<label commandName="lclzTSplineDisplayModeTipsAndTricksTips" devLabel="Select the desired display mode. If there is more than one T-Spline body, you need to select the body to change the display." translation="Выберите нужный режим отображения. Если имеется более одного тела T-Spline, вам необходимо выбрать тело, чтобы изменить отображение." />
+	<label commandName="lclzTSplineDisplayModeTipsAndTricksTitle" devLabel="Display Mode Information" translation="Информация о режиме отображения" />
+	<label commandName="lclzTSplineEditByCurveDesc1" devLabel="Manipulates T-Spline edges using a driving curve." translation="Управляет рёбрами Т-сплайна с помощью движущейся кривой." />
+	<label commandName="lclzTSplineEditByCurveDesc2" devLabel="Select edges to create a driving curve. Move the control points to adjust the shape of the T-Spline edges." translation="Выберите рёбра, чтобы создать кривую движения. Переместите контрольные точки, чтобы настроить форму рёбер Т-сплайна." />
+	<label commandName="lclzTSplineEditByCurveTipsAndTricksTips" devLabel="The driving curve appears when at least two continuous edges are selected. You can adjust the rotation and scale settings when you select at least two control points of the driving curve." translation="Кривая движения появляется, когда выбраны как минимум два непрерывных рёбра. Вы можете настроить параметры вращения и масштаба, выбрав как минимум две контрольные точки кривой движения." />
+	<label commandName="lclzTSplineEditByCurveTipsAndTricksTitle" devLabel="Edit By Curve Information" translation="Редактировать по информации о кривой" />
+	<label commandName="lclzTSplineEditDesc1" devLabel="Manipulates faces, edges and vertices with transform, scale and rotate editing." translation="Управляет гранями, рёбрами и вершинами с помощью преобразования, масштабирования и вращения." />
+	<label commandName="lclzTSplineEditDesc2" devLabel="Select faces, edges, or vertices to enable the manipulator. Double click a face or edge to select a loop." translation="Выберите грани, ребра или вершины, чтобы включить манипулятор. Дважды щелкните грань или ребро, чтобы выбрать контур." />
+	<label commandName="lclzTSplineEditTipsAndTricksDesc" devLabel="Hold the Alt key and drag a manipulator to insert new geometry based on the action." translation="Удерживайте клавишу Alt и перетащите манипулятор, чтобы вставить новую геометрию на основе действия." />
+	<label commandName="lclzTSplineEditTipsAndTricksTips" devLabel="Select faces, edges, or vertices to enable the manipulator. Double click a face or edge to select a loop." translation="Выберите грани, ребра или вершины, чтобы включить манипулятор. Дважды щелкните грань или ребро, чтобы выбрать контур." />
+	<label commandName="lclzTSplineEditTipsAndTricksTitle" devLabel="Edit Form Information" translation="Редактировать информацию о форме" />
+	<label commandName="lclzTSplineEraseAndFillDesc1" devLabel="Deletes a part of connected T-Spline geometry and fills new gaps with faces. You can use this to remove struts or bridges." translation="Удаляет часть связанной геометрии Т-сплайна и заполняет новые промежутки гранями. Вы можете использовать это для снятия стоек или мостов." />
+	<label commandName="lclzTSplineEraseAndFillDesc2" devLabel="Select the faces to erase and select fill type." translation="Выберите грани, которые нужно стереть, и выберите тип заливки." />
+	<label commandName="lclzTSplineEraseAndFillTipsAndTricksTips" devLabel="Select the faces to erase and set the fill type." translation="Выберите грани, которые нужно стереть, и установите тип заливки." />
+	<label commandName="lclzTSplineEraseAndFillTipsAndTricksTitle" devLabel="Erase and Fill Information" translation="Стереть и заполнить информацию" />
+	<label commandName="lclzTSplineExtrude1" devLabel="Creates or modifies a T-Spline body by adding faces along a vector." translation="Создает или изменяет тело Т-образного сплайна путем добавления граней вдоль вектора." />
+	<label commandName="lclzTSplineExtrude2" devLabel="Select sketch curves, profiles or faces. Use the manipulators or input fields to specify the distance and number of faces." translation="Выберите кривые эскиза, профили или грани. Используйте манипуляторы или поля ввода, чтобы указать расстояние и количество граней." />
+	<label commandName="lclzTSplineExtrudeTipsAndTricksDesc" devLabel="Set the Spacing setting to Curvature to add faces in areas of higher curvature." translation="Установите для параметра «Интервал» значение «Кривизна», чтобы добавить грани в областях с большей кривизной." />
+	<label commandName="lclzTSplineExtrudeTipsAndTricksTips" devLabel="Select sketch curves, profiles or faces.  Use the manipulators or input fields to specify the distance and number of faces." translation="Выберите кривые эскиза, профили или грани.  Используйте манипуляторы или поля ввода, чтобы указать расстояние и количество граней." />
+	<label commandName="lclzTSplineExtrudeTipsAndTricksTitle" devLabel="Extrude Information" translation="Выдавливание информации" />
+	<label commandName="lclzTSplineFillHoleDesc1" devLabel="Fills an internal hole in T-Spline body." translation="Заполняет внутреннее отверстие в корпусе Т-образного шлица." />
+	<label commandName="lclzTSplineFillHoleDesc2" devLabel="Select the edge of the hole and set the fill type." translation="Выберите ребро отверстия и установите тип заливки." />
+	<label commandName="lclzTSplineFillHoleTipsAndTricksTips" devLabel="Select the edge of the hole and set the fill type." translation="Выберите ребро отверстия и установите тип заливки." />
+	<label commandName="lclzTSplineFillHoleTipsAndTricksTitle" devLabel="Fill Hole Information" translation="Информация о заполнении отверстия" />
+	<label commandName="lclzTSplineFlattenSubDEdgeDesc1" devLabel="Projects vertices to a best fit or user defined plane." translation="Проецирует вершины на наиболее подходящую или заданную пользователем плоскость." />
+	<label commandName="lclzTSplineFlattenSubDEdgeDesc2" devLabel="Select the vertices and/or tangency handles to flatten." translation="Выберите вершины и/или маркеры касания для выравнивания." />
+	<label commandName="lclzTSplineFlattenTipsAndTricksTips" devLabel="To easily see the effect of Flatten Type, use Box Display for Control Points and Smooth Display for Surface Points. Valid selection types for Plane are a work plane and planar B-rep face." translation="Чтобы легко увидеть эффект «Сглаживания текста», используйте «Отображение прямоугольника» для контрольных точек и «Сглаживание отображения» для точек поверхности. Допустимыми типами выбора для плоскости являются рабочая плоскость и плоская грань B-rep." />
+	<label commandName="lclzTSplineFlattenTipsAndTricksTitle" devLabel="Flatten Information" translation="Сгладить информацию" />
+	<label commandName="lclzTSplineFreezeCmd1" devLabel="Freezes faces and edges on the model to prevent accidental changes." translation="Замораживает грани и рёбра модели, чтобы предотвратить случайные изменения." />
+	<label commandName="lclzTSplineFreezeCmd2" devLabel="Select faces or edges to freeze." translation="Выберите грани или ребра, которые нужно заморозить." />
+	<label commandName="lclzTSplineFreezeCmdTipsAndTricksTips" devLabel="Select faces or edges to freeze them." translation="Выберите грани или ребра, чтобы заморозить их." />
+	<label commandName="lclzTSplineFreezeCmdTipsAndTricksTitle" devLabel="Freeze Information" translation="Информация о заморозке" />
+	<label commandName="lclzTSplineImportDesc1" devLabel="Inserts a T-Spline Mesh (TSM) file as a single T-Spline body or a T-Spline Scene (TSS) file as one or more T-Spline bodies." translation="Вставляет файл сетки Т-сплайна (TSM) как одно тело Т-сплайна или файл сцены Т-сплайна (TSS) как одно или несколько тел Т-сплайна." />
+	<label commandName="lclzTSplineImportDesc2" devLabel="Select the TSM or TSS file you want to insert, then click Open. The T-Spline bodies display in the canvas and Browser and you can use the Form tools to edit them." translation="Выберите файл TSM или TSS, который вы хотите вставить, затем нажмите «Открыть». Тела T-сплайна отображаются на холсте и в браузере, и вы можете использовать инструменты формы для их редактирования." />
+	<label commandName="lclzTSplineInsertEdgeDesc1" devLabel="Inserts edges at a specified position from the original edge." translation="Вставляет рёбра в указанной позиции от исходного рёбра." />
+	<label commandName="lclzTSplineInsertEdgeDesc2" devLabel="Select an edge or double click to select a loop." translation="Выберите ребро или дважды щелкните, чтобы выбрать петлю." />
+	<label commandName="lclzTSplineInsertEdgeTipsAndTricksTips" devLabel="Select an edge or double click to select a loop then spedify the position of the new edge." translation="Выберите ребро или дважды щелкните, чтобы выбрать контур, а затем укажите положение нового ребра." />
+	<label commandName="lclzTSplineInsertEdgeTipsAndTricksTitle" devLabel="Insert Edge Information" translation="Вставить информацию о рёбрах" />
+	<label commandName="lclzTSplineInsertPointDesc1" devLabel="Inserts an edge by selecting two points." translation="Вставляет ребро, выбирая две точки." />
+	<label commandName="lclzTSplineInsertPointDesc2" devLabel="Select a point on an edge to start. Continue selecting points on additional edges to divide multiple faces." translation="Выберите точку на ребре, чтобы начать. Продолжайте выбирать точки на дополнительных ребрах, чтобы разделить несколько граней." />
+	<label commandName="lclzTSplineInsertPointTipsAndTricksTips" devLabel="Select a point on an edge to start. Continue selecting points on additional edges to divide multiple faces." translation="Выберите точку на ребре, чтобы начать. Продолжайте выбирать точки на дополнительных ребрах, чтобы разделить несколько граней." />
+	<label commandName="lclzTSplineInsertPointTipsAndTricksTitle" devLabel="Insert Point Information" translation="Вставить информацию о точке" />
+	<label commandName="lclzTSplineInternalCircularSymmetry1" devLabel="Creates circular symmetry with the elements of a T-Spline body." translation="Создает круговую симметрию с элементами тела T-Spline." />
+	<label commandName="lclzTSplineInternalCircularSymmetry2" devLabel="Select a face on the body then select the number of symmetry lines." translation="Выберите грань на теле, затем выберите количество линий симметрии." />
+	<label commandName="lclzTSplineInternalCircularTipsAndTricksTips" devLabel="Select a face on the body then select the number of symmetry lines." translation="Выберите грань на теле, затем выберите количество линий симметрии." />
+	<label commandName="lclzTSplineInternalCircularTipsAndTricksTitle" devLabel="Circular Internal Information" translation="Циркулярная внутренняя информация" />
+	<label commandName="lclzTSplineInternalMirrorSymmetry1" devLabel="Creates a mirror symmetry with the elements of a T-Spline body." translation="Создает зеркальную симметрию с элементами тела T-Spline." />
+	<label commandName="lclzTSplineInternalMirrorSymmetry2" devLabel="Select a face on each side of the body. If needed select edges on each side, then vertices." translation="Выберите грань на каждой стороне тела. Если необходимо, выберите ребра с каждой стороны, затем вершины." />
+	<label commandName="lclzTSplineInternalMirrorTipsAndTricksTips" devLabel="Select a face on each side of the body. If needed select edges on each side, then vertices." translation="Выберите грань на каждой стороне тела. Если необходимо, выберите ребра с каждой стороны, затем вершины." />
+	<label commandName="lclzTSplineInternalMirrorTipsAndTricksTitle" devLabel="Mirror Internal Information" translation="Зеркальная внутренняя информация" />
+	<label commandName="lclzTSplineInterpolateSubDDesc1" devLabel="Switches the location of the surface and the control points to improve fitting. Select whether to move the control points to the surface or the surface to the control points." translation="Меняет расположение поверхности и контрольных точек для улучшения подгонки. Выберите, следует ли переместить контрольные точки на поверхность или поверхность в контрольные точки." />
+	<label commandName="lclzTSplineInterpolateSubDDesc2" devLabel="Select the body then set whether you are moving control points or surface points." translation="Выберите тело, затем укажите, перемещаете ли вы контрольные точки или точки поверхности." />
+	<label commandName="lclzTSplineInterpolateTipsAndTricksTips" devLabel="Select the body then set whether you are moving control points or surface points." translation="Выберите тело, затем укажите, перемещаете ли вы контрольные точки или точки поверхности." />
+	<label commandName="lclzTSplineInterpolateTipsAndTricksTitle" devLabel="Interpolate Information" translation="Интерполировать информацию" />
+	<label commandName="lclzTSplineIsolateSymmetry1" devLabel="Prevents symmetric transformations from being applied to the selected vertex, edge or face." translation="Предотвращает применение симметричных преобразований к выбранной вершине, ребру или грани." />
+	<label commandName="lclzTSplineIsolateSymmetry2" devLabel="Select the faces, edges, or vertices to remove symmetry from." translation="Выберите грани, ребра или вершины, из которых требуется удалить симметрию." />
+	<label commandName="lclzTSplineIsolateSymmetryTipsAndTricksTips" devLabel="Select the faces, edges, or vertices to remove symmetry from." translation="Выберите грани, ребра или вершины, из которых требуется удалить симметрию." />
+	<label commandName="lclzTSplineIsolateSymmetryTipsAndTricksTitle" devLabel="Isolate Symmetry Information" translation="Изолировать информацию о симметрии" />
+	<label commandName="lclzTSplineMakeUniformDesc1" devLabel="Evenly distributes the angles at the intersection of star points and makes faces as uniform as possible." translation="Равномерно распределяет углы в местах пересечения звездных точек и делает грани максимально однородными." />
+	<label commandName="lclzTSplineMakeUniformDesc2" devLabel="Select a T-Spline body to make uniform." translation="Выберите тело T-Spline, чтобы сделать его однородным." />
+	<label commandName="lclzTSplineMakeUniformTipsAndTricksTips" devLabel="This tool may change the shape of the T-Spline body if it contains non-uniform edges." translation="Этот инструмент может изменить форму тела Т-образного сплайна, если оно содержит неоднородные рёбра." />
+	<label commandName="lclzTSplineMakeUniformTipsAndTricksTitle" devLabel="Make Uniform Information" translation="Сделайте унифицированную информацию" />
+	<label commandName="lclzTSplineMatchDesc1" devLabel="Aligns the edges of a T-Spline body with sketch curves or edges on a solid or surface body." translation="Выравнивает рёбра тела Т-образного сплайна с кривыми эскиза или рёбрами твердого тела или тела-поверхности." />
+	<label commandName="lclzTSplineMatchDesc2" devLabel="Select the T-Spline edges, then select the sketch curves or edges on a solid or surface body to match." translation="Выберите ребра Т-образного сплайна, затем выберите кривые эскиза или кромки твердого тела или тела-поверхности для соответствия." />
+	<label commandName="lclzTSplineMatchTipsAndTricksTips" devLabel="Use the &lt;b&gt;Spacing&lt;/b&gt; settings to control the distribution of control points along the match edge." translation="Используйте настройки &lt;b&gt; Spacing &lt;/b&gt; для управления распределением контрольных точек вдоль рёбра совпадения." />
+	<label commandName="lclzTSplineMatchTipsAndTricksTitle" devLabel="Match Information" translation="Информация о матче" />
+	<label commandName="lclzTSplineMergeEdgeDesc1" devLabel="Aligns the first set of selected edges to a second set of selected edges." translation="Выравнивает первый набор выбранных ребер по второму набору выбранных ребер." />
+	<label commandName="lclzTSplineMergeEdgeDesc2" devLabel="Select the first set of edges then the second set of edges." translation="Выберите первый набор ребер, затем второй набор ребер." />
+	<label commandName="lclzTSplineMergeEdgeTipsAndTricksTitle" devLabel="Merge Edge Information" translation="Объединить информацию о рёбрах" />
+	<label commandName="lclzTSplinePipeTipsAndTricksDesc" devLabel="In Sections, click points on the path to make local diameter changes. In End Types, select open ends to change their shape. In Segments, define the number of faces between pipe sections." translation="В разделе «Сечения» щелкните точки на пути, чтобы внести локальные изменения диаметра. В разделе «Типы концов» выберите открытые концы, чтобы изменить их форму. В разделе «Сегменты» определите количество граней между секциями трубы." />
+	<label commandName="lclzTSplinePipeTipsAndTricksTips" devLabel="Select the input path, specify the global diameter then modify sections, paths, and the number of faces." translation="Выберите входной путь, укажите общий диаметр, затем измените сечения, пути и количество граней." />
+	<label commandName="lclzTSplinePipeTipsAndTricksTitle" devLabel="Pipe Information" translation="Информация о трубе" />
+	<label commandName="lclzTSplinePlaneTipsAndTricks1Desc" devLabel="Mirror allows you to maintain symmetry in subsequent modeling edits" translation="Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplinePlaneTipsAndTricksTips" devLabel="Select a plane and draw a rectangle.  Use the manipulators or input fields to specify the number of faces." translation="Выберите плоскость и нарисуйте прямоугольник.  Используйте манипуляторы или поля ввода, чтобы указать количество граней." />
+	<label commandName="lclzTSplinePlaneTipsAndTricksTitle" devLabel="Plane Information" translation="Информация о самолете" />
+	<label commandName="lclzTSplinePrimitiveBox1" devLabel="Creates a T-Spline box." translation="Создает параллелепипед Т-сплайна." />
+	<label commandName="lclzTSplinePrimitiveBox2" devLabel="Select a plane and draw a rectangle.  Use the manipulators or input fields to specify the height and number of faces." translation="Выберите плоскость и нарисуйте прямоугольник.  Используйте манипуляторы или поля ввода, чтобы указать высоту и количество граней." />
+	<label commandName="lclzTSplinePrimitiveCylinder1" devLabel="Creates a T-Spline cylinder." translation="Создает цилиндр с Т-образным сплайном." />
+	<label commandName="lclzTSplinePrimitiveCylinder2" devLabel="Select a plane and draw a circle.  Use the manipulators or input fields to specify the height and number of faces." translation="Выберите плоскость и нарисуйте круг.  Используйте манипуляторы или поля ввода, чтобы указать высоту и количество граней." />
+	<label commandName="lclzTSplinePrimitivePipe1" devLabel="Manages the creation of complex topologies base on selected curves. Paths can be sketch geometry and edges of bodies." translation="Управляет созданием сложных топологий на основе выбранных кривых. Путями могут быть геометрия эскиза и рёбра тел." />
+	<label commandName="lclzTSplinePrimitivePipe2" devLabel="Select the input path, specify the global diameter then modify sections, paths, and the number of faces." translation="Выберите входной путь, укажите общий диаметр, затем измените сечения, пути и количество граней." />
+	<label commandName="lclzTSplinePrimitivePlane1" devLabel="Creates a T-Spline plane." translation="Создает плоскость Т-сплайна." />
+	<label commandName="lclzTSplinePrimitivePlane2" devLabel="Select a plane and draw a rectangle. Use the manipulators or input fields to specify the height and number of faces." translation="Выберите плоскость и нарисуйте прямоугольник. Используйте манипуляторы или поля ввода, чтобы указать высоту и количество граней." />
+	<label commandName="lclzTSplinePrimitiveQuadBall1" devLabel="Creates a T-Spline quadball." translation="Создает четырехугольник T-Spline." />
+	<label commandName="lclzTSplinePrimitiveQuadBall2" devLabel="Select a plane then a center point for the sphere.  Use the manipulators or input fields to specify the diameter and number of faces." translation="Выберите плоскость, затем центральную точку сферы.  Используйте манипуляторы или поля ввода, чтобы указать диаметр и количество граней." />
+	<label commandName="lclzTSplinePrimitiveSphere1" devLabel="Creates a T-Spline sphere." translation="Создает сферу Т-сплайна." />
+	<label commandName="lclzTSplinePrimitiveSphere2" devLabel="Select a plane then a center point for the sphere.  Use the manipulators or input fields to specify the diameter and number of faces." translation="Выберите плоскость, затем центральную точку сферы.  Используйте манипуляторы или поля ввода, чтобы указать диаметр и количество граней." />
+	<label commandName="lclzTSplinePrimitiveTorus1" devLabel="Creates a T-Spline torus." translation="Создает тор T-Spline." />
+	<label commandName="lclzTSplinePrimitiveTorus2" devLabel="Select a plane and draw a circle.  Use the manipulators or input fields to specify major and minor diameters and the number of faces." translation="Выберите плоскость и нарисуйте круг.  Используйте манипуляторы или поля ввода, чтобы указать большой и меньший диаметры, а также количество граней." />
+	<label commandName="lclzTSplinePullSubDDesc1" devLabel="Snaps selected T-Spline vertices to a face or surface. The vertices could be control points or surface points." translation="Привязывает выбранные вершины T-сплайна к грани или поверхности. Вершины могут быть контрольными точками или точками поверхности." />
+	<label commandName="lclzTSplinePullSubDDesc2" devLabel="Select the vertices to move and the vertices will automatically move to the nearest body." translation="Выберите вершины для перемещения, и вершины автоматически переместятся к ближайшему телу." />
+	<label commandName="lclzTSplinePullTipsAndTricksTips" devLabel="Select the vertices to move and the vertices will automatically move to the nearest body." translation="Выберите вершины для перемещения, и вершины автоматически переместятся к ближайшему телу." />
+	<label commandName="lclzTSplinePullTipsAndTricksTitle" devLabel="Pull Information" translation="Получить информацию" />
+	<label commandName="lclzTSplineQuadBallTipsAndTricksDesc" devLabel="The Quadball is approximately a sphere with no polar points. Mirror allows you to maintain symmetry in subsequent modeling edits." translation="Квадбол представляет собой примерно сферу без полярных точек. Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineQuadBallTipsAndTricksTips" devLabel="Select a plane then a center point for the sphere.  Use the manipulators or input fields to specify the diameter and number of faces." translation="Выберите плоскость, затем центральную точку сферы.  Используйте манипуляторы или поля ввода, чтобы указать диаметр и количество граней." />
+	<label commandName="lclzTSplineQuadBallTipsAndTricksTitle" devLabel="Quadball Information" translation="Информация о квадроболе" />
+	<label commandName="lclzTSplineReflectionCircularSymmetry1" devLabel="Create specified number of duplicate bodies around a selected axis." translation="Создайте указанное количество дубликатов тел вокруг выбранной оси." />
+	<label commandName="lclzTSplineReflectionCircularSymmetry2" devLabel="Select the body to copy then select the axis to revolve around." translation="Выберите тело для копирования, затем выберите ось для вращения." />
+	<label commandName="lclzTSplineReflectionCircularTipsAndTricksTips" devLabel="Select the body to copy then select the axis to revolve around." translation="Выберите тело для копирования, затем выберите ось для вращения." />
+	<label commandName="lclzTSplineReflectionCircularTipsAndTricksTitle" devLabel="Circular Duplicate Information" translation="Круговая дублирующая информация" />
+	<label commandName="lclzTSplineReflectionMirrorSymmetry1" devLabel="Create a duplicate body mirrored across a specified plane." translation="Создайте дубликат тела, зеркально отраженный в указанной плоскости." />
+	<label commandName="lclzTSplineReflectionMirrorSymmetry2" devLabel="Select the body to copy then select the mirror plane." translation="Выберите тело для копирования, затем выберите зеркальную плоскость." />
+	<label commandName="lclzTSplineReflectionMirrorTipsAndTricksTips" devLabel="Select the body to copy then select the mirror plane." translation="Выберите тело для копирования, затем выберите зеркальную плоскость." />
+	<label commandName="lclzTSplineReflectionMirrorTipsAndTricksTitle" devLabel="Mirror Duplicate Information" translation="Зеркальное дублирование информации" />
+	<label commandName="lclzTSplineRepairBodyDesc1" devLabel="Analyzes the T-Spline body and displays information about the mesh. Corrects Error T and Error Star conditions." translation="Анализирует тело T-Spline и отображает информацию о сетке. Исправляет состояния Error T и Error Star." />
+	<label commandName="lclzTSplineRepairBodyDesc2" devLabel="Select the body to analyze." translation="Выберите тело для анализа." />
+	<label commandName="lclzTSplineRepairBodyTipsAndTricksTips" devLabel="Select the body to analyze. This command can be used to evaluate a body without repairing or making any changes." translation="Выберите тело для анализа. Эту команду можно использовать для оценки тела без ремонта или внесения каких-либо изменений." />
+	<label commandName="lclzTSplineRepairBodyTipsAndTricksTitle" devLabel="Repair Body Information" translation="Информация о ремонте кузова" />
+	<label commandName="lclzTSplineRevolve1" devLabel="Creates a T-Spline body by revolving edges or sketch geometry around a selected axis." translation="Создает тело Т-образного сплайна путем вращения кромок или геометрии эскиза вокруг выбранной оси." />
+	<label commandName="lclzTSplineRevolve2" devLabel="Select sketch curves, profiles, planar faces, or edges then select the axis to revolve around. Use the manipulators or input fields to specify the number of faces." translation="Выберите кривые эскиза, профили, плоские грани или ребра, а затем выберите ось для вращения. Используйте манипуляторы или поля ввода, чтобы указать количество граней." />
+	<label commandName="lclzTSplineRevolveTipsAndTricksDesc" devLabel="Set the Spacing setting to Curvature to add faces in areas of higher curvature. Circular Symmetry allows you to maintain symmetry in subsequent modeling edits" translation="Установите для параметра «Интервал» значение «Кривизна», чтобы добавить грани в областях с большей кривизной. Круговая симметрия позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineRevolveTipsAndTricksTips" devLabel="Select sketch curves, profiles, planar faces, or edges then select the axis to revolve around. Use the manipulators or input fields to specify the number of faces." translation="Выберите кривые эскиза, профили, плоские грани или ребра, а затем выберите ось для вращения. Используйте манипуляторы или поля ввода, чтобы указать количество граней." />
+	<label commandName="lclzTSplineRevolveTipsAndTricksTitle" devLabel="Revolve Information" translation="Информация о вращении" />
+	<label commandName="lclzTSplineSlideEdgeDesc1" devLabel="Moves the selected edge along the control polygon." translation="Перемещает выбранное ребро вдоль управляющего многоугольника." />
+	<label commandName="lclzTSplineSlideEdgeDesc2" devLabel="Select the edges then specify the new position." translation="Выберите рёбра, затем укажите новое положение." />
+	<label commandName="lclzTSplineSlideEdgeTipsAndTricksTitle" devLabel="Slide Edge Information" translation="Информация о краю слайда" />
+	<label commandName="lclzTSplineSmoothDesc1" devLabel="Smoothes an area of the T-Spline geometry." translation="Сглаживает область геометрии Т-сплайна." />
+	<label commandName="lclzTSplineSmoothDesc2" devLabel="Select the faces to smooth and the smoothing rate." translation="Выберите грани для сглаживания и скорость сглаживания." />
+	<label commandName="lclzTSplineSmoothTipsAndTricksTips" devLabel="Select around the desired area and play with the smoothing rate for desired result. Change the smoothing rate to see results in real-time." translation="Выделите нужную область и поиграйте со скоростью сглаживания для достижения желаемого результата. Измените скорость сглаживания, чтобы увидеть результаты в режиме реального времени." />
+	<label commandName="lclzTSplineSmoothTipsAndTricksTitle" devLabel="Smooth Information" translation="Плавная информация" />
+	<label commandName="lclzTSplineSphereTipsAndTricksDesc" devLabel="Reducing the number of faces below 8 or 4 in either directioin, the body will no longer be spherical. Mirror allows you to maintain symmetry in subsequent modeling edits." translation="Уменьшив количество граней ниже 8 или 4 в любом направлении, тело перестанет быть сферическим. Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineSphereTipsAndTricksTips" devLabel="Select a plane then a center point for the sphere.  Use the manipulators or input fields to specify the diameter and number of faces." translation="Выберите плоскость, затем центральную точку сферы.  Используйте манипуляторы или поля ввода, чтобы указать диаметр и количество граней." />
+	<label commandName="lclzTSplineSphereTipsAndTricksTitle" devLabel="Sphere Information" translation="Информация о сфере" />
+	<label commandName="lclzTSplineStraightenDesc1" devLabel="Straightens vertices to a best fit line, an existing line, or a line through two selected points." translation="Выпрямляет вершины до линии наилучшего соответствия, существующей линии или линии, проходящей через две выбранные точки." />
+	<label commandName="lclzTSplineStraightenDesc2" devLabel="Select the direction type, select a line or two points to define the line, then select the vertices or tangency handles to straighten." translation="Выберите тип направления, выберите линию или две точки, чтобы определить линию, затем выберите вершины или маркеры касания для выпрямления." />
+	<label commandName="lclzTSplineStraightenTipsAndTricksTips" devLabel="Adjust the Display Mode to see the effect of each Straighten Type more easily. Use Box Display for Control Points and Smooth Display for Surface Points." translation="Настройте режим отображения, чтобы легче увидеть эффект каждого типа выпрямления. Используйте прямоугольное отображение для контрольных точек и плавное отображение для точек поверхности." />
+	<label commandName="lclzTSplineStraightenTipsAndTricksTitle" devLabel="Straighten Information" translation="Выпрямить информацию" />
+	<label commandName="lclzTSplineSubsetDesc1" devLabel="Divides one or more faces into a subset of faces." translation="Делит одно или несколько граней на подмножество граней." />
+	<label commandName="lclzTSplineSubsetDesc2" devLabel="Select T-Spline faces to divide, then select the Insert Mode and adjust the number of faces to divide selected faces into. Optionally for Simple Mode, check Object Snap and specify the Offset distance." translation="Выберите грани Т-сплайна для разделения, затем выберите режим вставки и настройте количество граней, на которые нужно разделить выбранные грани. При необходимости для простого режима установите флажок «Объектная привязка» и укажите расстояние смещения." />
+	<label commandName="lclzTSplineSubsetTipsAndTricksTips" devLabel="If you select only quadrilateral faces, you can specify the number of faces along both the width and length. Otherwise, you can specify an equal number of faces to divide into along each edge." translation="Если вы выбираете только четырехугольные грани, вы можете указать количество граней как по ширине, так и по длине. В противном случае вы можете указать одинаковое количество граней для разделения вдоль каждого рёбра." />
+	<label commandName="lclzTSplineSubsetTipsAndTricksTitle" devLabel="Subdivide Information" translation="Разделить информацию" />
+	<label commandName="lclzTSplineSweep1" devLabel="Creates a T-Spline body by sweeping edges or sketch curves along a selected path." translation="Создает тело Т-образного сплайна путем сдвига кромок или рисования кривых вдоль выбранного пути." />
+	<label commandName="lclzTSplineSweep2" devLabel="Select sketch curves or profiles then select the path to sweep along.  Use the manipulators or input fields to specify percentage length of the path and the number of faces." translation="Выберите кривые или профили эскиза, затем выберите путь для перемещения.  Используйте манипуляторы или поля ввода, чтобы указать процентную длину пути и количество граней." />
+	<label commandName="lclzTSplineSweepTipsAndTricksDesc" devLabel="Set Curvature in the Spacing setting to add faces in areas of higher curvature. Changing the Orientation will affect the topology of your geometry." translation="Установите кривизну в настройке «Интервал», чтобы добавить грани в областях с большей кривизной. Изменение ориентации повлияет на топологию вашей геометрии." />
+	<label commandName="lclzTSplineSweepTipsAndTricksTips" devLabel="Select sketch curves or profiles then select the path to sweep along.  Use the manipulators or input fields to specify percentage length of the path and the number of faces." translation="Выберите кривые или профили эскиза, затем выберите путь для перемещения.  Используйте манипуляторы или поля ввода, чтобы указать процентную длину пути и количество граней." />
+	<label commandName="lclzTSplineSweepTipsAndTricksTitle" devLabel="Sweep Information" translation="Информация о проверке" />
+	<label commandName="lclzTSplineThickenDesc1" devLabel="Creates a body offset." translation="Создает смещение тела." />
+	<label commandName="lclzTSplineThickenDesc2" devLabel="Select the body then set the thickness and end treatments." translation="Выберите тело, затем установите толщину и обработку концов." />
+	<label commandName="lclzTSplineThickenTipsAndTricksTips" devLabel="Select the body then set the thickness and end treatments." translation="Выберите тело, затем установите толщину и обработку концов." />
+	<label commandName="lclzTSplineThickenTipsAndTricksTitle" devLabel="Thicken Information" translation="Сгущать информацию" />
+	<label commandName="lclzTSplineToggleTessModeDesc1" devLabel="Sets the body display to smooth, box, or control frame. Smooth shows the actual model. Box displays only the control framework. Control frame displays the framework and the actual model." translation="Устанавливает отображение тела в режим сглаживания, прямоугольника или рамки управления. Smooth показывает реальную модель. В поле отображается только структура управления. В рамке управления отображается каркас и фактическая модель." />
+	<label commandName="lclzTSplineToggleTessModeDesc2" devLabel="Select the desired display mode. If there is more than one T-Spline body, you need to select the body to change the display." translation="Выберите нужный режим отображения. Если имеется более одного тела T-Spline, вам необходимо выбрать тело, чтобы изменить отображение." />
+	<label commandName="lclzTSplineTorusTipsAndTricks1Desc" devLabel="Reducing the number of faces below 8 in either directioin, the body will no longer be round. Mirror allows you to maintain symmetry in subsequent modeling edits." translation="Уменьшив количество граней ниже 8 в любом направлении, тело перестанет быть круглым. Зеркало позволяет сохранять симметрию при последующих изменениях модели." />
+	<label commandName="lclzTSplineTorusTipsAndTricksTips" devLabel="Select a plane and draw a circle.  Use the manipulators or input fields to specify major and minor diameters and the number of faces." translation="Выберите плоскость и нарисуйте круг.  Используйте манипуляторы или поля ввода, чтобы указать большой и меньший диаметры, а также количество граней." />
+	<label commandName="lclzTSplineTorusTipsAndTricksTitle" devLabel="Torus Information" translation="Информация о Торе" />
+	<label commandName="lclzTSplineUnCreaseEdgeDesc1" devLabel="Restores previously creased edges to their original state." translation="Восстанавливает ранее смятые рёбра в исходное состояние." />
+	<label commandName="lclzTSplineUnCreaseEdgeDesc2" devLabel="Select creased edges to uncrease." translation="Выберите согнутые рёбра, чтобы их разгладить." />
+	<label commandName="lclzTSplineUnCreaseEdgeTipsAndTricksTips" devLabel="Select edges to uncrease." translation="Выберите рёбра, которые нужно развернуть." />
+	<label commandName="lclzTSplineUnCreaseEdgeTipsAndTricksTitle" devLabel="Uncrease Information" translation="Уменьшить информацию" />
+	<label commandName="lclzTSplineUnFreezeCmd1" devLabel="Unfreezes faces and edges that have previously been frozen." translation="Размораживает ранее замороженные грани и рёбра." />
+	<label commandName="lclzTSplineUnFreezeCmd2" devLabel="Select faces or edges to unfreeze." translation="Выберите грани или ребра, которые нужно разморозить." />
+	<label commandName="lclzTSplineUnFreezeCmdTipsAndTricksTips" devLabel="Select frozen faces or edges to unfreeze them." translation="Выберите замороженные грани или рёбра, чтобы разморозить их." />
+	<label commandName="lclzTSplineUnFreezeCmdTipsAndTricksTitle" devLabel="Unfreeze Information" translation="Разморозить информацию" />
+	<label commandName="lclzTSplineUnWeldDesc1" devLabel="Disconnects an edge or loop." translation="Отключает ребро или петлю." />
+	<label commandName="lclzTSplineUnWeldDesc2" devLabel="Select an edge or double click to select a loop. Hold Ctrl (Windows) or Command (Mac) to select multiple edges." translation="Выберите ребро или дважды щелкните, чтобы выбрать петлю. Удерживайте клавишу Ctrl (Windows) или Command (Mac), чтобы выбрать несколько ребер." />
+	<label commandName="lclzTSplineUnWeldTipsAndTricksTips" devLabel="Select an edge or double click to select a loop. Hold Ctrl (Windows) or Command (Mac) to select multiple edges." translation="Выберите ребро или дважды щелкните, чтобы выбрать петлю. Удерживайте клавишу Ctrl (Windows) или Command (Mac), чтобы выбрать несколько ребер." />
+	<label commandName="lclzTSplineUnWeldTipsAndTricksTitle" devLabel="UnWeld Information" translation="Информация о разварке" />
+	<label commandName="lclzTSplineWeldDesc1" devLabel="Joins two or more vertices." translation="Соединяет две или более вершины." />
+	<label commandName="lclzTSplineWeldDesc2" devLabel="Select two vertices to join. Window select vertices to weld within the specified tolerance." translation="Выберите две вершины для соединения. Окно выбора вершин для сварки в пределах указанного допуска." />
+	<label commandName="lclzTSplineWeldTipsAndTricksTips" devLabel="Select two vertices to join. Window select vertices to weld within the specified tolerance." translation="Выберите две вершины для соединения. Окно выбора вершин для сварки в пределах указанного допуска." />
+	<label commandName="lclzTSplineWeldTipsAndTricksTitle" devLabel="Weld Information" translation="Информация о сварных швах" />
+	<label commandName="matchShowPreview" devLabel="Preview" translation="Предпросмотр" />
+	<label commandName="multi" devLabel="Multi" translation="Мульти" />
+	<label commandName="nGonsFour" devLabel="Four Sides" translation="Четыре стороны" />
+	<label commandName="nGonsNonFour" devLabel="Multiple Sides" translation="Несколько сторон" />
+	<label commandName="planarCurveTooltip" devLabel="Check to create driving curve on a best fit plane" translation="Установите флажок, чтобы создать кривую движения на наиболее подходящей плоскости." />
+	<label commandName="positionalContinuityTooltip" devLabel="Applies G0 positional continuity
+across the match transition." translation="Применяет непрерывность положения G0
+во время перехода матча." />
+	<label commandName="previewTooltip" devLabel="Displays a preview of the
+matched T-Spline body over
+the original T-Spline body
+in the canvas." translation="Отображает предварительный просмотр
+подобранный корпус T-Spline поверх
+оригинальный корпус T-Spline
+в холсте." />
+	<label commandName="primitiveDiameter" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="primitiveDiameter1" devLabel="Diameter 1" translation="Диаметр 1" />
+	<label commandName="primitiveDiameterDimensionInput" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="primitiveHeightDimensionInput" devLabel="Height" translation="Высота" />
+	<label commandName="primitiveHeightSegmentInput" devLabel="Height Faces" translation="Высота грани" />
+	<label commandName="primitiveLatitudeSegmentInput" devLabel="Latitude Faces" translation="Широта грани" />
+	<label commandName="primitiveLengthDimensionInput" devLabel="Length" translation="Длина" />
+	<label commandName="primitiveLengthSegmentInput" devLabel="Length Faces" translation="Длина грани" />
+	<label commandName="primitiveLongitudeSegmentInput" devLabel="Longitude Faces" translation="Долгота грани" />
+	<label commandName="primitiveRingDimensionInput" devLabel="Diameter 2" translation="Диаметр 2" />
+	<label commandName="primitiveRingSegmentInput" devLabel="Diameter 2 Faces" translation="Диаметр 2 грани" />
+	<label commandName="primitiveSpanSegmentInput" devLabel="Span Faces" translation="Пролет граней" />
+	<label commandName="primitiveWidthDimensionInput" devLabel="Width" translation="Ширина" />
+	<label commandName="primitiveWidthSegmentInput" devLabel="Width Faces" translation="Ширина грани" />
+	<label commandName="profileSegmentInput" devLabel="Faces" translation="Грани" />
+	<label commandName="relativeDistance" devLabel="Offset Ratio" translation="Коэффициент смещения" />
+	<label commandName="retoOffsetDistanceInput" devLabel="Offset" translation="Смещение" />
+	<label commandName="reverseDirectionType" devLabel="Surface Points" translation="Точки поверхности" />
+	<label commandName="revolveRadiusSegmentInput" devLabel="Faces" translation="Грани" />
+	<label commandName="rotation" devLabel="Rotation" translation="Вращение" />
+	<label commandName="scale" devLabel="Scale" translation="Масштаб" />
+	<label commandName="selectNextBTNInput" devLabel="Select Next" translation="Выберите Далее" />
+	<label commandName="selectTSplineBodiesTooltip" devLabel="Select T-Spline bodies to make uniform." translation="Выберите тела Т-образного сплайна, чтобы сделать их однородными." />
+	<label commandName="selectTarget" devLabel="Select Targets" translation="Выберите цели" />
+	<label commandName="simpleMode" devLabel="Simple" translation="Простой" />
+	<label commandName="softDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="softGrowFaceCountInput" devLabel="Face Count" translation="Количество лиц" />
+	<label commandName="softManipInput" devLabel="Soft Modification" translation="Мягкая модификация" />
+	<label commandName="softRadiusInput1" devLabel="Radius1" translation="Радиус1" />
+	<label commandName="softRectLengthInput" devLabel="Length Face Count" translation="Длина Количество граней" />
+	<label commandName="softRectWidthInput" devLabel="Width Face Count" translation="Ширина Количество граней" />
+	<label commandName="softWeightInput" devLabel="Weight" translation="Вес" />
+	<label commandName="sourceEdgesTooltip" devLabel="Select T-Spline edges to match." translation="Выберите ребра Т-сплайна для соответствия." />
+	<label commandName="specifyFalloffTooltip" devLabel="Enables a falloff range to control
+how much of the T-Spline body is
+influenced by the match." translation="Включает диапазон спада для управления
+какая часть тела T-Spline
+под влиянием матча." />
+	<label commandName="specifyToleranceTooltip" devLabel="Enables a tolerance to control
+how closely the T-Spline edge
+adheres to the match edge." translation="Обеспечивает толерантность к контролю
+насколько близко кромка Т-образного сплайна
+прилегает к краю спички." />
+	<label commandName="subdivideCursorPromptFacesSelected" devLabel="Specify the number of faces to divide into
+or modify selection" translation="Укажите количество граней, на которые нужно разделить
+или изменить выбор" />
+	<label commandName="subdivideCursorPromptNoFacesSelected" devLabel="Select faces to divide" translation="Выберите грани для разделения" />
+	<label commandName="subdivideDlgTooltipExact" devLabel="Creates additional control points to maintain the shape of the T-Spline surface." translation="Создает дополнительные контрольные точки для сохранения формы поверхности Т-образного сплайна." />
+	<label commandName="subdivideDlgTooltipLengthFaces" devLabel="Specify the number of faces to divide into
+along the face length." translation="Укажите количество граней, на которые нужно разделить
+по длине грани." />
+	<label commandName="subdivideDlgTooltipObjSnap" devLabel="Moves the new vertices to the
+closest point on solid, surface,
+or mesh bodies in the canvas." translation="Перемещает новые вершины в
+ближайшая точка на твердой поверхности,
+или сетки тел на холсте." />
+	<label commandName="subdivideDlgTooltipOffset" devLabel="Offsets new vertices a a specified distance
+from the closest point on solid, surface,
+or mesh bodies in the canvas." translation="Смещает новые вершины на указанное расстояние
+из ближайшей точки на твердой поверхности,
+или сетки тел на холсте." />
+	<label commandName="subdivideDlgTooltipSideFaces" devLabel="Specify the number of faces to divide into
+along each side of the face." translation="Укажите количество граней, на которые нужно разделить
+вдоль каждой стороны грани." />
+	<label commandName="subdivideDlgTooltipSimple" devLabel="Creates the minimum number of control points to subdivide the face. The shape of the T-spline surface may change." translation="Создает минимальное количество контрольных точек для разделения грани. Форма поверхности Т-образного шграни может измениться." />
+	<label commandName="subdivideDlgTooltipTSplineFace" devLabel="Select T-Spline faces to divide" translation="Выберите грани Т-сплайна для разделения" />
+	<label commandName="subdivideDlgTooltipWidthFaces" devLabel="Specify the number of faces to divide into
+along the face width." translation="Укажите количество граней, на которые нужно разделить
+по ширине грани." />
+	<label commandName="surfaceCopy" devLabel="Copy" translation="Копировать" />
+	<label commandName="surfacePointsType" devLabel="Surface Points" translation="Точки поверхности" />
+	<label commandName="surfacePointsTypeTip" devLabel="Fits vertices on smooth surface to driving curve" translation="Подгоняет вершины на гладкой поверхности к кривой движения" />
+	<label commandName="sweepPathSegmentInput" devLabel="Faces" translation="Грани" />
+	<label commandName="sweepSegmentInput" devLabel="Faces" translation="Грани" />
+	<label commandName="tangencyWeightTooltip" devLabel="Increase or decrease the scale
+of influence that continuity has
+on the match transition." translation="Увеличить или уменьшить масштаб
+влияние, которое имеет преемственность
+о переходе матча." />
+	<label commandName="tangentChainTooltip" devLabel="Automatically selects
+tangent geometry." translation="Автоматически выбирает
+касательная геометрия." />
+	<label commandName="tangentContinuityTooltip" devLabel="Applies G1 tangent continuity
+across the match transition." translation="Применяет непрерывность касательной G1
+во время перехода матча." />
+	<label commandName="targetEdgesTooltip" devLabel="Select sketch curves or edges on
+a solid or surface body to match." translation="Выберите кривые или ребра эскиза на
+подходящее твердое или поверхностное тело." />
+	<label commandName="toleranceValueTooltip" devLabel="Specify a tolerance value to
+control how closely the T-Spline
+edge adheres to the match edge." translation="Укажите значение допуска, чтобы
+контролировать, насколько близко Т-сплайн
+ребро прилегает к краю спички." />
+	<label commandName="translation" devLabel="Translation" translation="Перевод" />
+	<label commandName="tsSplineInsertEdgePreviewInput" devLabel="Insert Location " translation="Вставить местоположение" />
+	<label commandName="tsSplineSlideEdgePreviewInput" devLabel="Slide Location " translation="Расположение слайда" />
+	<label commandName="tsSplineThicknessInput" devLabel="Thickness" translation="Толщина" />
+	<label commandName="uniformDistib" devLabel="Uniform" translation="Униформа" />
+	<label commandName="uniformDistibTip" devLabel="Distributes control points uniformly along curve" translation="Равномерно распределяет контрольные точки вдоль кривой." />
+	<label commandName="uniformSamplingTooltip" devLabel="Distributes control points
+evenly along the match edge." translation="Распределяет контрольные точки
+равномерно по краю спички." />
+	<label commandName="weldVertexOption" devLabel="Weld" translation="Сварка" />
+</Resource>

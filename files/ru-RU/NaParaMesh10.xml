@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Body" devLabel="Body" translation="Тело" />
+	<label commandName="ConversionFailed" devLabel="Conversion failed" translation="Преобразование не удалось" />
+	<label commandName="CreateComponentsFromMeshBodiesFeatureMissing" devLabel="Editing Feature for CreateComponentsFromBodies is missing." translation="Функция редактирования для CreateComponentsFromBodies отсутствует." />
+	<label commandName="CreateComponentsFromMeshBodiesMeshMissing" devLabel="Mesh Body for CreateComponentsFromBodies is missing." translation="Сетчатое тело для CreateComponentsFromBodies отсутствует." />
+	<label commandName="DeriveEntitiesCreateComponentsFromMeshBodiesIsNotSupported" devLabel="This operation is not supported for Derived entities, they will not participate in the operation." translation="Эта операция не поддерживается для производных объектов, они не будут участвовать в операции." />
+	<label commandName="Face Group" devLabel="Face Group" translation="Группа лиц" />
+	<label commandName="Faces" devLabel="Faces" translation="Грани" />
+	<label commandName="FailedDefectInspection" devLabel="Mesh defect inspection failed." translation="Проверка дефектов сетки не удалась." />
+	<label commandName="FailedMeshReplace" devLabel="Cannot modify mesh." translation="Невозможно изменить сетку." />
+	<label commandName="FailedParaMeshBoolean" devLabel="Cannot combine mesh bodies. Use Repair to ensure selected meshes are closed, oriented correctly, and have positive volume." translation="Невозможно объединить сетчатые тела. Используйте «Восстановить», чтобы убедиться, что выбранные сетки закрыты, правильно ориентированы и имеют положительный объем." />
+	<label commandName="FailedParaMeshDelete" devLabel="Cannot delete mesh body." translation="Невозможно удалить тело-сетку." />
+	<label commandName="FailedParaMeshExportOperation" devLabel="Cannot export mesh body. Select a different export format or save the file to a different location." translation="Невозможно экспортировать тело сетки. Выберите другой формат экспорта или сохраните файл в другом месте." />
+	<label commandName="FailedParaMeshFaceGroup" devLabel="Cannot generate face groups for mesh body." translation="Невозможно создать группы граней для тела-сетки." />
+	<label commandName="FailedParaMeshFaceGroupDelete" devLabel="Mesh body delete face groups command failed" translation="Не удалось выполнить команду удаления групп граней тела-сетки" />
+	<label commandName="FailedParaMeshFacetsDelete" devLabel="Mesh body delete faces command failed" translation="Не удалось выполнить команду удаления граней тела сетки." />
+	<label commandName="FailedParaMeshHollow" devLabel="Cannot shell mesh body. Adjust thickness or use Repair to ensure selected meshes are closed, oriented correctly, and have positive volume." translation="Невозможно обработать сетчатое тело. Отрегулируйте толщину или используйте «Восстановить», чтобы убедиться, что выбранные сетки закрыты, правильно ориентированы и имеют положительный объем." />
+	<label commandName="FailedParaMeshLattice" devLabel="Cannot lattice mesh body." translation="Невозможно создать решетчатую сетку тела." />
+	<label commandName="FailedParaMeshLatticeCmd" devLabel="Cannot lattice mesh body." translation="Невозможно создать решетчатую сетку тела." />
+	<label commandName="FailedParaMeshMerge" devLabel="Cannot combine mesh bodies with the Merge operation." translation="Невозможно объединить тела сетки с помощью операции «Объединить»." />
+	<label commandName="FailedParaMeshMergeFaceGroups" devLabel="Cannot combine face groups on mesh body. Use Generate Face Groups to regenerate a starting set of face groups." translation="Невозможно объединить группы лиц на сетчатом теле. Используйте «Создать группы лиц», чтобы восстановить начальный набор групп лиц." />
+	<label commandName="FailedParaMeshMeshToBREP" devLabel="Cannot convert mesh body to solid or surface body. Use Generate Face Groups or Direct Edit to align face groups to geometric features on the mesh body." translation="Невозможно преобразовать тело-сетку в твердое тело или тело-поверхность. Используйте «Создать группы граней» или «Прямое редактирование», чтобы выровнять группы граней по геометрическим элементам тела сетки." />
+	<label commandName="FailedParaMeshOperation" devLabel="Mesh interface operation failed." translation="Операция Mesh-интерфейса не удалась." />
+	<label commandName="FailedParaMeshOperationAssetAdapterMissing" devLabel="No Asset or AssetAdapter available. Save the design and restart." translation="Нет доступных активов или AssetAdapter. Сохраните дизайн и перезапустите." />
+	<label commandName="FailedParaMeshOperationCreate" devLabel="Cannot insert mesh body. The source file may be damaged." translation="Невозможно вставить сетчатое тело. Исходный файл может быть поврежден." />
+	<label commandName="FailedParaMeshOperationExtract" devLabel="Cannot separate regions of mesh body." translation="Невозможно разделить области сетчатого тела." />
+	<label commandName="FailedParaMeshPlaneCut" devLabel="Cannot complete plane cut of mesh body. Use Repair or Direct Edit to ensure mesh body does not intersect itself." translation="Невозможно выполнить плоский разрез сетчатого тела. Используйте «Восстановить» или «Прямое редактирование», чтобы гарантировать, что тело сетки не пересекает само себя." />
+	<label commandName="FailedParaMeshRangeCheck" devLabel="Parameter value is out of bounds" translation="Значение параметра выходит за пределы" />
+	<label commandName="FailedParaMeshReduce" devLabel="Cannot reduce mesh body or face groups. Use Repair to ensure selected meshes are closed, oriented correctly, and have positive volume." translation="Невозможно уменьшить сетку тела или группы граней. Используйте «Восстановить», чтобы убедиться, что выбранные сетки закрыты, правильно ориентированы и имеют положительный объем." />
+	<label commandName="FailedParaMeshRemesh" devLabel="Cannot remesh mesh body or face groups. Use Repair to ensure selected meshes are closed, oriented correctly, and have positive volume." translation="Невозможно повторно создать сетку тела или групп граней. Используйте «Восстановить», чтобы убедиться, что выбранные сетки закрыты, правильно ориентированы и имеют положительный объем." />
+	<label commandName="FailedParaMeshRemeshSeperateRegions" devLabel="Cannot remesh mesh body or face groups. Input selection of triangles may be disjoint, e.g. subareas of the selection not sharing an edge. Adjusting and sanitizing the input selection can help." translation="Невозможно повторно создать сетку тела или групп граней. Входной выбор треугольников может быть непересекающимся, например подобласти выделения, не имеющие общего рёбра. Может помочь настройка и очистка выбора входных данных." />
+	<label commandName="FailedParaMeshRemove" devLabel="Cannot remove mesh body." translation="Невозможно удалить сетчатое тело." />
+	<label commandName="FailedParaMeshRemoveFeature" devLabel="Cannot remove mesh body. Target mesh body does not exist." translation="Невозможно удалить сетчатое тело. Целевое тело сетки не существует." />
+	<label commandName="FailedParaMeshRepair" devLabel="Cannot repair mesh body. Try a different repair type." translation="Невозможно отремонтировать сетчатый корпус. Попробуйте другой тип ремонта." />
+	<label commandName="FailedParaMeshScaling" devLabel="Cannot scale mesh body. Adjust scale factor or X/Y/Z scale." translation="Невозможно масштабировать сетчатое тело. Отрегулируйте масштабный коэффициент или шкалу X/Y/Z." />
+	<label commandName="FailedParaMeshSmooth" devLabel="Cannot smooth mesh body or face groups. Use Repair to ensure selected meshes are closed, oriented correctly, and have positive volume." translation="Невозможно сгладить сетку тела или группы граней. Используйте «Восстановить», чтобы убедиться, что выбранные сетки закрыты, правильно ориентированы и имеют положительный объем." />
+	<label commandName="FailedParaMeshSmoothBoundary" devLabel="Cannot smooth mesh boundary. " translation="Невозможно сгладить границу сетки." />
+	<label commandName="FailedParaMeshTessellate" devLabel="Cannot tessellate solid or surface body to create mesh body." translation="Невозможно мозаику твердого тела или поверхностного тела для создания сетчатого тела." />
+	<label commandName="FailedParaMeshToBREP" devLabel="Cannot convert mesh body to solid or surface body. Use Generate Face Groups or Direct Edit to align face groups to geometric features on the mesh body." translation="Невозможно преобразовать тело-сетку в твердое тело или тело-поверхность. Используйте «Создать группы граней» или «Прямое редактирование», чтобы выровнять группы граней по геометрическим элементам тела сетки." />
+	<label commandName="FailedParaMeshToQuadMesh" devLabel="Cannot convert mesh body to quad mesh." translation="Невозможно преобразовать тело сетки в четырехугольную сетку." />
+	<label commandName="FailedParaMeshToTSpline" devLabel="Cannot convert mesh body to T-Spline body." translation="Невозможно преобразовать тело-сетку в тело T-Spline." />
+	<label commandName="FailedParameshBridge" devLabel="Cannot create a bridge." translation="Невозможно создать мост." />
+	<label commandName="FailedParameshBridgeMultipleBoundaries" devLabel="Cannot create a bridge: the regions contain multiple boundaries." translation="Невозможно создать мост: регионы содержат несколько границ." />
+	<label commandName="FailedParameshBridgeNoBoundaryEdges" devLabel="Cannot create a bridge: both regions must contain boundary edges." translation="Невозможно создать мост: обе области должны содержать граничные ребра." />
+	<label commandName="FailedParameshBridgeNoSeparateRegions" devLabel="Cannot create a bridge: the selection doesn't define two separate regions." translation="Невозможно создать мост: выделение не определяет две отдельные области." />
+	<label commandName="FeatuTextureTexture" devLabel="MeshTexture" translation="СеткаТекстура" />
+	<label commandName="FeatureBodyComp" devLabel="Body-&gt;Comp" translation="Тело-&gt;Комп." />
+	<label commandName="FeatureCalculateFaceGroups" devLabel="GenerateFaceGroups" translation="Создать группы лиц" />
+	<label commandName="FeatureCopyPasteMeshes" devLabel="CopyPasteMeshes" translation="КопироватьВставитьМеши" />
+	<label commandName="FeatureCreateMesh" devLabel="CreateMesh" translation="Создать сетку" />
+	<label commandName="FeatureCutPasteMeshes" devLabel="CutPasteMeshes" translation="ВырезатьВставитьМеши" />
+	<label commandName="FeatureMergeFaceGroups" devLabel="CombineFaceGroups" translation="Объединить группы лиц" />
+	<label commandName="FeatureMesh" devLabel="Base Mesh Feature" translation="Базовая сетка" />
+	<label commandName="FeatureMeshCombine" devLabel="MeshCombine" translation="MeshCombine" />
+	<label commandName="FeatureMeshExtract" devLabel="MeshSeparate" translation="СеткаОтдельная" />
+	<label commandName="FeatureMeshHollow" devLabel="MeshShell" translation="MeshShell" />
+	<label commandName="FeatureMeshPlaneCut" devLabel="MeshPlaneCut" translation="СеткаПлоскостиВырезать" />
+	<label commandName="FeatureMeshReduce" devLabel="MeshReduce" translation="MeshReduce" />
+	<label commandName="FeatureMeshRemesh" devLabel="MeshRemesh" translation="СеткаRemesh" />
+	<label commandName="FeatureMeshRemove" devLabel="MeshRemove" translation="СеткаУдалить" />
+	<label commandName="FeatureMeshRepair" devLabel="MeshRepair" translation="MeshRepair" />
+	<label commandName="FeatureMeshReverseNormals" devLabel="MeshReverseNormals" translation="СеткаReverseNormals" />
+	<label commandName="FeatureMeshScale" devLabel="Scale" translation="Масштаб" />
+	<label commandName="FeatureMeshSection" devLabel="MeshSection" translation="СеткаРаздел" />
+	<label commandName="FeatureMeshSmooth" devLabel="MeshSmooth" translation="MeshSmooth" />
+	<label commandName="FeatureMeshTessellate" devLabel="MeshTessellate" translation="СеткаТесселат" />
+	<label commandName="FeatureMeshToBREP" devLabel="Convert Mesh" translation="Преобразовать сетку" />
+	<label commandName="FeatureMeshToQuadMesh" devLabel="MeshToQuadMesh" translation="MeshToQuadMesh" />
+	<label commandName="FeatureModify" devLabel="Modify" translation="Изменить" />
+	<label commandName="FreeForm" devLabel="Free Form" translation="Свободная форма" />
+	<label commandName="General" devLabel="General" translation="Общие" />
+	<label commandName="ImportFailed" devLabel="Import failed" translation="Импорт не удался" />
+	<label commandName="MESH_SELECTION_OPTION_GROUP" devLabel="Modify Selection" translation="Изменить выделение" />
+	<label commandName="MESH_TARGET_BODY_REFERENCE_LOST" devLabel="Lost target body. Edit feature to reselect target body." translation="Потеряно тело цели. Отредактируйте объект, чтобы повторно выбрать целевое тело." />
+	<label commandName="MESH_TOOLBODY_REFERENCE_LOST" devLabel="Lost tool body. Edit feature to reselect tool body." translation="Потерян корпус инструмента. Отредактируйте элемент, чтобы повторно выбрать корпус инструмента." />
+	<label commandName="MeshBodyUnselectableTooltip" devLabel="%1% is Unselectable.&lt;br&gt;&lt;br&gt;Right-click &gt; Selectable to enable selection." translation="%1% не подлежит выбору. &lt;br&gt; &lt;br&gt; Щелкните правой кнопкой мыши &gt; Возможность выбора, чтобы включить выбор." />
+	<label commandName="MeshConversionNotCompleteWarning" devLabel="Not all facegroups of the mesh body could be converted. The generated solid or surface body is not complete. Try a different method for conversion or adjust the face groups to correspond better to geometric features of the mesh." translation="Не все грани сетчатого тела удалось преобразовать. Созданное твердое или поверхностное тело не является полным. Попробуйте другой метод преобразования или настройте группы граней, чтобы они лучше соответствовали геометрическим особенностям сетки." />
+	<label commandName="MeshDirectEditFailedMultiComponent" devLabel="Cannot directly edit mesh bodies in different components. Edit mesh bodies separately or move them into the same component." translation="Невозможно напрямую редактировать тела сетки в различных компонентах. Редактируйте тела сетки отдельно или перемещайте их в один компонент." />
+	<label commandName="MeshGenericReformError" devLabel="Mesh to T-Spline operation failed." translation="Не удалось выполнить операцию «Сетка в Т-сплайн»." />
+	<label commandName="MeshGenericTSplineError" devLabel="T-Spline operation failed." translation="Операция T-Spline не удалась." />
+	<label commandName="MeshNoParent" devLabel="Missing parent of mesh body. Try pasting mesh body again." translation="Отсутствует родительский элемент сетчатого тела. Попробуйте вставить тело сетки еще раз." />
+	<label commandName="MeshNoTimelineParent" devLabel="Parent of mesh body missing from timeline. Try pasting mesh body again." translation="Родитель тела сетки отсутствует на временной шкале. Попробуйте вставить тело сетки еще раз." />
+	<label commandName="MeshOperationCanceled" devLabel="Mesh operation canceled" translation="Операция сетки отменена" />
+	<label commandName="MeshOutOfBoundsConvertFaceNumber" devLabel="Face Number value is out of range. The valid range is from %1% to %2%" translation="Значение номера грани выходит за пределы допустимого диапазона. Допустимый диапазон: от %1% до %2%." />
+	<label commandName="MeshOutOfBoundsGenerateFaceGrpOpeningAngle" devLabel="Angle threshold is out of range. The valid range is from %1% deg to %2% deg" translation="Порог угла выходит за пределы допустимого диапазона. Допустимый диапазон: от %1% град до %2% град." />
+	<label commandName="MeshOutOfBoundsGenerateFaceGrpSegTol" devLabel="Boundary tolerance is out of range. The valid range is from %1% cm to %2% cm" translation="Граничный допуск выходит за пределы допустимого диапазона. Допустимый диапазон: от %1% см до %2% см." />
+	<label commandName="MeshOutOfBoundsGenerateFaceGrpSegmentArea" devLabel="Minimum Face Group Size is out of range. The valid range is from %1% to %2%" translation="Минимальный размер группы лиц выходит за пределы допустимого диапазона. Допустимый диапазон: от %1% до %2%." />
+	<label commandName="MeshOutOfBoundsHollowInsideThickness" devLabel="Thickness is too small. The minimum value is %1% cm" translation="Толщина слишком мала. Минимальное значение — %1% см." />
+	<label commandName="MeshOutOfBoundsTessellateAspectRatio" devLabel="Aspect ratio is out of range. The valid range is from %1% to %2%" translation="Соотношение сторон выходит за пределы допустимого диапазона. Допустимый диапазон: от %1% до %2%." />
+	<label commandName="MeshOutOfBoundsTessellateNormalTol" devLabel="Normal deviation is out of range. The valid range is from %1% to %2%" translation="Нормальное отклонение выходит за пределы диапазона. Допустимый диапазон: от %1% до %2%." />
+	<label commandName="MeshPointsSelectionId" devLabel="Mesh Points" translation="Точки сетки" />
+	<label commandName="MeshScaleGenericError" devLabel="Cannot scale mesh body. Adjust scale settings or selection set." translation="Невозможно масштабировать сетчатое тело. Отрегулируйте настройки масштаба или набор выбора." />
+	<label commandName="MeshToolProps" devLabel="Mesh Selection Tool" translation="Инструмент выбора сетки" />
+	<label commandName="MeshUnknownASMError" devLabel="Modeling operation failed." translation="Операция моделирования не удалась." />
+	<label commandName="MeshUnknownError" devLabel="Mesh modeling operation failed." translation="Операция моделирования сетки не удалась." />
+	<label commandName="MeshWarningHollowShellCount" devLabel="The triangle count did not change. Try adjusting the thickness value." translation="Количество треугольников не изменилось. Попробуйте отрегулировать значение толщины." />
+	<label commandName="MigrationFailedDocumentHasNoSegment" devLabel="Document has no Segment" translation="В документе нет сегмента" />
+	<label commandName="MigrationFailedNoParaMeshWasAdopted" devLabel="No ParaMesh was adopted" translation="Никакой ParaMesh не был принят" />
+	<label commandName="MigrationFailedObjectPathHasNotMeshBody" devLabel="ObjectPath has not MeshBody" translation="ObjectPath не имеет MeshBody" />
+	<label commandName="NamePostfixParametric" devLabel=" (Parametric)" translation="(Параметрический)" />
+	<label commandName="PARAMESH_SELECTOR_BRUSH_SIZE" devLabel="Brush Size" translation="Размер кисти" />
+	<label commandName="PARAMESH_SELECTOR_EXPANDTOCONNECTED_MESH_SEL_ACTION" devLabel="Expand to Connected" translation="Развернуть до Подключено" />
+	<label commandName="PARAMESH_SELECTOR_EXPANDTOGROUP_MESH_SEL_ACTION" devLabel="Expand to Face Group" translation="Развернуть до группы лиц" />
+	<label commandName="PARAMESH_SELECTOR_GROW_MESH_SEL" devLabel="Grow" translation="Расти" />
+	<label commandName="PARAMESH_SELECTOR_GROW_SHRINK_MESH_SEL_EXPAND" devLabel="Expand" translation="Развернуть" />
+	<label commandName="PARAMESH_SELECTOR_GROW_SHRINK_MESH_SEL_GROW" devLabel="Grow/Shrink" translation="Рост/Уменьшение" />
+	<label commandName="PARAMESH_SELECTOR_INVERT_MESH_SEL" devLabel="Invert" translation="Инвертировать" />
+	<label commandName="PARAMESH_SELECTOR_INVERT_MESH_SEL_ACTION" devLabel="Invert Selection" translation="Инвертировать выбор" />
+	<label commandName="PARAMESH_SELECTOR_N_SELECTED_BODIES" devLabel="Selected Mesh Bodies" translation="Выбранные тела-сети" />
+	<label commandName="PARAMESH_SELECTOR_N_SELECTED_FACE_GROUPS" devLabel="Selected Face Groups" translation="Выбранные группы лиц" />
+	<label commandName="PARAMESH_SELECTOR_N_SELECTED_TRIANGLES" devLabel="Selected Faces" translation="Выбранные грани" />
+	<label commandName="PARAMESH_SELECTOR_SHRINK_MESH_SEL" devLabel="Shrink" translation="Сжать" />
+	<label commandName="Paint" devLabel="Paint" translation="Краска" />
+	<label commandName="ParaMeshBodyDefaultUserName" devLabel="MeshBody" translation="MeshBody" />
+	<label commandName="ParaMeshBodySelectionCategory" devLabel="Mesh Bodies" translation="Сетчатые тела" />
+	<label commandName="ParaMeshCalculateFaceGroupsBoundaryTolerance" devLabel="Boundary Tolerance" translation="Граничный допуск" />
+	<label commandName="ParaMeshCalculateFaceGroupsMinimumEdgeLength" devLabel="Minimum Face Group Size" translation="Минимальный размер группы лиц" />
+	<label commandName="ParaMeshCalculateFaceGroupsOpeningAngle" devLabel="Angle Threshold" translation="Угловой порог" />
+	<label commandName="ParaMeshEditMeshNamePostfix" devLabel="_Edited" translation="_Отредактировано" />
+	<label commandName="ParaMeshFaceGroupSelectionCategory" devLabel="Mesh Face Groups" translation="Группы граней сетки" />
+	<label commandName="ParaMeshFaceGroupSelectionId" devLabel="Face Group" translation="Группа лиц" />
+	<label commandName="ParaMeshFaceGroupSelectionsId" devLabel="Face Groups" translation="Группы лиц" />
+	<label commandName="ParaMeshFaceSelectionId" devLabel="Mesh Faces" translation="Сетка граней" />
+	<label commandName="ParaMeshFaceSelectionsId" devLabel="Mesh Faces" translation="Сетка граней" />
+	<label commandName="ParaMeshFacetSelectionCategory" devLabel="Mesh Faces" translation="Сетка граней" />
+	<label commandName="ParaMeshFeatureSelectionId" devLabel="ParaMesh Feature" translation="Функция Парамеша" />
+	<label commandName="ParaMeshFeatureSelectionIds" devLabel="ParaMesh Features" translation="Возможности Парамеша" />
+	<label commandName="ParaMeshGridAspectRatio" devLabel="Aspect Ratio" translation="Соотношение сторон" />
+	<label commandName="ParaMeshMaxEdgeLength" devLabel="Maximum Edge Length" translation="Максимальная длина кромки" />
+	<label commandName="ParaMeshNormalTolerance" devLabel="Normal Deviation" translation="Нормальное отклонение" />
+	<label commandName="ParaMeshPointSelectionCategory" devLabel="Mesh Points" translation="Точки сетки" />
+	<label commandName="ParaMeshPointSelectionId" devLabel="Mesh Point" translation="Точка сетки" />
+	<label commandName="ParaMeshReduceFaceCount" devLabel="Face Count" translation="Количество лиц" />
+	<label commandName="ParaMeshReduceProportion" devLabel="Proportion" translation="Пропорция" />
+	<label commandName="ParaMeshReduceTolerance" devLabel="Tolerance" translation="Толерантность" />
+	<label commandName="ParaMeshRemeshDensity" devLabel="Density" translation="Плотность" />
+	<label commandName="ParaMeshRemeshpShapePreservation" devLabel="Shape Preservation" translation="Сохранение формы" />
+	<label commandName="ParaMeshRemeshpTargetEdgeLength" devLabel="Target Edge Length" translation="Целевая длина рёбра" />
+	<label commandName="ParaMeshScaleFactorMissing" devLabel="Missing scal-factor for scaling. Edit feature and define scaling factor." translation="Отсутствует масштабный коэффициент для масштабирования. Отредактируйте объект и определите коэффициент масштабирования." />
+	<label commandName="ParaMeshScaleReferenceMissing" devLabel="Missing reference point for scaling. Edit feature and reselect reference point." translation="Отсутствует ориентир для масштабирования. Отредактируйте объект и повторно выберите опорную точку." />
+	<label commandName="ParaMeshSelectionId" devLabel="Mesh Body" translation="Сетчатое тело" />
+	<label commandName="ParaMeshSelectionsId" devLabel="Mesh Bodies" translation="Сетчатые тела" />
+	<label commandName="ParaMeshSmoothness" devLabel="Smoothness" translation="Гладкость" />
+	<label commandName="ParaMeshSourceBodyNotFound" devLabel="Cannot find mesh body source. Edit feature to reselect mesh body." translation="Невозможно найти источник тела сетки. Отредактируйте объект, чтобы повторно выбрать тело-сетку." />
+	<label commandName="ParaMeshStatusEmptyMesh" devLabel="Mesh is empty." translation="Сетка пуста." />
+	<label commandName="ParaMeshStatusNegativeVolume" devLabel="Mesh does not have positive volume." translation="Сетка не имеет положительного объема." />
+	<label commandName="ParaMeshStatusNotClosed" devLabel="Mesh is not closed." translation="Сетка не закрыта." />
+	<label commandName="ParaMeshStatusNotOriented" devLabel="Mesh is not oriented." translation="Сетка не ориентирована." />
+	<label commandName="ParaMeshSurfaceTolerance" devLabel="Surface Deviation" translation="Отклонение поверхности" />
+	<label commandName="ParameshFeatureSelectionCategory" devLabel="Mesh Points" translation="Точки сетки" />
+	<label commandName="SelectBackFacets" devLabel="Select Back Faces" translation="Выберите задние грани" />
+	<label commandName="SelectionFilter" devLabel="Selection Filter" translation="Фильтр выбора" />
+	<label commandName="Selectionmode" devLabel="Selection Type" translation="Тип выбора" />
+	<label commandName="TargetSketchNotFound" devLabel="Missing mesh section sketch. Delete Mesh Section feature from timeline and recreate it." translation="Отсутствует эскиз секции сетки. Удалите функцию «Раздел сетки» с временной шкалы и создайте ее заново." />
+	<label commandName="Window" devLabel="Window" translation="Окно" />
+</Resource>

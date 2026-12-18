@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="CannotChangeCVSpline" devLabel="Cannot open/close CV spline" translation="Невозможно открыть/закрыть сплайн CV." />
+	<label commandName="CannotChangeDimOnFixedGeom" devLabel="
+Cannot change the dimension of a fixed geometry
+" translation="Невозможно изменить размер фиксированной геометрии." />
+	<label commandName="CircularPattern" devLabel="Circular Pattern" translation="Круговой массив" />
+	<label commandName="CircularPatternConfig" devLabel="Circular Pattern" translation="Круговой массив" />
+	<label commandName="CircularPatternConstraintSelectionId" devLabel="Circular Pattern Constraint" translation="Ограничение кругового шаблона" />
+	<label commandName="Coincident" devLabel="Coincident" translation="Совпадение" />
+	<label commandName="CoincidentConstraintSelectionId" devLabel="Coincident Constraint" translation="Ограничение совпадения" />
+	<label commandName="Collinear" devLabel="Collinear" translation="Коллинеарность" />
+	<label commandName="CollinearConstraintSelectionId" devLabel="Collinear Constraint" translation="Коллинеарное ограничение" />
+	<label commandName="Concentric" devLabel="Concentric" translation="Концентричность" />
+	<label commandName="ConcentricConstraintSelectionId" devLabel="Concentric Constraint" translation="Концентрическое ограничение" />
+	<label commandName="ConicCurveConfig" devLabel="Conic Curve" translation="Коническая кривая" />
+	<label commandName="CurvatureConstraintSelectionId" devLabel="Curvature Constraint" translation="Ограничение кривизны" />
+	<label commandName="CurveError" devLabel="One selected curve is degenerated!" translation="Одна выбранная кривая вырождена!" />
+	<label commandName="EllipseArcInvalidArgumentError" devLabel="Invalid argument." translation="Неверный аргумент." />
+	<label commandName="EllipseArcInvalidEndPointsError" devLabel="Invalid endpoints." translation="Недопустимые конечные точки." />
+	<label commandName="EllipseOffsetInvalidWarning" devLabel="Could not offset ellipse." translation="Не удалось сместить эллипс." />
+	<label commandName="Equal" devLabel="Equal" translation="Равенство" />
+	<label commandName="EqualConstraintSelectionId" devLabel="Equal Constraint" translation="Равное ограничение" />
+	<label commandName="ExtendConicCurveError" devLabel="Extend conic curve error!" translation="Ошибка удлинения конической кривой!" />
+	<label commandName="ExtendSplineError" devLabel="Extend spline error!" translation="Ошибка удлинения сплайна!" />
+	<label commandName="FIT_CURVES_TO_SECTION_ADD_CONSTRAINT_FAIL" devLabel="Failed to add tangent sketch constraint." translation="Не удалось добавить зависимость касательного эскиза." />
+	<label commandName="FIT_CURVES_TO_SECTION_BAD_INPUTS" devLabel="Failed to process inputs to fit curve to section." translation="Не удалось обработать входные данные для соответствия кривой сечению." />
+	<label commandName="FIT_CURVES_TO_SECTION_ERROR_NO_CURVES" devLabel="Failed to fit curve to section." translation="Не удалось подогнать кривую к сечению." />
+	<label commandName="FIT_CURVES_TO_SECTION_LIN_OR_DEG_ARC_FIT" devLabel="Include more points to fit an arc." translation="Добавьте больше точек для соответствия дуге." />
+	<label commandName="FIT_CURVES_TO_SECTION_NO_SKETCH" devLabel="Include more points to fit an arc." translation="Добавьте больше точек для соответствия дуге." />
+	<label commandName="FUSION_OPERATION_INTERRUPTED" devLabel="Operation Canceled." translation="Операция отменена." />
+	<label commandName="FailedToSolve" devLabel="Failed to solve." translation="Не удалось решить." />
+	<label commandName="FitPointError" devLabel="Fit point index wrong!" translation="Индекс посадочной точки неправильный!" />
+	<label commandName="Fixed" devLabel="Fixed" translation="Зафиксированный" />
+	<label commandName="FixedConstraintSelectionId" devLabel="Fixed Constraint" translation="Фиксированное ограничение" />
+	<label commandName="Horizontal" devLabel="Horizontal" translation="Горизонтальная обработка" />
+	<label commandName="HorizontalConstraintSelectionId" devLabel="Horizontal Constraint" translation="Горизонтальное ограничение" />
+	<label commandName="InactiveMidPointSelectionId" devLabel="InactiveMidPoint" translation="Неактивныймидпоинт" />
+	<label commandName="InactiveMidPointSelectionsId" devLabel="InactiveMidPoints" translation="Инактивныемидпойнты" />
+	<label commandName="InactiveTangentSelectionId" devLabel="Inactive Tangent Handle" translation="Неактивный маркер касательной" />
+	<label commandName="InactiveTangentSelectionsId" devLabel="InactiveTangents" translation="НеактивныеКасательные" />
+	<label commandName="InactiveTextGripSelectionId" devLabel="Text Frame Snap Point" translation="Точка привязки текстового фрейма" />
+	<label commandName="InactiveTextGripSelectionsId" devLabel="Text Frame Snap Points" translation="Точки привязки текстового фрейма" />
+	<label commandName="InputAxisError" devLabel="Input major axis error!" translation="Ошибка ввода главной оси!" />
+	<label commandName="InvalidSplineforcontrolframe" devLabel="Control Frame could not be displayed as selected sketch curve do not support control frame." translation="Рамку управления невозможно отобразить, поскольку выбранная кривая эскиза не поддерживает рамку управления." />
+	<label commandName="InvalidSplinesNoCFMultiselection" devLabel="Control Frames could not be displayed as all the selected sketch curves don't support control frame." translation="Не удалось отобразить контрольные рамки, поскольку все выбранные кривые эскиза не поддерживают контрольную рамку." />
+	<label commandName="InvalidSplinesforcontrolframeMultiselection" devLabel="Control Frames could not be displayed for some selected sketch curves as they don't support control frame." translation="Рамки управления не удалось отобразить для некоторых выбранных кривых эскиза, поскольку они не поддерживают рамку управления." />
+	<label commandName="LineMidPoint" devLabel="Mid Point" translation="Средняя точка" />
+	<label commandName="MeshPlanarSectionDefaultUserName" devLabel="MeshSection" translation="СеткаРаздел" />
+	<label commandName="MeshPlanarSectionSelectionId" devLabel="MeshPlanarSection" translation="СеткаПланарнаяСекция" />
+	<label commandName="MeshPlanarSectionSelectionsId" devLabel="MeshPlanarSections" translation="СеткаПланарнаяСекция" />
+	<label commandName="MidpointConstraintSelectionId" devLabel="Midpoint Constraint" translation="Ограничение средней точки" />
+	<label commandName="NO_VADIL_SKETCH" devLabel="No valid sketch found!" translation="Действительный эскиз не найден!" />
+	<label commandName="NoPathSelected" devLabel="Please select path curve" translation="Пожалуйста, выберите кривую траектории" />
+	<label commandName="NoTextProfileWarning" devLabel="Could not retrieve the profiles of the selected text!" translation="Не удалось получить профили выделенного текста!" />
+	<label commandName="NonPlanarCurve" devLabel="Please select planar curve" translation="Пожалуйста, выберите плоскую кривую" />
+	<label commandName="OffsetConstraintSelectionId" devLabel="Offset Constraint" translation="Ограничение смещения" />
+	<label commandName="OffsetSketchNoGeomError" devLabel="The sketch offset created no geometry. Modify the offset dimension or verify the changes are correct." translation="Смещение эскиза не создает геометрии. Измените размер смещения или проверьте правильность изменений." />
+	<label commandName="PROFILE_BUILD_ERROR_ILLEGALCURVES" devLabel="Some sketch curves cannot be converted to profile edges." translation="Некоторые кривые эскиза невозможно преобразовать в кромки профиля." />
+	<label commandName="PROFILE_BUILD_FAILTOGENPROFILE" devLabel="Failed to generate profile as, curves do not precisely overlap." translation="Не удалось создать профиль, поскольку кривые не перекрываются точно." />
+	<label commandName="Parallel" devLabel="Parallel" translation="Параллельная обработка" />
+	<label commandName="ParallelConstraintSelectionId" devLabel="Parallel Constraint" translation="Параллельное ограничение" />
+	<label commandName="ParametricSketchCurveSelectionCategory" devLabel="Parametric Sketch Curves" translation="Кривые параметрического эскиза" />
+	<label commandName="Perpendicular" devLabel="Perpendicular" translation="Перпендикулярность" />
+	<label commandName="PerpendicularConstraintSelectionId" devLabel="Perpendicular Constraint" translation="Перпендикулярное ограничение" />
+	<label commandName="PleaseDeleteConstraints" devLabel="&lt;br&gt;Please delete or modify one of the following constraints/dimensions&lt;br&gt;" translation="&lt;br&gt; Удалите или измените одно из следующих ограничений/размеров &lt;br&gt;" />
+	<label commandName="Polygon" devLabel="Polygon" translation="Многоугольник" />
+	<label commandName="PolygonConstraintSelectionId" devLabel="Polygon Constraint" translation="Ограничение многоугольника" />
+	<label commandName="ProfileCategory" devLabel="Sketch Profiles" translation="Эскизные профили" />
+	<label commandName="ProfileSelectionId" devLabel="Profile" translation="Профиль" />
+	<label commandName="ProfilebuildError_TrimStageTwo" devLabel="profile trim failed in stage two" translation="обрезка профиля не удалась на втором этапе" />
+	<label commandName="ProfilesSelectionId" devLabel="Profiles" translation="Профили" />
+	<label commandName="RectangularPattern" devLabel="Rectangular Pattern" translation="Прямоугольный массив" />
+	<label commandName="RectangularPatternConfig" devLabel="Rectangular Pattern" translation="Прямоугольный массив" />
+	<label commandName="RectangularPatternConstraintSelectionId" devLabel="Rectangular Pattern Constraint" translation="Ограничение прямоугольного шаблона" />
+	<label commandName="SharedPointCoincidentSelectionId" devLabel="Coincident Constraint" translation="Ограничение совпадения" />
+	<label commandName="SharedPointCoincidentSelectionsId" devLabel="Coincident Constraints" translation="Совпадающие ограничения" />
+	<label commandName="SketchConicCurveSelectionID" devLabel="Sketch Conic Curve" translation="Эскиз конической кривой" />
+	<label commandName="SketchConstraintCategory" devLabel="Sketch Geometry Constraint" translation="Ограничение геометрии эскиза" />
+	<label commandName="SketchConstraintHasSameConstraint" devLabel="Constraint has already been applied to the selected sketch object." translation="Ограничение уже применено к выбранному объекту эскиза." />
+	<label commandName="SketchConstraintInvalidSelection" devLabel="invalid geometries." translation="неверная геометрия." />
+	<label commandName="SketchCreatePolygonConstraintError" devLabel="Cannot apply Polygon constraint. The geometry you selected is not a regular polygon. The lines should be the same length, the interior angles equal, and the vertices coincident.
+Edit the geometry length, orientation, or placement and then try again. " translation="Невозможно применить ограничение полигона. Выбранная вами геометрия не является правильным многоугольником. Линии должны быть одинаковой длины, внутренние углы равны, а вершины совпадать.
+Отредактируйте длину, ориентацию или размещение геометрии, а затем повторите попытку." />
+	<label commandName="SketchDimensionSelectionId" devLabel="Sketch Dimension" translation="Размер эскиза" />
+	<label commandName="SketchDimensionSelectionsId" devLabel="Sketch Dimensions" translation="Размеры эскиза" />
+	<label commandName="SketchGeomConstSelectionsId" devLabel="Sketch Geometry Constraints" translation="Ограничения геометрии эскиза" />
+	<label commandName="SketchGeometryConstraintSelectionId" devLabel="Sketch Geometry Constraint" translation="Ограничение геометрии эскиза" />
+	<label commandName="SketchInvisibleProjectGeometries" devLabel="The Projected Geometries you have just created is not visible. Please toggle Show Project Geometries option in sketch palette." translation="Только что созданная проецированная геометрия не видна. Переключите параметр «Показать геометрию проекта» в палитре эскизов." />
+	<label commandName="SketchProjectedGeomSelectionId" devLabel="SketchProjectedGeom" translation="ЭскизПроецируемая Геометрия" />
+	<label commandName="SketchProjectedGeomSelectionsId" devLabel="SketchProjectedGeoms" translation="ЭскизПроецируемые Геомы" />
+	<label commandName="Smooth" devLabel="Smooth" translation="Сгладить" />
+	<label commandName="Symmetric" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="SymmetryConstraintSelectionId" devLabel="Symmetry Constraint" translation="Ограничение симметрии" />
+	<label commandName="Tangent" devLabel="Tangent" translation="Касательность" />
+	<label commandName="TangentConstraintSelectionId" devLabel="Tangent Constraint" translation="Касательное ограничение" />
+	<label commandName="TangentExists" devLabel="Tangent already exists on selected fit point" translation="Касательная уже существует в выбранной точке привязки." />
+	<label commandName="TextConfig" devLabel="Text" translation="Текст" />
+	<label commandName="TextFrameConstraintSelectionId" devLabel="Text Frame Constraint" translation="Ограничение текстового фрейма" />
+	<label commandName="TextOnPathConfig" devLabel="Text (On Path)" translation="Текст (по пути)" />
+	<label commandName="TooFewFitPoints" devLabel="A close spline must at least have 3 fit points" translation="Близкий сплайн должен иметь как минимум 3 точки прилегания." />
+	<label commandName="Vertical" devLabel="Vertical" translation="Вертикально" />
+	<label commandName="VerticalConstraintSelectionId" devLabel="Vertical Constraint" translation="Вертикальное ограничение" />
+	<label commandName="lclzSketchError" devLabel="Invalid sketch curve" translation="Неверная кривая эскиза" />
+</Resource>

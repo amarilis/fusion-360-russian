@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AppearanceInheritToolTip_1" devLabel="Inherits the Appearance from the Physical Material assigned to this object.
+
+If the Physical Material changes, this Appearance updates to match." translation="Übernimmt die Darstellung des diesem Objekt zugewiesenen Materials.
+
+Если вы получили материал, вы получите актуальную информацию." />
+	<label commandName="AppearanceInheritToolTip_2" devLabel="Inherits the Appearance override from the parent component that contains this object.
+
+If the Appearance of the parent component changes, this Appearance updates to match." translation="Übernimmt die Darstellungsüberschreibung von der übergeordneten KomComponente, dieses Objekt enthält.
+
+Если вы используете Darstellung der übergeordneten KomComponente ändert, то Wird diese Darstellung entsprechend actualisiert." />
+	<label commandName="AppearanceRootToolTip" devLabel="Current default Appearance override for 
+" translation="Aktuelle Vorgabe-Darstellungsüberschreibung für" />
+	<label commandName="FromParentMaterial" devLabel="From Parent" translation="Фон übergeordnetem Element" />
+	<label commandName="FromPhysicalMaterial" devLabel="From Physical Material" translation="Фон материала" />
+	<label commandName="InheritedMaterialSuffix" devLabel=" (Inherited)" translation="(Уберноммен)" />
+	<label commandName="PhysicalMaterialInheritToolTip_1" devLabel="Inherits the Physical Material from the parent component that contains this object." translation="Übernimmt das Material von der übergeordneten Componte, dieses Objekt enthält." />
+	<label commandName="PhysicalMaterialInheritToolTip_2" devLabel="If the Physical Material of the parent component changes, this updates to match." translation="Если материал является избыточным компонентом, он действительно соответствует действительности." />
+	<label commandName="PhysicalMaterialRootToolTip" devLabel="Current default Physical Material for 
+" translation="Актуальные материалы для материалов" />
+	<label commandName="keyAppearanceTableName" devLabel="Appearance Themes" translation="Дарстеллунгсстиль" />
+	<label commandName="keyChildTableName" devLabel="Theme Table" translation="Стилтабель" />
+	<label commandName="keyPhysicalMaterialTableName" devLabel="Physical Material Themes" translation="Материалстиль" />
+	<label commandName="keyPlasticRuleTableName" devLabel="Plastic Rule Themes" translation="Художественный стиль" />
+	<label commandName="keyPrimaryTableName" devLabel="Configurations" translation="Конфигурации" />
+	<label commandName="keySheetMetalRuleTableName" devLabel="Sheet Metal Rule Themes" translation="Блехрегельстиль" />
+</Resource>

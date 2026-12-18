@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AABodyMessage" devLabel="Launch it from the application bar above the canvas. Ask questions, get answers, take action." translation="Запустите его из панели приложений над холстом. Задавайте вопросы, получайте ответы, действуйте." />
+	<label commandName="AAHeadingMessage" devLabel="Do more with Autodesk Assistant" translation="Делайте больше с Autodesk Assistant" />
+	<label commandName="AALink" devLabel="Try it now" translation="Попробуйте сейчас" />
+	<label commandName="AASaveExportedFile" devLabel="Save As" translation="Сохранить как" />
+	<label commandName="AASaveExportedFileAllFilter" devLabel="All Files" translation="Все файлы" />
+	<label commandName="AASaveExportedFileFilter" devLabel="{type} Files (*.{extension})" translation="Файлы {type} (*. {extension})" />
+</Resource>

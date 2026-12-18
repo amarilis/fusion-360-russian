@@ -1,0 +1,594 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AKTextParametricModelingMode_1" devLabel="&lt;p&gt;Before you can use the Automated Modeling tool, you must switch your design to &lt;b&gt;Parametric Modeling mode&lt;/b&gt;. This will capture the design's parametric history and features in the Timeline.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Switch to Parametric Modeling Mode?&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href='%1%'&gt;Learn more&lt;/a&gt;&lt;/p&gt;" translation="&lt;p&gt; Прежде чем использовать инструмент автоматического моделирования, необходимо переключить проект в режим параметрического моделирования &lt;b&gt; &lt;/b&gt;. Это позволит сохранить параметрическую историю и особенности проекта на временной шкале. &lt;/p&gt; 
+ &lt;p&gt; &lt;b&gt; Переключиться в режим параметрического моделирования? &lt;/b&gt; &lt;/p&gt; 
+ &lt;p&gt; &lt;a href='%1%'&gt; Узнать больше &lt;/a&gt; &lt;/p&gt;" />
+	<label commandName="AKTitleParametricModelingMode" devLabel="Switch to Parametric Modeling Mode" translation="Переключиться в режим параметрического моделирования" />
+	<label commandName="AMAlternativesCommandGroup" devLabel="Alternatives" translation="Альтернативы" />
+	<label commandName="AMAlternativesMainTooltipContent" devLabel="Displays all the alternatives generated." translation="Отображает все сгенерированные альтернативы." />
+	<label commandName="AMAlternativesPoorCount" devLabel="
+
+For more alternatives, try modifying your inputs. Next, generate again." translation="Чтобы получить больше альтернатив, попробуйте изменить введенные данные. Далее сгенерируйте снова." />
+	<label commandName="AMBodiesToAvoidInput" devLabel="Bodies to Avoid" translation="Тела, которых следует избегать" />
+	<label commandName="AMBodiesToAvoidInputTooltip" devLabel="Select solid bodies that you want to avoid." translation="Выберите твердые тела, которых вы хотите избежать." />
+	<label commandName="AMBodiesToAvoidOpacityCheckBox" devLabel="Opacity" translation="Непрозрачность" />
+	<label commandName="AMBodiesToAvoidOpacityCheckBoxTooltip" devLabel="Controls the opacity of the selected bodies by switching between solid and transparent views." translation="Управляет непрозрачностью выбранных тел путем переключения между сплошным и прозрачным видом." />
+	<label commandName="AMCompleteButtonTxt" devLabel="Complete" translation="Завершить" />
+	<label commandName="AMCompleteGenerationRequestTitle" devLabel="Complete the generation?" translation="Завершить генерацию?" />
+	<label commandName="AMDefaultAlternativesCommandGroup" devLabel="Alternatives" translation="Альтернативы" />
+	<label commandName="AMDescDisconnected" devLabel="It looks like you aren't connected to the internet. Your alternatives will appear when the connection is restored." translation="Похоже, вы не подключены к Интернету. Ваши альтернативы появятся, когда соединение будет восстановлено." />
+	<label commandName="AMDescNoAlternatives" devLabel="&lt;p&gt;Try modifying your inputs. Next, generate again.&lt;/p&gt;
+&lt;p&gt;If the issue continues, check out the &lt;a href=" translation="&lt;p&gt; Попробуйте изменить входные данные. Далее сгенерируйте снова. &lt;/p&gt; 
+ &lt;p&gt; Если проблема не исчезнет, проверьте &lt;a href=" />
+	<label commandName="AMDescNoAlternatives1" devLabel="&gt;best practices.&lt;/a&gt;&lt;/p&gt;" translation="&gt;лучшие практики. &lt;/a&gt; &lt;/p&gt;" />
+	<label commandName="AMDescNoInternet" devLabel="It looks like you aren't connected to the internet. Please check your connection and try again." translation="Похоже, вы не подключены к Интернету. Пожалуйста, проверьте подключение и повторите попытку." />
+	<label commandName="AMDescOutdatedAlternatives" devLabel="Alternatives are available for two weeks after generating. Please regenerate the alternatives." translation="Альтернативы доступны в течение двух недель после генерации. Пожалуйста, восстановите альтернативы." />
+	<label commandName="AMDescServiceUnavailable" devLabel="It looks like the requested service is currently unavailable. Please try again." translation="Похоже, запрошенная услуга в настоящее время недоступна. Пожалуйста, попробуйте еще раз." />
+	<label commandName="AMDescTimeout" devLabel="&lt;p&gt;Try simplifying your inputs by reducing the number of faces to connect or reducing the number of bodies to avoid. Next, generate again.&lt;/p&gt;
+&lt;p&gt;If the issue continues, check out the &lt;a href=" translation="&lt;p&gt; Попробуйте упростить ввод, уменьшив количество соединяемых граней или уменьшив количество тел, которых следует избегать. Далее сгенерируйте снова. &lt;/p&gt; 
+ &lt;p&gt; Если проблема не исчезнет, проверьте &lt;a href=" />
+	<label commandName="AMDescTimeout1" devLabel="&gt;best practices.&lt;/a&gt;&lt;/p&gt;" translation="&gt;лучшие практики. &lt;/a&gt; &lt;/p&gt;" />
+	<label commandName="AMErrorInsertingResults" devLabel="&lt;p&gt;Unable to create timeline features for this alternative. Please try selecting another alternative.&lt;/p&gt;
+&lt;p&gt;If the issue continues, check out the &lt;a href=" translation="&lt;p&gt; Невозможно создать функции временной шкалы для этой альтернативы. Пожалуйста, попробуйте выбрать другой вариант. &lt;/p&gt; 
+ &lt;p&gt; Если проблема не исчезнет, проверьте &lt;a href=" />
+	<label commandName="AMErrorInsertingResults1" devLabel="&gt;best practices.&lt;/a&gt;&lt;/p&gt;" translation="&gt;лучшие практики. &lt;/a&gt; &lt;/p&gt;" />
+	<label commandName="AMErrorMessageBoxTitle" devLabel="Automated Modeling" translation="Автоматизированное моделирование" />
+	<label commandName="AMFailedCreateRequestError" devLabel="Failed to create/restore Automated Modeling request!" translation="Не удалось создать/восстановить запрос на автоматическое моделирование!" />
+	<label commandName="AMFailedEditRequestError" devLabel="Failed to execute edit request." translation="Не удалось выполнить запрос на редактирование." />
+	<label commandName="AMFailedObtainGroupError" devLabel="Failed to obtain group for existing AutomatedModeling feature!" translation="Не удалось получить группу для существующей функции AutomatedModeling!" />
+	<label commandName="AMGenerateShapeButton" devLabel="Generate Shapes" translation="Генерация фигур" />
+	<label commandName="AMGenerateShapeButtonTooltip" devLabel="Generates shapes between the faces that you selected. The shapes appear in the Alternatives field." translation="Создает формы между выбранными вами гранями. Фигуры появятся в поле Альтернативы." />
+	<label commandName="AMGenerateShapesButtonDisableTooltip" devLabel="Select at least two faces to generate shapes between them. The shapes appear in the Alternatives field." translation="Выберите как минимум две грани, чтобы создать фигуры между ними. Фигуры появятся в поле Альтернативы." />
+	<label commandName="AMInputsCommandGroup" devLabel="Inputs" translation="Входы" />
+	<label commandName="AMInternalError" devLabel="Internal Error" translation="Внутренняя ошибка" />
+	<label commandName="AMJobControllerUnavailableError" devLabel="No Job Controller available!" translation="Контроллер заданий отсутствует!" />
+	<label commandName="AMJoinType" devLabel="Join" translation="Объединение" />
+	<label commandName="AMNewBodyType" devLabel="New Body" translation="Новое тело" />
+	<label commandName="AMNewBodyTypeTooltip" devLabel="Creates a new body in the active component." translation="Создает новое тело в активном компоненте." />
+	<label commandName="AMNewComponentType" devLabel="New Component" translation="Новый компонент" />
+	<label commandName="AMNewComponentTypeTooltip" devLabel="Creates a new body in the new component." translation="Создает новое тело в новом компоненте." />
+	<label commandName="AMNotificationBanner" devLabel="Notification Banner" translation="Баннер уведомлений" />
+	<label commandName="AMOperationType" devLabel="Operation" translation="Операция" />
+	<label commandName="AMQuitButtonTxt" devLabel="Quit" translation="Покидать" />
+	<label commandName="AMRegenerateShapesButton" devLabel="Regenerate Shapes" translation="Регенерировать фигуры" />
+	<label commandName="AMRegenerateShapesButtonDisableTooltip" devLabel="Modify your inputs to regenerate shapes. The shapes appear in the Alternatives field." translation="Измените свои входные данные, чтобы восстановить фигуры. Фигуры появятся в поле Альтернативы." />
+	<label commandName="AMRegenerateShapesButtonTooltip" devLabel="Regenerates shapes between the faces that you selected. The shapes appear in the Alternatives field." translation="Восстанавливает формы между выбранными вами гранями. Фигуры появятся в поле Альтернативы." />
+	<label commandName="AMResultsUnavailableError" devLabel="No results available!" translation="Нет результатов!" />
+	<label commandName="AMSaveScalarisInput" devLabel="Save Scalaris" translation="Сохранить Скаларис" />
+	<label commandName="AMSelectAlternativeRequestMsg" devLabel="It looks like the Automated Modeling process is not yet complete.
+
+To complete the generation and select an alternative that best suits your needs, click Complete.
+
+To quit the generation and remove the alternatives already generated, click Quit." translation="Похоже, процесс автоматизированного моделирования еще не завершен.
+
+Чтобы завершить генерацию и выбрать альтернативу, которая лучше всего соответствует вашим потребностям, нажмите «Завершить».
+
+Чтобы выйти из генерации и удалить уже созданные альтернативы, нажмите «Выход»." />
+	<label commandName="AMSelectBodiesToAvoid" devLabel="Select bodies to avoid (only solids)" translation="Выберите тела, которых следует избегать (только твердые тела)" />
+	<label commandName="AMSelectSurfacesToConnect" devLabel="Select faces to connect (only faces that are part of solids)" translation="Выберите грани для соединения (только грани, являющиеся частью твердых тел)" />
+	<label commandName="AMSolverIdUnavailableError" devLabel="No solverId available!" translation="Идентификатор решателя отсутствует!" />
+	<label commandName="AMSolverUnavailableError" devLabel="No solver available!" translation="Решателя нет!" />
+	<label commandName="AMSurfacesToConnectInput" devLabel="Faces to Connect" translation="Грани для общения" />
+	<label commandName="AMSurfacesToConnectInputTooltip" devLabel="Select at least two faces that are part of the solids that you want to connect." translation="Выберите как минимум две грани, являющиеся частью тел, которые вы хотите соединить." />
+	<label commandName="AMThickControl" devLabel="Increases volume of the alternative." translation="Увеличивает объем альтернативы." />
+	<label commandName="AMThicknessControl" devLabel="Controls volume of the alternative." translation="Управляет громкостью альтернативы." />
+	<label commandName="AMThinControl" devLabel="Decreases volume of the alternative." translation="Уменьшает объем альтернативы." />
+	<label commandName="AMTileTitleAlternative" devLabel="Alternative" translation="Альтернатива" />
+	<label commandName="AMTilesAggregator" devLabel="Tiles Aggregator" translation="Агрегатор плиток" />
+	<label commandName="AMTilesHealtyStatus" devLabel="The alternative is ready. Select it and click OK to add this shape to your design." translation="Альтернатива готова. Выберите ее и нажмите «ОК», чтобы добавить эту форму в свой дизайн." />
+	<label commandName="AMTilesSickStatus" devLabel="The alternative is out of date because your inputs have changed.
+Click &lt;b&gt;Regenerate Shapes&lt;/b&gt; to update the alternatives." translation="Альтернатива устарела, поскольку ваши входные данные изменились.
+Нажмите &lt;b&gt; Регенерировать фигуры &lt;/b&gt;, чтобы обновить альтернативы." />
+	<label commandName="AMTimelineSliderWithinGroupError" devLabel="The slider is located inside the group on the timeline. To edit the feature, move the slider out of the group." translation="Ползунок расположен внутри группы на временной шкале. Чтобы отредактировать объект, переместите ползунок за пределы группы." />
+	<label commandName="AMTitleNoAlternatives" devLabel="Unable to generate alternatives" translation="Невозможно генерировать альтернативы" />
+	<label commandName="AMTitleNoInternet" devLabel="Not connected to the internet" translation="Не подключен к Интернету" />
+	<label commandName="AMTitleOutdatedAlternatives" devLabel="Alternatives cannot be displayed" translation="Альтернативы не могут быть отображены." />
+	<label commandName="AMTitleServiceUnavailable" devLabel="Service unavailable" translation="Сервис недоступен" />
+	<label commandName="AMTitleTimeout" devLabel="It's taking too long to generate alternatives" translation="Создание альтернатив занимает слишком много времени" />
+	<label commandName="AMUnsupportedSolverError" devLabel="Unsupported Solver type." translation="Неподдерживаемый тип решателя." />
+	<label commandName="AMWithinAnotherGroupError" devLabel="The slider is located inside another group on the timeline. To use Automated Modeling, move the slider out of the group." translation="Ползунок расположен внутри другой группы на временной шкале. Чтобы использовать автоматическое моделирование, переместите ползунок из группы." />
+	<label commandName="AMsolverDataUnavailableError" devLabel="No solver data available!" translation="Данные решателя отсутствуют!" />
+	<label commandName="AMsolverHandlerUnavailableError" devLabel="No specific solver data available!" translation="Конкретных данных решателя нет!" />
+	<label commandName="AMsolverOutcomesUnavailableError" devLabel="No outcomes for solver available!" translation="Нет результатов для решателя!" />
+	<label commandName="ActiveDocIsDirty" devLabel="The design you are trying to update has unsaved changes. Do you want to discard those changes and update the design?
+" translation="В дизайне, который вы пытаетесь обновить, есть несохраненные изменения. Хотите отменить эти изменения и обновить дизайн?" />
+	<label commandName="AddInSupportedFileCommand" devLabel="AddIn Supported File Command" translation="Команда файла, поддерживаемая надстройкой" />
+	<label commandName="AddPartToAssembly" devLabel="Choose Assembly" translation="Выберите сборку" />
+	<label commandName="AdvanceToLatestCmd" devLabel="Advance to Latest" translation="Перейти к последней версии" />
+	<label commandName="AdvanceToLatestMessage" devLabel="This will show the latest changes for all components in the assembly, even if those changes aren't versions." translation="При этом будут показаны последние изменения для всех компонентов сборки, даже если эти изменения не являются версиями." />
+	<label commandName="AdvanceToLatestNote" devLabel="This may affect other assemblies that reference this assembly." translation="Это может повлиять на другие сборки, ссылающиеся на эту сборку." />
+	<label commandName="AdvanceToLatestTitle" devLabel="Warning" translation="Предупреждение" />
+	<label commandName="AlreadyLatest" devLabel="The active document is already at the latest version" translation="Активный документ уже имеет последнюю версию" />
+	<label commandName="AlreadyLatest_ccy" devLabel="The active document is already showing latest changes." translation="В активном документе уже показаны последние изменения." />
+	<label commandName="AnyCADCantFindDownloadedFile" devLabel="Cannot find downloaded file." translation="Не могу найти загруженный файл." />
+	<label commandName="AnyCADContentNotAvailable" devLabel="This file is being translated currently, please wait" translation="Этот файл сейчас переводится, пожалуйста, подождите" />
+	<label commandName="AnyCADFileOpenPreviousVersion" devLabel="The file you are trying to open is currently being saved by %1%. Do you want to open a previous version of it instead?
+
+" translation="Файл, который вы пытаетесь открыть, в настоящее время сохраняется %1%. Хотите вместо этого открыть предыдущую версию?" />
+	<label commandName="AnyCADTranslatedDataNotAvailable" devLabel="Translated data is not available for the selected version." translation="Переведенные данные недоступны для выбранной версии." />
+	<label commandName="AppExpiredCommandMsg" devLabel="Unable to run command because your %1% term has expired." translation="Невозможно выполнить команду, поскольку срок действия вашего %1% истек." />
+	<label commandName="AppExpiredMsg" devLabel="Unable to open %1% because your %2% term has expired." translation="Невозможно открыть %1%, поскольку срок действия %2% истек." />
+	<label commandName="AppSignInInconsistMsg" devLabel="To continue opening %1%, you must sign out of your current account and sign in as %2% 
+
+Would you like to save your work and sign out?" translation="Чтобы продолжить открытие %1%, вам необходимо выйти из своей текущей учетной записи и войти в систему как %2%.  
+
+Хотите сохранить свою работу и выйти?" />
+	<label commandName="AppUserHubInconsistMsg" devLabel="To continue opening %1%, you must activate %2% hub and close all currently open documents.
+
+Would you like to continue?" translation="Чтобы продолжить открытие %1%, необходимо активировать концентратор %2% и закрыть все открытые в данный момент документы.
+
+Хотите продолжить?" />
+	<label commandName="AppUserHubInvalidFileLink1" devLabel="Cannot open &lt;b&gt;%1%&lt;/b&gt; because the url %2% is invalid." translation="Невозможно открыть &lt;b&gt; %1% &lt;/b&gt;, поскольку URL-адрес %2% недействителен." />
+	<label commandName="AppUserHubInvalidFileLink2" devLabel="Cannot open &lt;b&gt;%1%&lt;/b&gt; because you do not have access to the hub where it is saved.&lt;br/&gt;&lt;br/&gt;Contact the hub administrator to request access to %2%" translation="Невозможно открыть &lt;b&gt; %1% &lt;/b&gt;, поскольку у вас нет доступа к хабу, где он сохранен. &lt;br/&gt; &lt;br/&gt; Обратитесь к администратору хаба, чтобы запросить доступ к %2%." />
+	<label commandName="AppUserHubRegionMismatch" devLabel="Cannot open &lt;b&gt;%1%&lt;/b&gt; because it is saved in a different data region than your current hub.&lt;br/&gt;&lt;br/&gt;Switch to a hub in the correct region and try again." translation="Невозможно открыть &lt;b&gt; %1% &lt;/b&gt;, поскольку он сохранен в другой области данных, отличной от вашего текущего концентратора. &lt;br/&gt; &lt;br/&gt; Переключитесь на концентратор в правильном регионе и повторите попытку." />
+	<label commandName="Assembly_Label" devLabel=" (Assembly)" translation="(Сборка)" />
+	<label commandName="AtlMissingPermissionsWarning" devLabel="Fusion cannot advance the complete design, as you are lacking permission to save some components." translation="Fusion не может реализовать весь проект, так как у вас нет разрешения на сохранение некоторых компонентов." />
+	<label commandName="AtlMissingPermissionsWarningTitle" devLabel="Permission Required" translation="Требуется разрешение" />
+	<label commandName="AtlReservedByOthersAndMissingPermissionsWarning" devLabel="Fusion cannot advance the complete design, as permissions are missing for some components and because some components are already reserved." translation="Fusion не может продвигать весь проект, поскольку для некоторых компонентов отсутствуют разрешения, а некоторые компоненты уже зарезервированы." />
+	<label commandName="AtlReservedByOthersAndMissingPermissionsWarningTitle" devLabel="Partial Advance" translation="Частичный аванс" />
+	<label commandName="AtlReservedByOthersWarning" devLabel="Fusion cannot advance the complete design, as some of the components are already reserved." translation="Fusion не может разработать полную конструкцию, поскольку некоторые компоненты уже зарезервированы." />
+	<label commandName="AtlReservedByOthersWarningTitle" devLabel="Components Reserved" translation="Компоненты зарезервированы" />
+	<label commandName="AutomatedModelingCommand" devLabel="Automated Modeling" translation="Автоматизированное моделирование" />
+	<label commandName="AutomatedModelingOutOfDateName" devLabel="Out of Date" translation="Устарело" />
+	<label commandName="AutomatedModelingPlateConnectionName" devLabel="Plate-like" translation="Пластинчатый" />
+	<label commandName="AutomatedModelingPlateConnectionToolTip" devLabel="Indicates that the alternative was generated with one or more plate-like geometries based on sketch profiles.
+
+ You can edit this alternative using the Solid tools." translation="Указывает, что альтернатива была создана с использованием одной или нескольких пластинчатых геометрий на основе профилей эскиза.
+
+ Вы можете редактировать эту альтернативу с помощью инструментов Solid." />
+	<label commandName="AutomatedModelingReadyName" devLabel="Ready" translation="Готовый" />
+	<label commandName="AutomatedModelingSharpConnectionName" devLabel="Sharp Connections" translation="Четкие связи" />
+	<label commandName="AutomatedModelingSharpConnectionToolTip" devLabel="Indicates that faces are connected to the generated shape using sharp connections (see 2).
+
+You can edit this alternative using the Form tools.
+
+(1) Smooth connections, (2) Sharp connections." translation="Указывает, что грани соединены с созданной формой с помощью резких соединений (см. 2).
+
+Вы можете редактировать эту альтернативу с помощью инструментов формы.
+
+(1) Гладкие соединения, (2) Резкие соединения." />
+	<label commandName="AutomatedModelingSmoothConnectionName" devLabel="Smooth Connections" translation="Плавные соединения" />
+	<label commandName="AutomatedModelingSmoothConnectionToolTip" devLabel="Indicates that faces are connected to the generated shape using smooth connections (see 1).
+
+You can edit this alternative using the Form tools.
+
+(1) Smooth connections, (2) Sharp connections." translation="Указывает, что грани соединяются с созданной формой с помощью плавных соединений (см. 1).
+
+Вы можете редактировать эту альтернативу с помощью инструментов формы.
+
+(1) Гладкие соединения, (2) Резкие соединения." />
+	<label commandName="AutomatedModelingThickControl" devLabel="Increase" translation="Увеличение" />
+	<label commandName="AutomatedModelingThicknessControl" devLabel="Volume" translation="Объем" />
+	<label commandName="AutomatedModelingThicknessInactive" devLabel="Volume" translation="Объем" />
+	<label commandName="AutomatedModelingThinControl" devLabel="Decrease" translation="Уменьшение" />
+	<label commandName="CDE.SaveFile" devLabel="Save File" translation="Сохранить файл" />
+	<label commandName="CDETitleAssignItemNumber" devLabel="Assign Item Number" translation="Присвоить номер позиции" />
+	<label commandName="CDETitleCEORelease" devLabel="Release" translation="Релиз" />
+	<label commandName="CDETitleQuickRelease" devLabel="Quick Release" translation="Быстрый выпуск" />
+	<label commandName="Cancel_Button" devLabel="Cancel" translation="Отмена" />
+	<label commandName="CannotOpen" devLabel="Cannot Open the %1%" translation="Не могу открыть %1%" />
+	<label commandName="CannotUseSelectedHistoryVersion" devLabel="Failed to use the selected history version." translation="Не удалось использовать выбранную версию истории." />
+	<label commandName="CannotUseSelectedHistoryVersion_ccy" devLabel="Failed to use the selected history change." translation="Не удалось использовать выбранное изменение истории." />
+	<label commandName="ChangeAwarenessComponentsSelInput" devLabel="Components" translation="Компоненты" />
+	<label commandName="ChangesAreUnsavableTitle" devLabel="Changes will be unsavable" translation="Изменения будут недоступны для сохранения." />
+	<label commandName="ChangesSynced" devLabel="Changes to external references have been synced." translation="Изменения внешних ссылок синхронизированы." />
+	<label commandName="ChooseCommitCancelledMsg" devLabel="Choosing commit &lt;b&gt;%1%&lt;/b&gt; of &lt;b&gt;%2%&lt;/b&gt; reference in &lt;b&gt;%3%&lt;/b&gt; has been manually canceled" translation="Выбор фиксации &lt;b&gt; %1% &lt;/b&gt; из &lt;b&gt; %2% Ссылка &lt;/b&gt; в &lt;b&gt; %3% &lt;/b&gt; была отменена вручную" />
+	<label commandName="ChooseCommitCancelledTitle" devLabel="Canceled Choosing Commit" translation="Отменен выбор фиксации" />
+	<label commandName="CleanPartReadOnlyToggleCmdFirstTimeText" devLabel="Making the design temporarily read-only lets you view, analyze, and modify this design without reserving it.&lt;br&gt;&lt;br&gt;If you make any changes, you won’t be able to save them until you make the design savable again.&lt;br&gt;&lt;br&gt; %1%Learn More " translation="Если временно сделать проект доступным только для чтения, вы сможете просматривать, анализировать и изменять его, не сохраняя его. &lt;br&gt; &lt;br&gt; Если вы внесете какие-либо изменения, вы не сможете их сохранить, пока снова не сделаете проект доступным для сохранения. &lt;br&gt; &lt;br&gt; %1% Узнать больше" />
+	<label commandName="Close" devLabel="Close" translation="Закрыть" />
+	<label commandName="Commits" devLabel="Commits" translation="Фиксирует" />
+	<label commandName="Continue" devLabel="Continue" translation="Продолжить" />
+	<label commandName="Continue_Button" devLabel="Enable" translation="Включить" />
+	<label commandName="DConfigHealthSave" devLabel="Save" translation="Сохранить" />
+	<label commandName="DConfigHealthSaveCancel" devLabel="Cancel" translation="Отмена" />
+	<label commandName="DConfigHealthSaveDescription" devLabel="Repair Configurations" translation="Ремонт конфигураций" />
+	<label commandName="DesignReadOnlyCheckBoxDoNotAsk" devLabel="Don't show again during this session." translation="Больше не показывать во время этого сеанса." />
+	<label commandName="DisableReadOnlyCmd" devLabel="Read-Only For Me" translation="Только для чтения для меня" />
+	<label commandName="Duplicate material name warning postfix" devLabel="' already exists in 'My Appearances'. Do you want to replace it with the material being copied?" translation="уже существует в разделе «Мои выступления». Хотите заменить его копируемым материалом?" />
+	<label commandName="Duplicate material name warning prefix" devLabel="A material named '" translation="Материал под названием «" />
+	<label commandName="EIPAssemblyOOD" devLabel="Finish Edit in Place to update the parent assembly." translation="Завершите «Редактирование на месте», чтобы обновить родительскую сборку." />
+	<label commandName="EmptyString" devLabel="" translation="" />
+	<label commandName="EnableReadOnlyCmd" devLabel="Read-Only For Me" translation="Только для чтения для меня" />
+	<label commandName="EnvironmentDownloadDisconnectedWarning" devLabel="The network connection was lost. The download may not complete." translation="Сетевое соединение было потеряно. Загрузка может не завершиться." />
+	<label commandName="EnvironmentDownloadWarning" devLabel="Environment download was unsuccessful. Please check your network connection" translation="Загрузка среды не удалась. Пожалуйста, проверьте ваше сетевое соединение" />
+	<label commandName="Error_during_Advance_to_Latest" devLabel="Failed to perform Advance to Latest for the given document." translation="Не удалось выполнить переход к последней версии для данного документа." />
+	<label commandName="Error_during_Refresh" devLabel="Failed to perform Refresh for the given document." translation="Не удалось выполнить обновление для данного документа." />
+	<label commandName="Export_Start_Notification_Heading" devLabel="Export" translation="Экспорт" />
+	<label commandName="Export_Start_Notification_Message" devLabel="%1% is being exported to .%2% format..." translation="%1% экспортируется в . Формат %2%..." />
+	<label commandName="ExternalRefUptoDate" devLabel="External references are up to date." translation="Внешние ссылки актуальны." />
+	<label commandName="FCE_Error" devLabel="&lt;p style='text-align: center;'&gt;&lt;/p&gt;&lt;b&gt;&lt;/b&gt;&lt;br&gt;
+&lt;/br&gt;Something went wrong.&lt;br&gt;
+&lt;/br&gt;Sign out of Fusion, then sign back in and try again.&lt;br&gt;
+&lt;/br&gt;" translation="&lt;p style='text-align: center;'&gt; &lt;/p&gt; &lt;b&gt; &lt;/b&gt; &lt;br&gt; 
+ &lt;/br&gt; Что-то пошло не так. &lt;br&gt; 
+ &lt;/br&gt; Выйдите из Fusion, затем войдите снова и повторите попытку. &lt;br&gt; 
+ &lt;/br&gt;" />
+	<label commandName="FLCRelatedChange" devLabel="Change Order" translation="Изменить порядок" />
+	<label commandName="FileOpenPreviousVersionUserName" devLabel="another person" translation="другой человек" />
+	<label commandName="FindSimilarPartsHubReadyToUseNotificationHeading" devLabel="Find Similar is ready" translation="Найти похожие готовы" />
+	<label commandName="FindSimilarPartsHubReadyToUseNotificationMessage" devLabel="You can now use Find Similar to search for similar components in your hub." translation="Теперь вы можете использовать функцию «Найти похожие» для поиска похожих компонентов в вашем хабе." />
+	<label commandName="FolderNameDefaultPlaceholder" devLabel="Select" translation="Выбрать" />
+	<label commandName="FolderSelectionErrMsg" devLabel="You do not have permission to save new components to this location" translation="У вас нет разрешения на сохранение новых компонентов в этом месте." />
+	<label commandName="FolderSelectionInput" devLabel="Location" translation="Расположение" />
+	<label commandName="FusionAddToAssemblyCommandStr" devLabel="Add To Assembly" translation="Добавить в сборку" />
+	<label commandName="FusionAutomatedModelingEdit" devLabel="Edit Feature " translation="Редактировать элемент " />
+	<label commandName="FusionImportCommand" devLabel="Insert Component" translation="Вставить компонент" />
+	<label commandName="FusionSaveAsComponents" devLabel="Save Copy As" translation="Сохранить копию как" />
+	<label commandName="FusionTimelineBuilderConvertToParametricLabel" devLabel="Convert to parametric" translation="Преобразовать в параметрический" />
+	<label commandName="FusionTimelineBuilderCursorPrompt" devLabel="Select a body that you would like to generate timeline for." translation="Выберите тело, для которого вы хотите создать временную шкалу." />
+	<label commandName="FusionTimelineBuilderDisableBaseMessage" devLabel="Generate Timeline (Unavailable)" translation="Создать временную шкалу (недоступно)" />
+	<label commandName="FusionTimelineBuilderMakeBodyEditableLabel" devLabel="Make the body editable" translation="Сделать тело редактируемым" />
+	<label commandName="FusionTimelineBuilderNoInternetMessage" devLabel="Unavailable with no internet connection.
+
+Try fixing your internet connection. When you have a connection, run this tool to automatically generate timeline." translation="Недоступно без подключения к Интернету.
+
+Попробуйте исправить подключение к Интернету. Когда у вас есть соединение, запустите этот инструмент, чтобы автоматически создать временную шкалу." />
+	<label commandName="FusionTimelineBuilderOfflineMessage" devLabel="Unavailable in offline mode or the service isnât available.
+
+Go back online to run this tool or wait a while and try running this tool again." translation="Недоступно в автономном режиме или услуга недоступна.
+
+Вернитесь в Интернет, чтобы запустить этот инструмент, или подождите некоторое время и попробуйте запустить этот инструмент еще раз." />
+	<label commandName="GetAllLatest" devLabel="Update External References" translation="Обновить внешние ссылки" />
+	<label commandName="GetAllLatestCancelledMsg" devLabel="Getting latest version of all references in &lt;b&gt;%1%&lt;/b&gt; has been manually cancelled" translation="Получение последней версии всех ссылок в &lt;b&gt; %1% &lt;/b&gt; было отменено вручную." />
+	<label commandName="GetAllLatestCancelledMsg_ccy" devLabel="Updating references in &lt;b&gt;%1%&lt;/b&gt; has been manually cancelled" translation="Обновление ссылок в &lt;b&gt; %1% &lt;/b&gt; отменено вручную." />
+	<label commandName="GetAllLatestCancelledTitle" devLabel="Cancelled Getting All Latest Versions" translation="Отменено получение всех последних версий" />
+	<label commandName="GetAllLatestCancelledTitle_ccy" devLabel="Cancelled Getting All Latest Changes" translation="Отменено получение всех последних изменений" />
+	<label commandName="GetLatestCancelledMsg" devLabel="Getting latest version of &lt;b&gt;%1%&lt;/b&gt; reference in &lt;b&gt;%2%&lt;/b&gt; has been manually cancelled" translation="Получение последней версии &lt;b&gt; %1% Ссылка &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; было отменено вручную" />
+	<label commandName="GetLatestCancelledMsg_ccy" devLabel="Updating &lt;b&gt;%1%&lt;/b&gt; reference in &lt;b&gt;%2%&lt;/b&gt; has been manually cancelled" translation="Обновление ссылки &lt;b&gt; %1% &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; отменено вручную" />
+	<label commandName="GetLatestCancelledTitle" devLabel="Cancelled Getting Latest Version" translation="Отменено получение последней версии" />
+	<label commandName="GetLatestCancelledTitle_ccy" devLabel="Cancelled Getting Latest Change" translation="Отменено получение последних изменений" />
+	<label commandName="GetLatestError" devLabel=" Cannot Update components" translation="Невозможно обновить компоненты" />
+	<label commandName="GetLatestMilestone" devLabel="Get Latest Milestone Version" translation="Получить последнюю версию Milestone" />
+	<label commandName="GetLatestMilestoneCancelledMsg" devLabel="Getting latest milestone version of &lt;b&gt;%1%&lt;/b&gt; reference in &lt;b&gt;%2%&lt;/b&gt; has been manually cancelled" translation="Получение последней контрольной версии &lt;b&gt; %1% Ссылка на &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; отменено вручную" />
+	<label commandName="GetLatestMilestoneCancelledMsg_ccy" devLabel="Updating &lt;b&gt;%1%&lt;/b&gt; reference in &lt;b&gt;%2%&lt;/b&gt; has been manually cancelled" translation="Обновление ссылки &lt;b&gt; %1% &lt;/b&gt; в &lt;b&gt; %2% &lt;/b&gt; отменено вручную" />
+	<label commandName="GetLatestMilestoneCancelledTitle" devLabel="Cancelled Getting Latest Milestone Version" translation="Отменено получение последней версии Milestone" />
+	<label commandName="GetLatestMilestoneCancelledTitle_ccy" devLabel="Cancelled Getting Latest Version" translation="Отменено получение последней версии" />
+	<label commandName="GetLatestMilestoneToolTip" devLabel="Update this design to the latest milestone version." translation="Обновите этот дизайн до последней версии." />
+	<label commandName="GetLatestMilestoneToolTip_ccy" devLabel="Update this design to the latest version." translation="Обновите этот дизайн до последней версии." />
+	<label commandName="GetLatestMilestoneVersionToolTIp" devLabel="Update this design to the latest non-milestone version." translation="Обновите этот дизайн до последней версии, не являющейся контрольной." />
+	<label commandName="GetLatestMilestoneVersionToolTIp_ccy" devLabel="Update this design to the latest non-version change." translation="Обновите этот дизайн до последнего изменения, не связанного с версией." />
+	<label commandName="GetLatestMilestone_ccy" devLabel="Get Latest Version" translation="Получить последнюю версию" />
+	<label commandName="GetLatestRateLimitedMsg" devLabel="Unable to complete operation due to heavy system load. Please try again in a few minutes." translation="Невозможно завершить операцию из-за большой загрузки системы. Пожалуйста, повторите попытку через несколько минут." />
+	<label commandName="GetLatestRateLimitedTitle" devLabel="Unable to complete operation" translation="Невозможно завершить операцию" />
+	<label commandName="GetLatestVersion" devLabel="Get Latest Version" translation="Получить последнюю версию" />
+	<label commandName="GetLatestVersionToolTIp" devLabel="Update this design to the latest version." translation="Обновите этот дизайн до последней версии." />
+	<label commandName="GetLatestVersionToolTIp_ccy" devLabel="Update this design to the latest change." translation="Обновите этот дизайн до последних изменений." />
+	<label commandName="GetLatestVersion_ccy" devLabel="Get Latest" translation="Получить последнюю версию" />
+	<label commandName="GraphViewCmd" devLabel="Navigator" translation="Навигатор" />
+	<label commandName="GroupLibCancelDownload" devLabel="Cancel all Downloads" translation="Отменить все загрузки" />
+	<label commandName="GroupLibDownload" devLabel="" translation="" />
+	<label commandName="GroupLibShowDownloadable" devLabel="Show downloadable materials" translation="Показать материалы для скачивания" />
+	<label commandName="GroupLibShowDownloadableTooltip" devLabel="" translation="" />
+	<label commandName="HubAccessErr" devLabel="Hub access" translation="Доступ к хабу" />
+	<label commandName="HubRegionErr" devLabel="Error" translation="Ошибка" />
+	<label commandName="ICON" devLabel="&lt;p style='text-align: center;'&gt;&lt;img src='" translation="&lt;p style='text-align: center;'&gt; &lt;img исходник='" />
+	<label commandName="ICON_WIDTH" devLabel="' alt='' width='32' height='32'&gt;&lt;/p&gt;" translation="' alt='' ширина='32' высота='32'&gt; &lt;/p&gt;" />
+	<label commandName="ImplicitDeepUpdateDescription" devLabel="When enabled, Fusion will automatically prompt you to run Get All Latest (GAL) when you open a design that has out-of-date XRefs, assembly references, or derived components. This ensures your assembly always references the latest versions." translation="Если эта функция включена, Fusion автоматически предложит вам запустить команду «Получить все последние версии» (GAL) при открытии проекта, содержащего устаревшие перекрестные ссылки, ссылки на сборки или производные компоненты. Это гарантирует, что ваша сборка всегда ссылается на последние версии." />
+	<label commandName="ImplicitDeepUpdateTitle" devLabel="Enable Implicit Deep Update" translation="Включить неявное глубокое обновление" />
+	<label commandName="ImplicitDeepUpdate_Prompt" devLabel="Some components in this design are out of date. Would you like to update them to the latest version?" translation="Некоторые компоненты в этой конструкции устарели. Хотите обновить их до последней версии?" />
+	<label commandName="InitMaterial" devLabel="Initializing cloud materials ..." translation="Инициализация облачных материалов..." />
+	<label commandName="InvalidUrlErr" devLabel="Invalid url" translation="Неверный URL" />
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="KeepBoth" devLabel="Keep Both" translation="Держите оба" />
+	<label commandName="LinkDocumentSelectCommand" devLabel="Link document" translation="Связать документ" />
+	<label commandName="MDGoTo" devLabel="Show in Location" translation="Показать в местоположении" />
+	<label commandName="MEAdmin_Message_1" devLabel="This feature is unavailable because Fusion Manage hasn't been enabled for this hub yet.&lt;br&gt;
+&lt;/br&gt;&lt;br&gt;
+&lt;/br&gt; Do you want to enable Fusion Manage for this hub? Note that this cannot be undone and Fusion Manage data cannot be transferred to another hub. &lt;a href=%1%&gt;Learn more&lt;br&gt;
+&lt;/br&gt;&lt;/a&gt;" translation="Эта функция недоступна, поскольку Fusion Manage еще не включен для этого хаба. &lt;br&gt; 
+ &lt;/br&gt; &lt;br&gt; 
+ &lt;/br&gt; Хотите ли вы включить Fusion Manage для этого хаба? Обратите внимание, что это действие нельзя отменить, а данные Fusion Manage нельзя перенести в другой концентратор.  &lt;a href=%1%&gt; Узнать больше &lt;br&gt; 
+ &lt;/br&gt; &lt;/a&gt;" />
+	<label commandName="MENonAdmin_Message_1" devLabel="&lt;b&gt;&lt;/b&gt;This feature is unavailable because Fusion Manage hasn't been enabled for this hub yet.&lt;br&gt;
+&lt;/br&gt;&lt;br&gt;
+&lt;/br&gt;Ask an administrator to enable Fusion Manage for you, then try again.&lt;a href=%1%&gt;Learn more&lt;br&gt;
+&lt;/br&gt;&lt;/a&gt;" translation="&lt;b&gt; &lt;/b&gt; Эта функция недоступна, поскольку Fusion Manage еще не включен для этого концентратора. &lt;br&gt; 
+ &lt;/br&gt; &lt;br&gt; 
+ &lt;/br&gt; Попросите администратора включить для вас Fusion Manage, а затем повторите попытку. &lt;a href=%1%&gt; Узнать больше &lt;br&gt; 
+ &lt;/br&gt; &lt;/a&gt;" />
+	<label commandName="ME_CheckBoxMsg" devLabel="I have read and understand the above." translation="Я прочитал и понял вышеизложенное." />
+	<label commandName="MThicknessInactive" devLabel="The data is no longer available.
+Click Regenerate Shapes to change the volume of the alternative." translation="Данные больше не доступны.
+Нажмите «Регенерировать фигуры», чтобы изменить объем альтернативы." />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="ManageExtensionConfig" devLabel="Configured Component" translation="Настроенный компонент" />
+	<label commandName="ManageExtensionExecuteWarningIfCNA" devLabel="Cannot run command %1% on version %2% of design %3% because it is not yet available." translation="Невозможно запустить команду %1% в версии %2% конструкции %3%, поскольку она еще недоступна." />
+	<label commandName="ManageExtensionExecuteWarningIfCNA_ccy" devLabel="Cannot run command %1% on change committed at %2% of design %3% because it is not yet available." translation="Невозможно выполнить команду %1% для изменения, зафиксированного в %2% конструкции %3%, поскольку оно еще недоступно." />
+	<label commandName="MaterialDownloadDisconnectedWarning" devLabel="The network connection was lost. The download may not complete." translation="Сетевое соединение было потеряно. Загрузка может не завершиться." />
+	<label commandName="MaterialDownloadUpdateWarning" devLabel="Material download was unsuccessful due to a pending product update." translation="Загрузка материала не удалась из-за ожидающего обновления продукта." />
+	<label commandName="MaterialDownloadUpdateWarningRestart" devLabel="Restart Fusion to take the latest product update and try downloading this material again." translation="Перезапустите Fusion, чтобы получить последнее обновление продукта, и попробуйте загрузить этот материал еще раз." />
+	<label commandName="MaterialPublishWarning" devLabel="This material cannot be copied to 'My Appearances' because of missing texture. Please correct the material and try again." translation="Этот материал невозможно скопировать в «Мои образы» из-за отсутствия текстуры. Пожалуйста, исправьте материал и попробуйте еще раз." />
+	<label commandName="MaterialPublishWarningItem1" devLabel="Materials cannot be copied to 'My Appearances' while the material list is loading. Please try again once the material list has finished loading." translation="Материалы нельзя скопировать в «Мои появления» во время загрузки списка материалов. Пожалуйста, повторите попытку после завершения загрузки списка материалов." />
+	<label commandName="MaterializedBomCmd" devLabel="Bill of Materials" translation="Спецификация материалов" />
+	<label commandName="MaterializedBomHybridCmd" devLabel="Bill of Materials" translation="Спецификация материалов" />
+	<label commandName="MaterializedBomNTestCommand" devLabel="MaterializedBomNTest Execute JS Command" translation="MaterializedBomNTest Выполнение команды JS" />
+	<label commandName="MuiPropertiesBrowser" devLabel="Properties Browser" translation="Браузер свойств" />
+	<label commandName="NewMachineModelVersionToolTip" devLabel="Click this button to get the latest version of this model." translation="Нажмите эту кнопку, чтобы получить последнюю версию этой модели." />
+	<label commandName="NewMachineModelVersionToolTip_ccy" devLabel="Click this button to get the latest change of this model." translation="Нажмите эту кнопку, чтобы получить последние изменения этой модели." />
+	<label commandName="NewVersionAndGALToolTip" devLabel="Click this button in the Design workspace 
+to update this design and external references." translation="Нажмите эту кнопку в рабочей области «Дизайн». 
+обновить этот дизайн и внешние ссылки." />
+	<label commandName="NewVersionToolTip" devLabel="Click this button in the Design workspace to get the latest version of this design." translation="Нажмите эту кнопку в рабочей области «Дизайн», чтобы получить последнюю версию этого дизайна." />
+	<label commandName="NewVersionToolTip1" devLabel="A new version of this document exists." translation="Существует новая версия этого документа." />
+	<label commandName="NewVersionToolTip1_ccy" devLabel="A new change of this document exists." translation="Существует новое изменение этого документа." />
+	<label commandName="NewVersionToolTip2" devLabel="A new version of this document exists. Close this electronics design and re-open to get the latest version." translation="Существует новая версия этого документа. Закройте этот проект электроники и откройте его снова, чтобы получить последнюю версию." />
+	<label commandName="NewVersionToolTip2_ccy" devLabel="A new change of this document exists. Close this electronics design and re-open to get the latest version." translation="Существует новое изменение этого документа. Закройте этот проект электроники и откройте его снова, чтобы получить последнюю версию." />
+	<label commandName="NewVersionToolTip3" devLabel="A new version of this document exists. Close this electronics library and re-open to get the latest version." translation="Существует новая версия этого документа. Закройте эту библиотеку электроники и откройте ее снова, чтобы получить последнюю версию." />
+	<label commandName="NewVersionToolTip3_ccy" devLabel="A new change of this document exists. Close this electronics library and re-open to get the latest version." translation="Существует новое изменение этого документа. Закройте эту библиотеку электроники и откройте ее снова, чтобы получить последнюю версию." />
+	<label commandName="NewVersionToolTip_ccy" devLabel="Click this button in the Design workspace to get the latest change of this design." translation="Нажмите эту кнопку в рабочей области «Дизайн», чтобы получить последние изменения этого дизайна." />
+	<label commandName="NonAnyCADDownloadFail1" devLabel="Download failed %1%" translation="Не удалось загрузить %1%" />
+	<label commandName="NonAnyCADDownloadFail2" devLabel="Download and copy failed %1%" translation="Не удалось загрузить и скопировать %1%." />
+	<label commandName="NonAnyCADTranslateFail1" devLabel="Translation failed %1%" translation="Ошибка перевода %1%" />
+	<label commandName="NonAnyCADTranslateFail2" devLabel="Translation failed %1% : %2%" translation="Ошибка перевода %1%: %2%" />
+	<label commandName="NonMilestoneWarning" devLabel="This will update the component to its latest version. Do you want to continue?" translation="Это обновит компонент до последней версии. Хотите продолжить?" />
+	<label commandName="NonMilestoneWarning_ccy" devLabel="This will update the component to its latest change. Do you want to continue?" translation="Это обновит компонент до последнего изменения. Хотите продолжить?" />
+	<label commandName="NotSwitchNewUrnManage" devLabel="Failed to get properties from latest saved document, please try this command again later." translation="Не удалось получить свойства из последнего сохраненного документа. Повторите попытку позже." />
+	<label commandName="OALRefreshDesignMessage" devLabel="Refreshes the canvas with changes that have been made elsewhere in Fusion to this design or its references." translation="Обновляет холст с учетом изменений, которые были внесены в Fusion в этот дизайн или его ссылки." />
+	<label commandName="OOSCompMessageRoot_OAL" devLabel="The design contains one or more out-of-date references 
+Use Update or expand browser nodes to update objects individually." translation="Дизайн содержит одну или несколько устаревших ссылок. 
+Используйте «Обновить или развернуть узлы браузера», чтобы обновлять объекты по отдельности." />
+	<label commandName="OpenAddInSupportedFileCommand" devLabel="Open AddIn Supported File" translation="Открыть файл, поддерживаемый надстройкой" />
+	<label commandName="OpenAnyCADDownloadDocumentError" devLabel="An unexpected error occurred while downloading and opening this document" translation="При загрузке и открытии этого документа произошла непредвиденная ошибка." />
+	<label commandName="OpenAnyCADMustBeLoggedIn" devLabel="You must be logged in to perform this action." translation="Вы должны войти в систему, чтобы выполнить это действие." />
+	<label commandName="OpenDocumentCancelledMsg" devLabel="Opening of &lt;b&gt;%1%&lt;/b&gt; has been manually canceled" translation="Открытие &lt;b&gt; %1% &lt;/b&gt; отменено вручную." />
+	<label commandName="OpenDocumentCancelledTitle" devLabel="Canceled Opening" translation="Отменено открытие" />
+	<label commandName="OpenDownloadFileFailed" devLabel="&lt;b&gt;%1%&lt;/b&gt; cannot be opened because we are currently unable to download it.&lt;br&gt;&lt;br&gt;Please try again later." translation="&lt;b&gt; %1% &lt;/b&gt; невозможно открыть, поскольку в настоящее время мы не можем его загрузить. &lt;br&gt; &lt;br&gt; Повторите попытку позже." />
+	<label commandName="OpenDownloadFileFailedM" devLabel="%1% cannot be opened because we are currently unable to download it.
+
+Please try again later." translation="%1% невозможно открыть, поскольку в настоящее время мы не можем его загрузить.
+
+Пожалуйста, повторите попытку позже." />
+	<label commandName="OpenEANonCADMustBeLoggedIn" devLabel="You must be logged in to perform this action." translation="Вы должны войти в систему, чтобы выполнить это действие." />
+	<label commandName="OpenPreviousVersion" devLabel="Open a previous version instead?" translation="Вместо этого открыть предыдущую версию?" />
+	<label commandName="OpenRateLimitedMsg" devLabel="Unable to complete operation due to heavy system load. Please try again in a few minutes." translation="Невозможно завершить операцию из-за большой загрузки системы. Пожалуйста, повторите попытку через несколько минут." />
+	<label commandName="OpenRateLimitedTitle" devLabel="Unable to complete operation" translation="Невозможно завершить операцию" />
+	<label commandName="OpenTranslateFileFailedNewM" devLabel="%1% cannot be opened because we are currently unable to read it in Fusion.
+
+Please try again later." translation="%1% невозможно открыть, поскольку в настоящее время мы не можем прочитать его в Fusion.
+
+Пожалуйста, повторите попытку позже." />
+	<label commandName="OpenTranslateFileFailedNewW" devLabel="&lt;b&gt;%1%&lt;/b&gt; cannot be opened because we are currently unable to read it in Fusion.&lt;br&gt;&lt;br&gt;Please try again later." translation="&lt;b&gt; %1% &lt;/b&gt; невозможно открыть, поскольку в настоящее время мы не можем прочитать его в Fusion. &lt;br&gt; &lt;br&gt; Повторите попытку позже." />
+	<label commandName="OpeningOriginalFileMsg" devLabel="This is the original file and not a copy of a shared file" translation="Это исходный файл, а не копия общего файла." />
+	<label commandName="OpeningOriginalFileTitle" devLabel="Original File" translation="Исходный файл" />
+	<label commandName="PIMAssignItemNumberCmd" devLabel="Assign Item Number" translation="Присвоить номер позиции" />
+	<label commandName="PIMAssignItemNumberConfig" devLabel="Cannot assign item numbers to configured designs." translation="Невозможно присвоить номера позиций настроенным конструкциям." />
+	<label commandName="PIMCOReleaseConfig" devLabel="Cannot add configured designs to change orders." translation="Невозможно добавить настроенные проекты для изменения заказов." />
+	<label commandName="PIMECOReleaseCmd" devLabel="Release with Change Order" translation="Релиз с порядком изменения" />
+	<label commandName="PIMGeneralGroup" devLabel="General" translation="Общие" />
+	<label commandName="PIMGoToChangeOrderCmd" devLabel="Change Orders" translation="Изменение заказов" />
+	<label commandName="PIMGoToDashboardCmd" devLabel="Dashboard" translation="Панель управления" />
+	<label commandName="PIMGoToItemDetailsCmd" devLabel="Details" translation="Подробности" />
+	<label commandName="PIMItemNumber" devLabel="Item Number" translation="Номер позиции" />
+	<label commandName="PIMLifecyle" devLabel="Lifecycle" translation="Жизненный цикл" />
+	<label commandName="PIMManageGroup" devLabel="Manage" translation="Управлять" />
+	<label commandName="PIMNewMaterialName" devLabel="Material Name" translation="Название материала" />
+	<label commandName="PIMPhysicalGroup" devLabel="Physical" translation="Физический" />
+	<label commandName="PIMPropertiesComponentsSelInput" devLabel="Component" translation="Компонент" />
+	<label commandName="PIMQuickReleaseCmd" devLabel="Quick Release" translation="Быстрый выпуск" />
+	<label commandName="PIMQuickReleaseConfigToolTip" devLabel="Cannot add configured designs to quick release." translation="Невозможно добавить настроенные проекты в быстрый выпуск." />
+	<label commandName="PIMRevision" devLabel="Revision" translation="Редакция" />
+	<label commandName="PIMSchemaIncompatibleMessageOnOpened" devLabel="You opened a file that uses data that can only be viewed with the latest version of Fusion. Update Fusion in order to view this data." translation="Вы открыли файл, в котором используются данные, которые можно просмотреть только в последней версии Fusion. Обновите Fusion, чтобы просмотреть эти данные." />
+	<label commandName="PIMSchemaIncompatibleMessageOnSaved" devLabel="The saved version of the file uses data that can only be viewed with the latest version of Fusion. Update Fusion360 in order to view this data." translation="Сохраненная версия файла использует данные, которые можно просмотреть только в последней версии Fusion. Обновите Fusion360, чтобы просмотреть эти данные." />
+	<label commandName="PIMState" devLabel="State" translation="Состояние" />
+	<label commandName="PIMStatusGroup" devLabel="Status" translation="Состояние" />
+	<label commandName="PLM360DeepRefreshDocumentCommand" devLabel="Get Latest Updates" translation="Получайте последние обновления" />
+	<label commandName="PLM360SaveAsLatestCommand" devLabel="Save As Latest" translation="Сохранить как последний" />
+	<label commandName="PLM360SaveAsLatestOnQATCommand" devLabel="Save As Latest" translation="Сохранить как последний" />
+	<label commandName="ParametricModelingModeEnableBtn" devLabel="Switch to Parametric Modeling Mode" translation="Переключиться в режим параметрического моделирования" />
+	<label commandName="PartNumberGroupMembers" devLabel="Shared Part Number" translation="Общий номер детали" />
+	<label commandName="PositionProperty1" devLabel="World X,Y,Z" translation="Мир X,Y,Z" />
+	<label commandName="ProgressPIMProvisioning" devLabel="Processing..." translation="Обработка..." />
+	<label commandName="PropertiesCopiedTip" devLabel="Copied" translation="Скопировано" />
+	<label commandName="PropertiesCopyToClipboardTip" devLabel="Copy Properties to Clipboard" translation="Копировать свойства в буфер обмена" />
+	<label commandName="PropertiesLabelSelect" devLabel="Select" translation="Выбрать" />
+	<label commandName="PropertiesRefreshTip" devLabel="Refresh Table" translation="Обновить таблицу" />
+	<label commandName="PropertiesSelComponentLabel" devLabel="Component" translation="Компонент" />
+	<label commandName="QTDestinationsDlg_SelectFolder" devLabel="Select Folder" translation="Выберите папку" />
+	<label commandName="QTSaveFileOptions_Save_1" devLabel="Save" translation="Сохранить" />
+	<label commandName="ReadOnlyFromFTMessage" devLabel="You made %1% temporarily read-only for you via Fusion Team." translation="Вы временно сделали %1% доступным только для чтения через Fusion Team." />
+	<label commandName="ReadOnlyFromFTMessageTitle" devLabel="Read-Only For Me" translation="Только для чтения для меня" />
+	<label commandName="RefreshDocumentCommand" devLabel="Refresh" translation="Обновить" />
+	<label commandName="ReleasingReservation" devLabel="Releasing Reservation" translation="Снятие резервирования" />
+	<label commandName="ReloadAllToolTip" devLabel="Click to update this design and external references." translation="Нажмите, чтобы обновить этот дизайн и внешние ссылки." />
+	<label commandName="ReloadError" devLabel="Update failed!" translation="Обновление не удалось!" />
+	<label commandName="ReloadLatestVersion" devLabel="Could not load the latest version of the document" translation="Не удалось загрузить последнюю версию документа." />
+	<label commandName="ReloadLatestVersion_ccy" devLabel="Could not load the latest change of the document" translation="Не удалось загрузить последнее изменение документа." />
+	<label commandName="ReloadToolTip" devLabel="Click to get the latest version of this design." translation="Нажмите, чтобы получить последнюю версию этого дизайна." />
+	<label commandName="ReloadToolTip_ccy" devLabel="Click to get the latest change of this design." translation="Нажмите, чтобы получить последние изменения этого дизайна." />
+	<label commandName="RepairConfigOptions" devLabel="&lt;br&gt;&lt;br&gt;You can &lt;b&gt;Save Now&lt;/b&gt; and we'll repair the issue. If you &lt;b&gt;Cancel&lt;/b&gt;, we'll repair the issue the next time you save." translation="&lt;br&gt; &lt;br&gt; Вы можете &lt;b&gt; Сохранить сейчас &lt;/b&gt;, и мы устраним проблему. Если вы &lt;b&gt; Отмените &lt;/b&gt;, мы устраним проблему при следующем сохранении." />
+	<label commandName="RepairConfigSave" devLabel="A &lt;b&gt;Configuration&lt;/b&gt; did not save properly.&lt;br&gt;&lt;br&gt;You won't be able to use it in downstream workflows until it is repaired." translation="Конфигурация &lt;b&gt; &lt;/b&gt; не сохранилась должным образом. &lt;br&gt; &lt;br&gt; Вы не сможете использовать его в последующих рабочих процессах, пока он не будет исправлен." />
+	<label commandName="RepairConfigSaveTitle" devLabel="Design repair required" translation="Требуется дизайнерский ремонт" />
+	<label commandName="RepairConfigsSave" devLabel="%1% &lt;b&gt;Configurations&lt;/b&gt; did not save properly.&lt;br&gt;&lt;br&gt;You won't be able to use them in downstream workflows until they're repaired." translation="%1% &lt;b&gt; Конфигурации &lt;/b&gt; не были сохранены должным образом. &lt;br&gt; &lt;br&gt; Вы не сможете использовать их в последующих рабочих процессах, пока они не будут исправлены." />
+	<label commandName="Replace" devLabel="Replace" translation="Заменить" />
+	<label commandName="ReplaceComponentPatternWarningMsg" devLabel="&lt;p&gt;This component is an instance in a pattern: &lt;b&gt;%1%&lt;/b&gt;&lt;/p&gt;&lt;p&gt;If you replace it, all instances in the pattern will also be replaced.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;" translation="&lt;p&gt; Этот компонент является экземпляром в шаблоне: &lt;b&gt; %1% &lt;/b&gt; &lt;/p&gt; &lt;p&gt; Если вы замените его, все экземпляры в шаблоне также будут заменены. &lt;/p&gt; &lt;p&gt; &lt;/p&gt;" />
+	<label commandName="ReplaceComponentPatternWarningTitle" devLabel="Replace pattern instances" translation="Заменить экземпляры шаблона" />
+	<label commandName="ReservedByUserToolTip" devLabel="Reserved by %1%" translation="Зарезервировано %1%" />
+	<label commandName="ReviewSimilarComps" devLabel="View similar components" translation="Посмотреть похожие компоненты" />
+	<label commandName="SALFailedActiveCF" devLabel="Save as Latest failed. Please try again." translation="Сохранить как последний не удалось. Пожалуйста, попробуйте еще раз." />
+	<label commandName="Save" devLabel="Save" translation="Сохранить" />
+	<label commandName="SaveComponentCopyAs" devLabel="Save Component Copy As" translation="Сохранить копию компонента как" />
+	<label commandName="SaveConfigurationAs" devLabel="Save Configuration As" translation="Сохранить конфигурацию как" />
+	<label commandName="SaveConfiguredDesignAs" devLabel="Save Configured Design As" translation="Сохранить настроенный проект как" />
+	<label commandName="SaveCopyAsDefaultName" devLabel=" Copy" translation=" Копировать" />
+	<label commandName="SaveDesignRequired" devLabel="Save design required" translation="Требуется сохранить дизайн" />
+	<label commandName="SaveRequiredFindSimilarMsg" devLabel="This design needs to be saved before you can search for similar components. This may take a few moments." translation="Эту конструкцию необходимо сохранить, прежде чем можно будет искать похожие компоненты. Это может занять несколько минут." />
+	<label commandName="ShowChangeAwarenessCmdQAT" devLabel="User Change Awareness" translation="Осведомленность об изменениях среди пользователей" />
+	<label commandName="ShowChangeAwarenessCmdToolbar" devLabel="Change Summary" translation="Сводка изменений" />
+	<label commandName="ShowDownloadableLoadingTooltip" devLabel="Downloadable material list loading, please wait" translation="Список загружаемых материалов загружается, пожалуйста, подождите" />
+	<label commandName="ShowDownloadableOfflineTooltip" devLabel="Working Offline - Go online to browse and download materials" translation="Работа в автономном режиме: подключайтесь к Интернету, чтобы просматривать и скачивать материалы." />
+	<label commandName="ShowInLocationCmdDisabledXTeamRef" devLabel="Cannot locate this item because it is stored in another hub." translation="Невозможно найти этот элемент, поскольку он хранится в другом хабе." />
+	<label commandName="SimilarComponentsFound" devLabel="Similar components found" translation="Похожие компоненты найдены" />
+	<label commandName="SimilarComponentsFoundMsg" devLabel="Your assembly &lt;b&gt;%1%&lt;/b&gt; contains components that are highly geometrically similar to other components in the hub." translation="Ваша сборка &lt;b&gt; %1% &lt;/b&gt; содержит компоненты, геометрически очень похожие на другие компоненты концентратора." />
+	<label commandName="SimilarPartsCmd_HubSearchable" devLabel="Your hub is being set up for Find Similar. We'll let you know when it's done, or you can try again later." translation="Ваш хаб настраивается для поиска похожих. Мы сообщим вам, когда это будет сделано, или вы можете повторить попытку позже." />
+	<label commandName="SimilarPartsCmd_HubSearchable_title" devLabel="Find Similar is almost ready" translation="Приложение «Найти похожее» почти готово." />
+	<label commandName="SimilarPartsCmd_NoModelId" devLabel="Find Similar Components is not available for the selected component." translation="Функция «Найти похожие компоненты» недоступна для выбранного компонента." />
+	<label commandName="SimilarPartsCmd_NoValidComponents" devLabel="Find Similar Components works only with solid bodies. Mesh, surface bodies, and fasteners aren’t supported." translation="Функция «Найти похожие компоненты» работает только с твердыми телами. Сетка, поверхностные тела и крепежи не поддерживаются." />
+	<label commandName="SimilarPartsCmd_SampleDocument" devLabel="Find Similar Components is not available for Autodesk sample files." translation="Функция «Найти похожие компоненты» недоступна для файлов примеров Autodesk." />
+	<label commandName="SimilarPartsCmd_UnavaliableTitle" devLabel="Find Similar not available" translation="Найти похожие недоступны" />
+	<label commandName="SimilarPartsCmd_UnsupportedComponentTitle" devLabel="Unsupported component" translation="Неподдерживаемый компонент" />
+	<label commandName="SimilarPartsCommand" devLabel="Find Similar Components" translation="Найдите похожие компоненты" />
+	<label commandName="SimilarPartsCommandDisabled" devLabel="Find Similar Components (Unavailable)" translation="Найти похожие компоненты (недоступно)" />
+	<label commandName="SimilarPartsDisconnectedTip" devLabel="Unavailable offline. Connect to the internet to run this tool." translation="Недоступно офлайн. Подключитесь к Интернету, чтобы запустить этот инструмент." />
+	<label commandName="SimilarPartsNotifyMe" devLabel="Notify me" translation="Сообщите мне" />
+	<label commandName="SimilarPartsOfflineModeTip" devLabel="Unavailable in Offline mode.&lt;br/&gt;Go back online to run this tool, or wait a moment and try again." translation="Недоступно в автономном режиме. &lt;br/&gt; Вернитесь в Интернет, чтобы запустить этот инструмент, или подождите немного и повторите попытку." />
+	<label commandName="TaskCreateFailedNotificationHeading" devLabel="Task not created" translation="Задача не создана" />
+	<label commandName="TaskCreateFailedNotificationMessage" devLabel="Could not create the task. Try again." translation="Не удалось создать задачу. Попробуйте еще раз." />
+	<label commandName="TaskCreatedNotificationHeading" devLabel="Task created" translation="Задача создана" />
+	<label commandName="TaskCreatedNotificationMessage" devLabel="Your task has been created successfully." translation="Ваша задача успешно создана." />
+	<label commandName="TaskManagementCmd" devLabel="Tasks panel" translation="Панель задач" />
+	<label commandName="TaskManagementCreateTaskCmd" devLabel="New Task" translation="Новая задача" />
+	<label commandName="TaskManagementCreateTaskCommit" devLabel="Ok" translation="Ok" />
+	<label commandName="TaskManagementCreateTaskTitle" devLabel="New Task" translation="Новая задача" />
+	<label commandName="TaskManagementOpenTasksCmd" devLabel="Open on the Web" translation="Открыть в Интернете" />
+	<label commandName="TaskManagementRelatedTasksCmd" devLabel="Related Tasks" translation="Связанные задачи" />
+	<label commandName="TaskManagementRelatedTasksTitle" devLabel="Related Tasks" translation="Связанные задачи" />
+	<label commandName="TimelineBuilderCommand" devLabel="Generate Timeline" translation="Создать временную шкалу" />
+	<label commandName="TimelineBuilderGeometry" devLabel="Select body" translation="Выберите тело" />
+	<label commandName="TimelineBuilderGeometryToolTip" devLabel="Select a body to generate timeline for." translation="Выберите тело, для которого нужно создать временную шкалу." />
+	<label commandName="UCAError" devLabel="Can't check the status of external references right now." translation="Сейчас невозможно проверить статус внешних ссылок." />
+	<label commandName="UCAOfflineQAT" devLabel="You are working offline. Changes to external references won't be synced." translation="Вы работаете офлайн. Изменения внешних ссылок не будут синхронизированы." />
+	<label commandName="UCAOfflineToolbar" devLabel="Not available while offline" translation="Недоступно в автономном режиме" />
+	<label commandName="UpdateAll" devLabel="Update All" translation="Обновить все" />
+	<label commandName="UpdateAllLatest" devLabel="Get All Latest Versions" translation="Получить все последние версии" />
+	<label commandName="UpdateAllLatestNote" devLabel="Fusion won't be able to undo this action. Continue? If you want to undo this later, you'll have to manually revert affected components using the History panel." translation="Fusion не сможет отменить это действие. Продолжать? Если вы захотите отменить это позже, вам придется вручную восстановить затронутые компоненты с помощью панели «История»." />
+	<label commandName="UpdateAllLatestTitle" devLabel="Update all to latest" translation="Обновить все до последней версии" />
+	<label commandName="UpdateAllLatestVersionsMessage" devLabel="This will update all components to their latest versions, even if the latest versions are not milestones." translation="При этом все компоненты будут обновлены до последних версий, даже если последние версии не являются вехами." />
+	<label commandName="UpdateAllLatestVersionsMessage_ccy" devLabel="This will update all components to their latest changes, even if the latest changes are not versions." translation="При этом все компоненты будут обновлены до последних изменений, даже если последние изменения не являются версиями." />
+	<label commandName="UpdateAllLatest_ccy" devLabel="Get All Latest Changes" translation="Получить все последние изменения" />
+	<label commandName="Update_Btn" devLabel="Update" translation="Обновить" />
+	<label commandName="VersionComponentsSelInput" devLabel="Components" translation="Компоненты" />
+	<label commandName="XrefUpdateBlockByMilestoneRef" devLabel="New Milestones in subcomponents available
+To consume changes, please open related parent assembly." translation="Доступны новые этапы в подкомпонентах
+Чтобы использовать изменения, откройте соответствующую родительскую сборку." />
+	<label commandName="XrefUpdateBlockByMilestoneRef_ccy" devLabel="New Versions in subcomponents available
+To consume changes, please open related parent assembly." translation="Доступны новые версии в подкомпонентах
+Чтобы использовать изменения, откройте соответствующую родительскую сборку." />
+	<label commandName="XrefUpdateMessage10" devLabel="This design contains Removed components which did not update. To complete the update, roll the history marker to before the earliest Remove feature and click the Get All Latest button.
+
+" translation="Этот дизайн содержит удаленные компоненты, которые не обновлялись. Чтобы завершить обновление, переместите маркер истории до самой ранней функции «Удалить» и нажмите кнопку «Получить все последние»." />
+	<label commandName="XrefUpdateMessage3" devLabel="%1% Component is still out of date. 
+Please run the Get All Latest command again." translation="Компонент %1% все еще устарел. 
+Пожалуйста, запустите команду «Получить все последние версии» еще раз." />
+	<label commandName="XrefUpdateMessage8" devLabel="Update %1% child components to their latest non-milestone version or milestone version if available." translation="Обновите дочерние компоненты %1% до последней версии, не являющейся контрольной, или контрольной версии, если она доступна." />
+	<label commandName="XrefUpdateMessage811" devLabel="%1% Components are out of date. 
+Click here to update all the out-of-date references." translation="Компоненты %1% устарели. 
+Нажмите здесь, чтобы обновить все устаревшие ссылки." />
+	<label commandName="XrefUpdateMessage812" devLabel="Update %1% child components to their latest non-milestone version." translation="Обновите дочерние компоненты %1% до последней версии, не являющейся контрольной." />
+	<label commandName="XrefUpdateMessage812_ccy" devLabel="Update %1% child components to their latest non-version change." translation="Обновите дочерние компоненты %1% до последних изменений, не связанных с версией." />
+	<label commandName="XrefUpdateMessage813" devLabel="Update %1% Assembly References." translation="Обновите ссылки на сборки %1%." />
+	<label commandName="XrefUpdateMessage814" devLabel="Update %1% Assembly References." translation="Обновите ссылки на сборки %1%." />
+	<label commandName="XrefUpdateMessage815" devLabel="Update %1% child components and %2% Assembly References." translation="Обновите дочерние компоненты %1% и ссылки на сборки %2%." />
+	<label commandName="XrefUpdateMessage816" devLabel="Update %1% child component and %2% Assembly Reference." translation="Обновите дочерний компонент %1% и справочник по сборке %2%." />
+	<label commandName="XrefUpdateMessage817" devLabel="Update %1% child component and %2% Assembly References." translation="Обновите дочерний компонент %1% и ссылки на сборки %2%." />
+	<label commandName="XrefUpdateMessage818" devLabel="Update %1% child components and %2% Assembly Reference." translation="Обновите дочерние компоненты %1% и справочник по сборке %2%." />
+	<label commandName="XrefUpdateMessage8_ccy" devLabel="Update %1% child components to their latest non-version change or version if available." translation="Обновите дочерние компоненты %1% до последних изменений, не связанных с версией, или версии, если она доступна." />
+	<label commandName="XrefUpdateMessage9" devLabel="Update %1% child component to latest non-milestone version or milestone version if available." translation="Обновите дочерний компонент %1% до последней версии, не являющейся контрольной, или контрольной версии, если она доступна." />
+	<label commandName="XrefUpdateMessage911" devLabel="%1% Component is out of date. 
+Click here to update out-of-date reference." translation="Компонент %1% устарел. 
+Нажмите здесь, чтобы обновить устаревшую ссылку." />
+	<label commandName="XrefUpdateMessage912" devLabel="Update %1% child component to latest non-milestone version." translation="Обновите дочерний компонент %1% до последней версии, не являющейся контрольной." />
+	<label commandName="XrefUpdateMessage912_ccy" devLabel="Update %1% child component to latest non-version change." translation="Обновите дочерний компонент %1% до последнего изменения, не связанного с версией." />
+	<label commandName="XrefUpdateMessage913" devLabel="Component is out of date. 
+Click here to update all the out-of-date references." translation="Компонент устарел. 
+Нажмите здесь, чтобы обновить все устаревшие ссылки." />
+	<label commandName="XrefUpdateMessage9_ccy" devLabel="Update %1% child component to latest non-version change or version if available." translation="Обновите дочерний компонент %1% до последней версии, не связанной с версией, или версии, если она доступна." />
+	<label commandName="XrefUpdateMessageAfterGetAllLatest" devLabel="%1% Components are still out of date. 
+Please run the Get All Latest command again." translation="Компоненты %1% все еще устарели. 
+Пожалуйста, запустите команду «Получить все последние версии» еще раз." />
+	<label commandName="atlReloadFirst" devLabel="There is a newer version of this assembly. Please refresh to it before advancing to latest." translation="Есть более новая версия этой сборки. Пожалуйста, обновите его, прежде чем переходить к последней версии." />
+	<label commandName="buttonTitle" devLabel="Insert" translation="Вставка" />
+	<label commandName="changesAreUnsavableRO" devLabel="Some changes to this design are unsaved. You won’t be able to save the changes while the design is temporarily read-only for you.&lt;br&gt;&lt;br&gt;Make design read-only anyway?&lt;br&gt;&lt;br&gt; %1%Learn More " translation="Некоторые изменения в этом дизайне не сохранены. Вы не сможете сохранить изменения, пока дизайн временно доступен вам только для чтения. &lt;br&gt; &lt;br&gt; Все равно сделать дизайн доступным только для чтения? &lt;br&gt; &lt;br&gt; %1% Узнать больше" />
+	<label commandName="column_widths" devLabel="Saved column widths." translation="Сохраненная ширина столбцов." />
+	<label commandName="expanded_rows" devLabel="Saved expanded rows." translation="Сохранены развернутые строки." />
+	<label commandName="graph_view_expanded_nodes" devLabel="Saved expanded nodes." translation="Сохранены расширенные узлы." />
+	<label commandName="graph_view_visibility_settings" devLabel="Saved graph view visibility settings." translation="Сохранены настройки видимости представления графика." />
+	<label commandName="lclzAdvanceToLatestText" devLabel="Advance to Latest" translation="Перейти к последней версии" />
+	<label commandName="lclzAdvanceToLatestText1" devLabel="Advances all components in the assembly with their latest changes, even if those changes are not versions." translation="Перемещает все компоненты сборки с последними изменениями, даже если эти изменения не являются версиями." />
+	<label commandName="lclzAssignItemNumberCmd" devLabel="Assign Item Number" translation="Присвоить номер позиции" />
+	<label commandName="lclzAssignItemNumberCmd1" devLabel="Assign unique item numbers to selected components for tracking throughout their life cycles." translation="Присвойте уникальные номера позиций выбранным компонентам для отслеживания на протяжении всего их жизненного цикла." />
+	<label commandName="lclzAssignItemNumberCmd2" devLabel="Items are set to “unreleased” and are accessible in Fusion Manage." translation="Элементам присвоен статус «неизданные», и они доступны в Fusion Manage." />
+	<label commandName="lclzAutomatedModelingCommandTooltip" devLabel="Generates design alternatives between geometries in space that you want to connect." translation="Создает альтернативные варианты проектирования между геометриями в пространстве, которые вы хотите соединить." />
+	<label commandName="lclzAutomatedModelingCommandTooltipDesc" devLabel="Select at least two faces to connect. Optionally, you can select areas where you don't want to create new geometry. The alternatives are generated automatically. Explore them and select the alternative that best suits your needs." translation="Выберите как минимум две грани для соединения. При желании вы можете выбрать области, в которых не хотите создавать новую геометрию. Альтернативы генерируются автоматически. Изучите их и выберите альтернативу, которая лучше всего соответствует вашим потребностям." />
+	<label commandName="lclzDisableReadOnlyCmd" devLabel="Make Design Savable" translation="Сделайте дизайн сохраняемым" />
+	<label commandName="lclzDisableReadOnlyCmd1" devLabel="&lt;b&gt;Current Status: Read-Only&lt;/b&gt;" translation="&lt;b&gt; Текущий статус: Только чтение &lt;/b&gt;" />
+	<label commandName="lclzDisableReadOnlyCmd2" devLabel="Click to make the design savable again." translation="Нажмите, чтобы снова сохранить дизайн." />
+	<label commandName="lclzDisableReadOnlyCmd3" devLabel="You can reserve the design and save pending changes." translation="Вы можете зарезервировать дизайн и сохранить ожидающие изменения." />
+	<label commandName="lclzECOReleaseCmd" devLabel="Release with Change Order" translation="Релиз с порядком изменения" />
+	<label commandName="lclzECOReleaseCmd1" devLabel="Releases the selected components with a change order." translation="Деблокирует выбранные компоненты с порядком изменения." />
+	<label commandName="lclzECOReleaseCmd2" devLabel="Includes full audit trail and approval workflow. Internal components and external references are supported." translation="Включает полный контрольный журнал и рабочий процесс утверждения. Поддерживаются внутренние компоненты и внешние ссылки." />
+	<label commandName="lclzEnableReadOnlyCmd" devLabel="Make Design Read-Only" translation="Сделать дизайн доступным только для чтения" />
+	<label commandName="lclzEnableReadOnlyCmd1" devLabel="&lt;b&gt;Current Status: Savable&lt;/b&gt;" translation="&lt;b&gt; Текущий статус: можно сохранить &lt;/b&gt;" />
+	<label commandName="lclzEnableReadOnlyCmd2" devLabel="Click to make the design temporarily read-only for you." translation="Нажмите, чтобы сделать дизайн временно доступным только для чтения." />
+	<label commandName="lclzEnableReadOnlyCmd3" devLabel="Other project members can reserve the design." translation="Другие участники проекта могут зарезервировать дизайн." />
+	<label commandName="lclzGoToChangeOrderCmd" devLabel="Change Orders" translation="Изменение заказов" />
+	<label commandName="lclzGoToChangeOrderCmd1" devLabel="Opens Fusion Manage in your default browser and shows change order information for the currently selected item." translation="Открывает Fusion Manage в браузере по умолчанию и отображает информацию о порядке изменения для выбранного в данный момент элемента." />
+	<label commandName="lclzGoToChangeOrderCmd2" devLabel="If the current selection is not assigned as an item in Fusion Manage, the list of change orders is shown." translation="Если текущий выбор не назначен как элемент в Fusion Manage, отображается список заказов на изменение." />
+	<label commandName="lclzGoToDashboardCmd" devLabel="Dashboard" translation="Панель управления" />
+	<label commandName="lclzGoToDashboardCmd1" devLabel="Opens the Fusion Manage Dashboard in your default browser." translation="Открывает панель управления Fusion Manage в браузере по умолчанию." />
+	<label commandName="lclzGoToDashboardCmd2" devLabel="The Dashboard is a central place where you can access your Fusion Manage information, such as charts and outstanding work." translation="Панель мониторинга — это центральное место, где вы можете получить доступ к информации Fusion Manage, например диаграммам и выдающимся работам." />
+	<label commandName="lclzGoToItemDetailsCmd" devLabel="Details" translation="Подробности" />
+	<label commandName="lclzGoToItemDetailsCmd1" devLabel="Opens Fusion Manage in your default browser and shows the Details page for the currently selected item." translation="Открывает Fusion Manage в браузере по умолчанию и отображает страницу сведений для выбранного в данный момент элемента." />
+	<label commandName="lclzGoToItemDetailsCmd2" devLabel="If the current selection is not assigned as an item in Fusion Manage, the list of items and BOMs is shown." translation="Если текущий выбор не назначен как элемент в Fusion Manage, отображается список элементов и спецификаций." />
+	<label commandName="lclzGraphViewText1" devLabel="Shows how data elements connect in a visual graph." translation="Показывает, как элементы данных соединяются в визуальном графике." />
+	<label commandName="lclzGraphViewText2" devLabel="Double click any subassembly node to explore its connected data." translation="Дважды щелкните любой узел узла сборки, чтобы изучить связанные с ним данные." />
+	<label commandName="lclzLinkDocumentSelectCmd1" devLabel="Select a Fusion design or drawing to link to the task." translation="Выберите проект или рисунок Fusion, чтобы связать его с задачей." />
+	<label commandName="lclzLinkDocumentSelectCmd2" devLabel="Supports .f3d and .f2d files from your hub projects." translation="Поддерживает файлы .f3d и .f2d из ваших хаб-проектов." />
+	<label commandName="lclzMaterializedBomCmd" devLabel="Bill of Materials" translation="Спецификация материалов" />
+	<label commandName="lclzMaterializedBomCmd1" devLabel="Opens the bill of materials for this design." translation="Открывает спецификацию для этой конструкции." />
+	<label commandName="lclzMaterializedBomCmd2" devLabel="(May not be available in some situations, such as when viewing a configured design, or when Fusion is offline.)" translation="(Может быть недоступно в некоторых ситуациях, например, при просмотре настроенного проекта или когда Fusion находится в автономном режиме.)" />
+	<label commandName="lclzPartNumberMembersCmd" devLabel="Shared Part Number Group Members" translation="Члены группы общего номера детали" />
+	<label commandName="lclzPartNumberMembersCmd1" devLabel="Opens the list of members in Part Number Group ." translation="Открывает список участников в группе номеров деталей." />
+	<label commandName="lclzPartNumberMembersCmd2" devLabel="(May not be available in offline.)" translation="(Может быть недоступно в автономном режиме.)" />
+	<label commandName="lclzPlsRestart" devLabel="Downloadable material feature will be re-enabled" translation="Функция загружаемых материалов будет снова включена." />
+	<label commandName="lclzPlsRestart2" devLabel="after Fusion finishes the live update and restarts..." translation="после того, как Fusion завершит оперативное обновление и перезапустится..." />
+	<label commandName="lclzQuickReleaseCmd" devLabel="Quick Release" translation="Быстрый выпуск" />
+	<label commandName="lclzQuickReleaseCmd1" devLabel="Transitions the component to the next life cycle state or revision without a change order." translation="Переводит компонент в следующее состояние жизненного цикла или редакцию без порядка изменения." />
+	<label commandName="lclzQuickReleaseCmd2" devLabel="The final release still requires a change order. This only works on the top level component or external references - not internal components." translation="Финальная версия по-прежнему требует порядка изменений. Это работает только с компонентом верхнего уровня или внешними ссылками, а не с внутренними компонентами." />
+	<label commandName="lclzShowChangeAwarenessToolbarCmdText" devLabel="Change Summary" translation="Сводка изменений" />
+	<label commandName="lclzShowHistoryToolbarCmdDesc1" devLabel="Displays the version history of the selected component." translation="Отображает историю версий выбранного компонента." />
+	<label commandName="lclzShowHistoryToolbarCmdDesc2" devLabel="Select a component to view its version history and optionally choose a different version." translation="Выберите компонент, чтобы просмотреть историю его версий, и при необходимости выберите другую версию." />
+	<label commandName="lclzShowHistoryToolbarCmdText" devLabel="History" translation="История" />
+	<label commandName="lclzSimilarParts1" devLabel="Finds components in your hub that are similar to those in the active design.  You can select similar components and open them or insert them into your design. This is available for solid bodies only." translation="Находит в хабе компоненты, аналогичные компонентам в активной конструкции.  Вы можете выбрать похожие компоненты и открыть их или вставить в свой проект. Это доступно только для твердых тел." />
+	<label commandName="lclzSimilarPartsTipsAndTricksDesc" devLabel="Using similar components helps you reduce duplicate parts." translation="Использование аналогичных компонентов помогает уменьшить количество дублирующихся деталей." />
+	<label commandName="lclzSimilarPartsTipsAndTricksTips" devLabel="Finds components in your hub that are similar to those in the active design. Select similar components and open them or insert them into your design. This is available for solid bodies only." translation="Находит в хабе компоненты, аналогичные компонентам в активной конструкции. Выберите похожие компоненты и откройте их или вставьте в свой дизайн. Это доступно только для твердых тел." />
+	<label commandName="lclzSimilarPartsTipsAndTricksTitle" devLabel="Find Similar Components Information" translation="Найдите информацию о похожих компонентах" />
+	<label commandName="lclzSimilarPartsTitle" devLabel="Find Similar Components" translation="Найдите похожие компоненты" />
+	<label commandName="lclzTaskManagementCreateTaskCmd1" devLabel="Creates a new task in the task management system." translation="Создает новую задачу в системе управления задачами." />
+	<label commandName="lclzTaskManagementCreateTaskCmd2" devLabel="Opens a dialog to create and assign a new task." translation="Открывает диалог для создания и назначения новой задачи." />
+	<label commandName="lclzTaskManagementOpenTasksCmd1" devLabel="Opens all tasks in your default web browser." translation="Открывает все задачи в веб-браузере по умолчанию." />
+	<label commandName="lclzTaskManagementOpenTasksCmd2" devLabel="View and manage all your assigned tasks in the web interface." translation="Просматривайте и управляйте всеми назначенными вам задачами в веб-интерфейсе." />
+	<label commandName="lclzTaskManagementRelatedTasksCmd1" devLabel="Shows tasks related to the current item or selection." translation="Показывает задачи, связанные с текущим элементом или выбором." />
+	<label commandName="lclzTaskManagementRelatedTasksCmd2" devLabel="View and manage tasks that are associated with the current context." translation="Просматривайте и управляйте задачами, связанными с текущим контекстом." />
+	<label commandName="lclzTimelineBuilder1" devLabel="AutoTimeline capabilities in this preview may evolve over time, and your feedback helps improve results." translation="Возможности AutoTimeline в этой предварительной версии могут со временем развиваться, и ваши отзывы помогут улучшить результаты." />
+	<label commandName="lclzTimelineBuilder2" devLabel="AutoTimeline helps generate a parametric timeline for imported bodies, making them easier to edit and reuse in Fusion." translation="AutoTimeline помогает создавать параметрическую временную шкалу для импортированных тел, что упрощает их редактирование и повторное использование в Fusion." />
+	<label commandName="lclzTimelineBuilderTipsAndTricksDesc" devLabel="You can generate multiple timelines individually that you can access from the Job Status dialog." translation="Вы можете создать несколько временная шкалаов по отдельности, к которым вы сможете получить доступ из диалогового окна «Статус задания»." />
+	<label commandName="lclzTimelineBuilderTipsAndTricksTips" devLabel="AutoTimeline helps generate a parametric timeline for imported bodies, making them easier to edit and reuse in Fusion." translation="AutoTimeline помогает создавать параметрическую временную шкалу для импортированных тел, что упрощает их редактирование и повторное использование в Fusion." />
+	<label commandName="lclzTimelineBuilderTipsAndTricksTitle" devLabel="AutoTimeline Information" translation="Информация об автовременной шкале" />
+	<label commandName="lclzTimelineBuilderTitle" devLabel="Generate Timeline (Tech Preview)" translation="Создать временную шкалу (технический обзор)" />
+	<label commandName="lclzUCADesc1" devLabel="Displays a list of changes made to the current assembly and its external references." translation="Отображает список изменений, внесенных в текущую сборку и ее внешние ссылки." />
+	<label commandName="lclzUCADesc2" devLabel="Select a component to highlight it in the canvas." translation="Выберите компонент, чтобы выделить его на холсте." />
+	<label commandName="lclzWantToRestart" devLabel="Want to restart" translation="Хочу перезапустить" />
+	<label commandName="lclzWantToRestart2" devLabel="Want to restart 2" translation="Хочу перезапустить 2" />
+	<label commandName="manageExtPunchoutNotifHeading" devLabel="New buttons added to the Manage tab." translation="На вкладку «Управление» добавлены новые кнопки." />
+	<label commandName="manageExtPunchoutNotifMsg" devLabel="Use them to open process management data in a browser." translation="Используйте их, чтобы открыть данные управления процессом в браузере." />
+	<label commandName="openUrl_close" devLabel="Close" translation="Закрыть" />
+	<label commandName="openUrl_error" devLabel="This feature is unavailable at the moment. Try again later." translation="Эта функция в данный момент недоступна. Повторите попытку позже." />
+	<label commandName="ordered_columns" devLabel="Saved ordered columns." translation="Сохранены упорядоченные столбцы." />
+	<label commandName="selected_columns" devLabel="Saved selected columns." translation="Сохранены выбранные столбцы." />
+	<label commandName="selected_entity" devLabel="Selected CAD entity." translation="Выбранный объект САПР." />
+	<label commandName="switchToECORelease" devLabel="This cannot be released using Quick Release because it contains internal components. &lt;br&gt;
+&lt;/br&gt;&lt;br&gt;
+&lt;/br&gt;You can release it using Release with CO, or cancel and return to your workspace.&lt;br&gt;
+&lt;/br&gt;&lt;br&gt;
+&lt;/br&gt;" translation="Его нельзя освободить с помощью Quick Release, поскольку он содержит внутренние компоненты.  &lt;br&gt; 
+ &lt;/br&gt; &lt;br&gt; 
+ &lt;/br&gt; Вы можете освободить его с помощью Release with CO или отменить и вернуться в свое рабочее пространство. &lt;br&gt; 
+ &lt;/br&gt; &lt;br&gt; 
+ &lt;/br&gt;" />
+	<label commandName="switchToECORelease_No" devLabel="Cancel" translation="Отмена" />
+	<label commandName="switchToECORelease_Yes" devLabel="Release with CO" translation="Выпуск с CO" />
+	<label commandName="user_performed_search_lists" devLabel="Saved user performed search lists." translation="Сохраненные списки поиска, выполненные пользователем." />
+</Resource>

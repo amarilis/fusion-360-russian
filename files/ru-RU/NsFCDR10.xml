@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="CannotLoadComponentText" devLabel="Unable to access this feature right now. Please try again later." translation="Сейчас невозможно получить доступ к этой функции. Пожалуйста, повторите попытку позже." />
+	<label commandName="CannotLoadComponentTitle" devLabel="Could not open" translation="Не удалось открыть" />
+</Resource>

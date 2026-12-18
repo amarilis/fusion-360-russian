@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Body" devLabel="Body" translation="Тело" />
+	<label commandName="Edge" devLabel="Edge" translation="Ребро" />
+	<label commandName="Face" devLabel="Face" translation="Грань" />
+	<label commandName="SimAppliedTemperatureLoadName" devLabel="Applied Temperature" translation="Применяемая температура" />
+	<label commandName="SimAttributeTypeNotSupportedByStudy" devLabel="This attribute is not supported by the current study type." translation="Этот атрибут не поддерживается текущим типом исследования." />
+	<label commandName="SimBearingLoadAngleReferenceNotSupported" devLabel="A reference is not supported when defining a bearing load direction by angles." translation="Ссылка не поддерживается при определении направления нагрузки на подшипник с помощью углов." />
+	<label commandName="SimBodyLoadAlreadyExists" devLabel="Only one load of this type is allowed per load case." translation="В каждом случае нагрузки допускается только одна нагрузка этого типа." />
+	<label commandName="SimCallThermalLoad" devLabel="Click here to select 'Thermal Load'." translation="Нажмите здесь, чтобы выбрать «Тепловая нагрузка»." />
+	<label commandName="SimCommandUnitSystemName" devLabel="Override Unit System" translation="Переопределить систему единиц" />
+	<label commandName="SimConvectionLoadName" devLabel="Convection" translation="Конвекция" />
+	<label commandName="SimDisabledThermalLoad" devLabel="Warning: Temperature results are used directly from the linked study therefore existing thermal loads are ignored%1%." translation="Предупреждение. Результаты температуры используются непосредственно из связанного исследования, поэтому существующие тепловые нагрузки игнорируются. %1%." />
+	<label commandName="SimEditedLoadIsMissing" devLabel="Edited load is missing" translation="Отредактированная загрузка отсутствует" />
+	<label commandName="SimEntityTypeNotSupportedForConstraint" devLabel="The selected entity type is not supported for this constraint type." translation="Выбранный тип сущности не поддерживается для этого типа ограничения." />
+	<label commandName="SimEntityTypeNotSupportedForLoad" devLabel="The selected entity type is not supported for this load type." translation="Выбранный тип объекта не поддерживается для этого типа нагрузки." />
+	<label commandName="SimFormatForNewNameSimThermalTransientConvectionLoad" devLabel="Transient Convection%1%" translation="Переходная конвекция %1%" />
+	<label commandName="SimFormatForNewNameSimThermalTransientEmissivityLoad" devLabel="Transient Radiation%1%" translation="Переходное излучение %1%" />
+	<label commandName="SimFormatForNewNameSimThermalTransientInternalHeatLoad" devLabel="Transient Internal Heat%1%" translation="Переходный внутренний нагрев %1%" />
+	<label commandName="SimFormatForNewNameSimThermalTransientSurfaceHeatLoad" devLabel="Transient Heat Source%1%" translation="Переходный источник тепла %1%" />
+	<label commandName="SimFormatForNewNameSimThermalTransientTemperatureLoad" devLabel="Transient Temperature%1%" translation="Переходная температура %1%" />
+	<label commandName="SimGenerativeAdditiveMethodGroup" devLabel="Additive" translation="Аддитивное производство" />
+	<label commandName="SimGenerativeAllMethodssGroup" devLabel="All methods" translation="Все методы" />
+	<label commandName="SimGenerativeCuttingMethodGroup" devLabel="2-axis Cutting" translation="2-осевая резка" />
+	<label commandName="SimGenerativeDieCastingMethodGroup" devLabel="Casting" translation="Кастинг" />
+	<label commandName="SimGenerativeMillingMethodGroup" devLabel="Milling" translation="Фрезерование" />
+	<label commandName="SimGenerativeUnrestrictedMethodGroup" devLabel="Unrestricted" translation="Неограниченный" />
+	<label commandName="SimHeatSourceOnEdgesNotSupported" devLabel="Heat source loads applied to edges in Fusion are not supported in Ansys." translation="Нагрузки источника тепла, приложенные к рёбрам в Fusion, не поддерживаются в Ansys." />
+	<label commandName="SimInchImperialUnitSystemName" devLabel="U.S. (in)" translation="США (в)" />
+	<label commandName="SimIndepTmpr" devLabel="Independent Temperature %1%" translation="Независимая температура %1%" />
+	<label commandName="SimInternalHeatLoadName" devLabel="Internal Heat" translation="Внутреннее тепло" />
+	<label commandName="SimInvalidInternalHeatnLoadNotSupported" devLabel="Temperature-dependent internal heat loads used in Fusion are sent as constant load. You will have to delete and recreate such loads on the Ansys side." translation="Зависящие от температуры внутренние тепловые нагрузки, используемые в Fusion, передаются как постоянная нагрузка. Вам придется удалять и заново создавать такие нагрузки на стороне Ansys." />
+	<label commandName="SimInvalidLoad" devLabel="Warning: Invalid load: %1%%2%." translation="Предупреждение: недопустимая загрузка: %1% %2% ." />
+	<label commandName="SimLoadCaseString" devLabel=" in load case &quot;%1%&quot;" translation="в случае нагрузки &quot;%1%&quot;" />
+	<label commandName="SimMissingLoadTarget" devLabel="Warning: Load with lost target(s): %1%%2%." translation="Предупреждение: загрузка с потерянной целью(ями): %1% %2% ." />
+	<label commandName="SimMixedSelectionTypes" devLabel="The selection contains mixed entity types." translation="Выборка содержит смешанные типы объектов." />
+	<label commandName="SimNoThermalLoad" devLabel="Cannot solve: No temperature based load defined%1%." translation="Невозможно решить: не определена температурная нагрузка %1%." />
+	<label commandName="SimNonPlanarEdgeNotSupportedForRoller" devLabel="A frictionless constraint requires a straight or planar edge." translation="Ограничение без трения требует прямого или плоского рёбра." />
+	<label commandName="SimNothingIsSelected" devLabel="Nothing is selected." translation="Ничего не выбрано." />
+	<label commandName="SimRadiationLoadName" devLabel="Radiation" translation="Радиация" />
+	<label commandName="SimRadiationLoadNotSupported" devLabel="Thermal radiation loads used in Fusion are not supported in Ansys Discovery" translation="Нагрузки теплового излучения, используемые в Fusion, не поддерживаются в Ansys Discovery." />
+	<label commandName="SimReferenceEntityTypeNotSupportedForLoad" devLabel="The selected reference entity type is not supported for this load type." translation="Выбранный тип эталонного объекта не поддерживается для этого типа нагрузки." />
+	<label commandName="SimReportTransientAppliedTemperature" devLabel="Transient Applied Temperature" translation="Переходная прикладная температура" />
+	<label commandName="SimReportTransientConvection" devLabel="Transient Convection" translation="Переходная конвекция" />
+	<label commandName="SimReportTransientInternalHeat" devLabel="Transient Internal Heat" translation="Переходное внутреннее тепло" />
+	<label commandName="SimReportTransientRadiation" devLabel="Transient Radiation" translation="Переходное излучение" />
+	<label commandName="SimReportTransientSurfaceHeat" devLabel="Transient Heat Source" translation="Переходный источник тепла" />
+	<label commandName="SimSICustomUnitSystemName" devLabel="Custom" translation="Пользовательский" />
+	<label commandName="SimSIMetricUnitSystemName" devLabel="Metric (SI)" translation="Метрическая система (СИ)" />
+	<label commandName="SimStatusInternalHeatNegative" devLabel="Negative Heat Value" translation="Отрицательная теплотворная способность" />
+	<label commandName="SimSurfaceHeatLoadName" devLabel="Heat Source" translation="Источник тепла" />
+	<label commandName="SimTemperatureLoadValue" devLabel="Value" translation="Значение" />
+	<label commandName="SimThermalConvectionLoadSingleConvection" devLabel="Convection" translation="Конвекция" />
+	<label commandName="SimThermalConvectionLoadTemperature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimThermalEmissivityLoadAbsorptivityEmissivity" devLabel="Absorptivity" translation="Поглощающая способность" />
+	<label commandName="SimThermalEmissivityLoadSingleEmissivity" devLabel="Emissivity" translation="Коэффициент излучения" />
+	<label commandName="SimThermalEmissivityLoadTemperature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimThermalInternalHeatLoadIndependent" devLabel="Independent Temperature" translation="Независимая температура" />
+	<label commandName="SimThermalInternalHeatLoadPerEntity" devLabel="Load Per Entity" translation="Загрузка на объект" />
+	<label commandName="SimThermalInternalHeatLoadPerUnitVolume" devLabel="Per Unit Volume" translation="За единицу объема" />
+	<label commandName="SimThermalInternalHeatLoadSelectionName" devLabel="Internal Heat" translation="Внутреннее тепло" />
+	<label commandName="SimThermalInternalHeatLoadSingleValue" devLabel="Internal Heat" translation="Внутреннее тепло" />
+	<label commandName="SimThermalLoadHierarchy" devLabel="Warning: Two or more Temperature Loads overlap: %1% on %2% and %3% on %4%. Only %5% will be used." translation="Предупреждение: Две или более температурные нагрузки перекрываются: %1% на %2% и %3% на %4%. Будет использоваться только %5%." />
+	<label commandName="SimThermalLoadInvalidConvectionCoefficient" devLabel="Convection coefficient must be finite." translation="Коэффициент конвекции должен быть конечным." />
+	<label commandName="SimThermalLoadInvalidTemperature" devLabel="Temperature must be finite." translation="Температура должна быть конечной." />
+	<label commandName="SimThermalLoadNegativeTemperature" devLabel="Temperature must be greater than or equal to 0." translation="Температура должна быть больше или равна 0." />
+	<label commandName="SimThermalLoadNonPositiveConvectionCoefficient" devLabel="Convection coefficient must be greater than 0." translation="Коэффициент конвекции должен быть больше 0." />
+	<label commandName="SimThermalNeedsHeatSourceAndSink" devLabel="Load case &quot;%1%&quot; must define a sink of heat in addition to a source of heat." translation="Вариант нагрузки «%1%» должен определять не только источник тепла, но и поглотитель тепла." />
+	<label commandName="SimThermalSurfaceHeatLoadIndependent" devLabel="Independent Temperature" translation="Независимая температура" />
+	<label commandName="SimThermalSurfaceHeatLoadPerUnit" devLabel="Per Unit" translation="За единицу" />
+	<label commandName="SimThermalSurfaceHeatLoadRefEntType" devLabel="Referenced Entity Type" translation="Ссылочный тип сущности" />
+	<label commandName="SimThermalSurfaceHeatLoadSingleValue" devLabel="Value" translation="Значение" />
+	<label commandName="SimUnitPercentage" devLabel="Percentage" translation="Процент" />
+	<label commandName="SimUnitPieces" devLabel="Pieces" translation="Штук" />
+	<label commandName="SimUnitsAcceleration" devLabel="Acceleration" translation="Ускорение" />
+	<label commandName="SimUnitsAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="SimUnitsCurrent" devLabel="Current" translation="Текущий" />
+	<label commandName="SimUnitsElectricalResistance" devLabel="Electrical Resistance" translation="Электрическое сопротивление" />
+	<label commandName="SimUnitsEnergy" devLabel="Energy" translation="Энергия" />
+	<label commandName="SimUnitsForce" devLabel="Force" translation="Сила" />
+	<label commandName="SimUnitsLength" devLabel="Length" translation="Длина" />
+	<label commandName="SimUnitsMass" devLabel="Mass" translation="Масса" />
+	<label commandName="SimUnitsPower" devLabel="Power" translation="Власть" />
+	<label commandName="SimUnitsPressure" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimUnitsTemprature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimUnitsTime" devLabel="Time" translation="Время" />
+	<label commandName="SimUnitsVelocity" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimUnitsViscosity" devLabel="Viscosity" translation="Вязкость" />
+	<label commandName="SimUnitsVoltage" devLabel="Voltage" translation="Напряжение" />
+	<label commandName="SimUnitsVolumeFlowRate" devLabel="Flow Rate" translation="Скорость потока" />
+	<label commandName="SimulationStudyIsMissing" devLabel="Simulation Study is missing" translation="Исследование моделирования отсутствует" />
+	<label commandName="Vertex" devLabel="Vertex" translation="Вершина" />
+</Resource>

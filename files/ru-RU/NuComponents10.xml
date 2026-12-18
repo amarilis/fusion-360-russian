@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="ASMFilesFilter" devLabel="ASM Files (*.asm)" translation="Файлы ASM (*.asm)" />
+	<label commandName="AngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="AreaInput1" devLabel="Area" translation="Область" />
+	<label commandName="AreaInput2" devLabel="Area" translation="Область" />
+	<label commandName="AxesVisibilityToggleCmd" devLabel="Show/Hide Axes" translation="Показать/скрыть оси" />
+	<label commandName="BodyFilterInput" devLabel="Body" translation="Тело" />
+	<label commandName="BrowserReorderCommand" devLabel="Reorder Component" translation="Изменить порядок компонентов" />
+	<label commandName="BrowserReorderComponentNamed" devLabel="Reorder %1%" translation="Изменить порядок %1%" />
+	<label commandName="CancelTRBodyRestructuring" devLabel="Cancel" translation="Отмена" />
+	<label commandName="CenterAxisToCenterAxisInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="CenterAxisToCenterAxisMaximumInput" devLabel="Maximum Distance" translation="Максимальное расстояние" />
+	<label commandName="CenterAxisToCenterAxisMinimumInput" devLabel="Minimum Distance" translation="Минимальное расстояние" />
+	<label commandName="CenterPositionInput1X" devLabel="Center Position X" translation="Центральное положение X" />
+	<label commandName="CenterPositionInput1Y" devLabel="Center Position Y" translation="Центральное положение Y" />
+	<label commandName="CenterPositionInput1Z" devLabel="Center Position Z" translation="Центральное положение Z" />
+	<label commandName="CenterPositionInput2X" devLabel="Center Position X" translation="Центральное положение X" />
+	<label commandName="CenterPositionInput2Y" devLabel="Center Position Y" translation="Центральное положение Y" />
+	<label commandName="CenterPositionInput2Z" devLabel="Center Position Z" translation="Центральное положение Z" />
+	<label commandName="CenterToCenterInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="CenterToCenterMinimumInput" devLabel="Minimum Distance" translation="Минимальное расстояние" />
+	<label commandName="ComponentFilterInput" devLabel="Component" translation="Компонент" />
+	<label commandName="ComponentsFilePathBrowse" devLabel="Browse..." translation="Обзор..." />
+	<label commandName="ComponentsFilePathClear" devLabel="Remove" translation="Удалить" />
+	<label commandName="ContextFolderTooltip" devLabel="Cached objects from a dissolved Assembly Context" translation="Кэшированные объекты из растворенного контекста сборки" />
+	<label commandName="ContinueTRBodyRestructuring" devLabel="Continue" translation="Продолжить" />
+	<label commandName="CopyCommand" devLabel="Copy" translation="Копировать" />
+	<label commandName="CreateSelectionGroupCmd" devLabel="Create Selection Set" translation="Создать набор выбора" />
+	<label commandName="CycleComponentColorCmd" devLabel="Cycle Component Color" translation="Цвет компонента цикла" />
+	<label commandName="DataBrowserCommand" devLabel="Launch Data Browser" translation="Запустить браузер данных" />
+	<label commandName="DeltaInputX" devLabel="X Delta" translation="Х Дельта" />
+	<label commandName="DeltaInputY" devLabel="Y Delta" translation="Y Дельта" />
+	<label commandName="DeltaInputZ" devLabel="Z Delta" translation="Z Дельта" />
+	<label commandName="DeltaTypeComponent1" devLabel="Component1" translation="Компонент1" />
+	<label commandName="DeltaTypeComponent1Desc" devLabel="Component 1 Coordinate System
+Displays the XYZ measurements aligned to
+the Component 1 Coordinate System." translation="Система координат компонента 1
+Отображает измерения XYZ, выровненные по
+Система координат Компонента 1." />
+	<label commandName="DeltaTypeComponent2" devLabel="Component2" translation="Компонент2" />
+	<label commandName="DeltaTypeComponent2Desc" devLabel="Component 2 Coordinate System
+Displays the XYZ measurements aligned to
+the Component 2 Coordinate System." translation="Система координат компонента 2
+Отображает измерения XYZ, выровненные по
+Система координат Компонента 2." />
+	<label commandName="DeltaTypeGloabal" devLabel="Global" translation="Глобальный" />
+	<label commandName="DeltaTypeGlobalDesc" devLabel="Global Coordinate System
+Displays the XYZ measurements aligned to
+the root component." translation="Глобальная система координат
+Отображает измерения XYZ, выровненные по
+корневой компонент." />
+	<label commandName="DeltaTypeOff" devLabel="DeltaOff" translation="ДельтаВыкл." />
+	<label commandName="DeltaTypeOffDesc" devLabel="None
+Hide XYZ measurements" translation="Нет
+Скрыть измерения XYZ" />
+	<label commandName="DiameterInput1" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="DiameterInput2" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="DistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="DoNotAllowInstallIDEWithoutNuComponentsPlugin" devLabel="Fusion is unable to install %1% because the IDE installer component (NuComponentsPlugin) is not loaded." translation="Fusion не удается установить %1%, поскольку не загружен компонент установщика IDE (NuComponentsPlugin)." />
+	<label commandName="DumpEntityCommand" devLabel="Dump Entity Info" translation="Дамп информации об объекте" />
+	<label commandName="DumpEntityCommandDesc" devLabel="Dump detailed info of selected object" translation="Выгрузить подробную информацию о выбранном объекте" />
+	<label commandName="DynamicControlID" devLabel="DynamicControlID" translation="ДинамическийControlID" />
+	<label commandName="EditComponentColorsCmd" devLabel="Edit Component Colors" translation="Редактировать цвета компонентов" />
+	<label commandName="EditComponentColorsCustomColor" devLabel="Custom color" translation="Пользовательский цвет" />
+	<label commandName="EditComponentColorsDisplayToggle" devLabel="Display Component Colors" translation="Цвета компонентов дисплея" />
+	<label commandName="EditComponentColorsMultiTarget" devLabel="%1% components" translation="Компоненты %1%" />
+	<label commandName="EditComponentColorsMultipleColors" devLabel="Multiple colors" translation="Несколько цветов" />
+	<label commandName="EditComponentColorsNoTarget" devLabel="(none)" translation="(нет)" />
+	<label commandName="EditComponentColorsSelectComponents" devLabel="Select components" translation="Выберите компоненты" />
+	<label commandName="EditComponentColorsStatusLabel" devLabel="Color status" translation="Статус цвета" />
+	<label commandName="EditComponentColorsSwatchGrid" devLabel="Palette" translation="Палитра" />
+	<label commandName="EditComponentColorsTargetKey" devLabel="Component" translation="Компонент" />
+	<label commandName="EditComponentColorsTargetSelection" devLabel="Component targets" translation="Компонентные цели" />
+	<label commandName="EditComponentColorsTargetValue" devLabel="Component selection" translation="Выбор компонентов" />
+	<label commandName="EditComponentColorsXRefMessage" devLabel="Colors assigned to external components won't persist after you close unless you save the change to the source designs. Use Edit In Place to assign and save component colors in the source design." translation="Цвета, назначенные внешним компонентам, не сохранятся после закрытия, если вы не сохраните изменения в исходных проектах. Используйте функцию «Редактировать на месте», чтобы назначить и сохранить цвета компонентов в исходном проекте." />
+	<label commandName="EntityFinderButton" devLabel="Search" translation="Поиск" />
+	<label commandName="EntityFinderNothingToZoom" devLabel="Nothing to zoom." translation="Нечего масштабировать." />
+	<label commandName="EntityTrackingDebugClose" devLabel="Close" translation="Закрыть" />
+	<label commandName="EntityTrackingDebugCommand" devLabel="Entity Tracking Debug" translation="Отладка отслеживания объектов" />
+	<label commandName="EntityTrackingDebugCommandDesc" devLabel="Capture and resolve EntityTracking reference keys for selected entities" translation="Захват и разрешение ссылочных ключей EntityTracking для выбранных объектов." />
+	<label commandName="EntityTrackingDebugCopyTip" devLabel="Copy reference key to clipboard" translation="Скопировать ссылочный ключ в буфер обмена" />
+	<label commandName="EntityTrackingDebugEmptyKey" devLabel="Reference key is empty." translation="Справочный ключ пуст." />
+	<label commandName="EntityTrackingDebugKeyFailed" devLabel="Failed to generate reference key." translation="Не удалось создать ссылочный ключ." />
+	<label commandName="EntityTrackingDebugMaxRows" devLabel="Maximum number of captured references reached." translation="Достигнуто максимальное количество захваченных ссылок." />
+	<label commandName="EntityTrackingDebugNoAsset" devLabel="No active design asset." translation="Нет активного дизайнерского актива." />
+	<label commandName="EntityTrackingDebugNoSegment" devLabel="No design segment." translation="Нет дизайнерского сегмента." />
+	<label commandName="EntityTrackingDebugNoSelection" devLabel="Please select an entity first." translation="Пожалуйста, сначала выберите объект." />
+	<label commandName="EntityTrackingDebugNoSelectionSet" devLabel="No active selection set." translation="Нет активного набора выбора." />
+	<label commandName="EntityTrackingDebugResolveFailed" devLabel="Cannot resolve the reference key." translation="Невозможно разрешить ссылочный ключ." />
+	<label commandName="ExtentsPrompt" devLabel="Terminates at selected object" translation="Заканчивается на выбранном объекте" />
+	<label commandName="FaceEdgeVertexFilterInput" devLabel="Face/Edge/Vertex" translation="Грань/Ребро/Вершина" />
+	<label commandName="FullAngleInput" devLabel="Full Angle" translation="Полный угол" />
+	<label commandName="InferenceAddRef" devLabel="Add Reference" translation="Добавить ссылку" />
+	<label commandName="InferenceConcentricTo" devLabel="Concentric To" translation="Концентрический" />
+	<label commandName="InferenceMatchDiameter" devLabel="Match Diameter" translation="Диаметр спички" />
+	<label commandName="InferenceMatchRadius" devLabel="Match Radius" translation="Радиус совпадения" />
+	<label commandName="InferenceSnapTo" devLabel="Snap To" translation="Привязать к" />
+	<label commandName="InferenceSnapToPt" devLabel="Snap to Point" translation="Привязка к точке" />
+	<label commandName="InspectAssemblyData" devLabel="Inspect Assembly Command" translation="Проверка команды сборки" />
+	<label commandName="JointDOFFlip" devLabel="Flip" translation="Обратить" />
+	<label commandName="LengthInput1" devLabel="Length" translation="Длина" />
+	<label commandName="LengthInput2" devLabel="Length" translation="Длина" />
+	<label commandName="LockJOOrientationLinux1" devLabel="Select a snap point to place the joint origin. (hold CTRL key to lock snaps)" translation="Выберите точку привязки, чтобы разместить начало соединения. (удерживайте клавишу CTRL, чтобы заблокировать привязки)" />
+	<label commandName="LockJOOrientationMac1" devLabel="Select a snap point to place the joint origin. (hold CMD key to lock snaps)" translation="Выберите точку привязки, чтобы разместить начало соединения. (удерживайте клавишу CMD, чтобы заблокировать снимки)" />
+	<label commandName="LockJOOrientationWin1" devLabel="Select a snap point to place the joint origin. (hold CTRL key to lock snaps)" translation="Выберите точку привязки, чтобы разместить начало соединения. (удерживайте клавишу CTRL, чтобы заблокировать привязки)" />
+	<label commandName="LoopLengthInput1" devLabel="Loop Length" translation="Длина петли" />
+	<label commandName="LoopLengthInput2" devLabel="Loop Length" translation="Длина петли" />
+	<label commandName="MaterialCommand" devLabel="Manage Materials" translation="Управление материалами" />
+	<label commandName="Maximum" devLabel="Maximum" translation="Максимум" />
+	<label commandName="MeasureCommand" devLabel="Measure" translation="Измерить" />
+	<label commandName="MeasureCommandDesc1" devLabel="Measure distance, angle, area, or position/delta." translation="Измерьте расстояние, угол, площадь или положение/дельту." />
+	<label commandName="MeasureCommandDesc2" devLabel="Select a vertex, edge, face, body, or component." translation="Выберите вершину, ребро, грань, тело или компонент." />
+	<label commandName="MeasureCommandPrecisionCursorPrompt" devLabel="Overrides the General precision setting in Preferences." translation="Переопределяет настройку «Общая точность» в настройках." />
+	<label commandName="MeasureCommandSecondaryUnitCursorPrompt" devLabel="Displays the measurement with secondary
+units in parentheses." translation="Отображает измерение со вторичным
+единицы в скобках." />
+	<label commandName="MeasureCommandSelectCursorPromptMac" devLabel="Select objects to measure." translation="Выберите объекты для измерения." />
+	<label commandName="MeasureCommandSelectCursorPromptSnapPointMac" devLabel="Select objects to measure. Hold Shift to remove snap points. Hold Ctrl to lock snap points." translation="Выберите объекты для измерения. Удерживайте Shift, чтобы удалить точки привязки. Удерживайте Ctrl, чтобы зафиксировать точки привязки." />
+	<label commandName="MeasureCommandSelectCursorPromptSnapPointWin" devLabel="Select objects to measure. Hold Shift to remove snap points. Hold Ctrl to lock snap points." translation="Выберите объекты для измерения. Удерживайте Shift, чтобы удалить точки привязки. Удерживайте Ctrl, чтобы зафиксировать точки привязки." />
+	<label commandName="MeasureCommandSelectCursorPromptWin" devLabel="Select objects to measure." translation="Выберите объекты для измерения." />
+	<label commandName="MeasureSecondaryUnitsCM" devLabel="cm" translation="cm" />
+	<label commandName="MeasureSecondaryUnitsFt" devLabel="ft" translation="ft" />
+	<label commandName="MeasureSecondaryUnitsIn" devLabel="in" translation="in" />
+	<label commandName="MeasureSecondaryUnitsM" devLabel="m" translation="m" />
+	<label commandName="MeasureSecondaryUnitsMM" devLabel="mm" translation="mm" />
+	<label commandName="MeasureSecondaryUnitsNone" devLabel="None" translation="Нет" />
+	<label commandName="MeasureTypeAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="MeasureTypeAngleDesc" devLabel="Measure Angle" translation="Измерить угол" />
+	<label commandName="MeasureTypeArea" devLabel="Area" translation="Область" />
+	<label commandName="MeasureTypeAreaDesc" devLabel="Measure Area" translation="Измерить площадь" />
+	<label commandName="MeasureTypeDistance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="MeasureTypeDistanceDesc" devLabel="Measure Distance" translation="Измерить расстояние" />
+	<label commandName="MeasureTypePositionDelta" devLabel="Position/Delta" translation="Позиция/Дельта" />
+	<label commandName="MeasureTypePositionDesc" devLabel="Measure Position/Delta" translation="Измерение положения/дельты" />
+	<label commandName="Minimum" devLabel="Minimum" translation="Минимум" />
+	<label commandName="POPAlongPathDirection" devLabel="Path Direction" translation="Направление пути" />
+	<label commandName="POPDirectionType" devLabel="Direction" translation="Направление" />
+	<label commandName="POPIdentical" devLabel="Identical" translation="Идентичный" />
+	<label commandName="POPOneDirection" devLabel="One Direction" translation="Одно направление" />
+	<label commandName="POPOrientationType" devLabel="Orientation" translation="Ориентация" />
+	<label commandName="POPSymmetric" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="PasteCommand" devLabel="Paste" translation="Вставить" />
+	<label commandName="PathPatternDistanceExtentDesc" devLabel="Specify the distance value for the full extent of the pattern along the path." translation="Укажите значение расстояния для всего массива вдоль пути." />
+	<label commandName="PathPatternDistanceSpacingDesc" devLabel="Specify the distance value between each pattern instance along the path." translation="Укажите значение расстояния между каждым экземпляром шаблона на пути." />
+	<label commandName="PatterOnPathCounterInput" devLabel="Quantity" translation="Количество" />
+	<label commandName="PatterOnPathCounterInputDesc" devLabel="Specify the number of pattern instances to create along the path." translation="Укажите количество экземпляров шаблона, которые нужно создать на пути." />
+	<label commandName="PatterOnPathDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="PatterOnPathStartPointDesc" devLabel="Specify the percentage value to offset the first pattern instance from the start point. Drag the start point along the path to reposition it." translation="Укажите процентное значение для смещения первого экземпляра шаблона от начальной точки. Перетащите начальную точку вдоль пути, чтобы изменить ее положение." />
+	<label commandName="PatterOnPathStartPointInput" devLabel="Start Point" translation="Начальная точка" />
+	<label commandName="PhysicalMaterialEditOnlyCommand" devLabel="Manage Physical Materials" translation="Управление физическими материалами" />
+	<label commandName="PlaneToCenterAxisInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="PlaneToCenterAxisMaximumInput" devLabel="Maximum Distance" translation="Максимальное расстояние" />
+	<label commandName="PlaneToCenterAxisMinimumInput" devLabel="Minimum Distance" translation="Минимальное расстояние" />
+	<label commandName="PlanesVisibilityToggleCmd" devLabel="Show/Hide Planes" translation="Показать/скрыть самолеты" />
+	<label commandName="PointsVisibilityToggleCmd" devLabel="Show/Hide Points" translation="Показать/скрыть точки" />
+	<label commandName="PositionInput1X" devLabel="X Position" translation="Позиция X" />
+	<label commandName="PositionInput1Y" devLabel="Y Position" translation="Позиция Y" />
+	<label commandName="PositionInput1Z" devLabel="Z Position" translation="Z-позиция" />
+	<label commandName="PositionInput2X" devLabel="X Position" translation="Позиция X" />
+	<label commandName="PositionInput2Y" devLabel="Y Position" translation="Позиция Y" />
+	<label commandName="PositionInput2Z" devLabel="Z Position" translation="Z-позиция" />
+	<label commandName="PositionProperty2" devLabel="Body" translation="Тело" />
+	<label commandName="PositionProperty3" devLabel="Output:" translation="Выход:" />
+	<label commandName="Precision0" devLabel="0" translation="0" />
+	<label commandName="Precision1" devLabel="0.1" translation="0.1" />
+	<label commandName="Precision2" devLabel="0.12" translation="0.12" />
+	<label commandName="Precision3" devLabel="0.123" translation="0.123" />
+	<label commandName="Precision4" devLabel="0.1234" translation="0.1234" />
+	<label commandName="Precision5" devLabel="0.12345" translation="0.12345" />
+	<label commandName="Precision6" devLabel="0.123456" translation="0.123456" />
+	<label commandName="Precision7" devLabel="0.1234567" translation="0.1234567" />
+	<label commandName="Precision8" devLabel="0.12345678" translation="0.12345678" />
+	<label commandName="PrecisionAll" devLabel="All Decimals" translation="Все десятичные дроби" />
+	<label commandName="PrecisionInput" devLabel="Precision" translation="Точность" />
+	<label commandName="PreviewAngle" devLabel="angle" translation="Угол" />
+	<label commandName="PreviewCenterCenterAxisToCenterAxis" devLabel="center axis to center axis" translation="центральная ось к центральной оси" />
+	<label commandName="PreviewCenterToCenter" devLabel="center to center" translation="от центра к центру" />
+	<label commandName="PreviewDiameter" devLabel="diameter" translation="Диаметр" />
+	<label commandName="PreviewDistance" devLabel="distance" translation="Расстояние" />
+	<label commandName="PreviewImageCommandDesc1" devLabel="Preview image in a dialog window." translation="Предварительный просмотр изображения в диалоговом окне." />
+	<label commandName="PreviewLength" devLabel="length" translation="Длина" />
+	<label commandName="PreviewPlaneToCenterAxis" devLabel="plane to center axis" translation="плоскость к центральной оси" />
+	<label commandName="PreviewRadius" devLabel="radius" translation="Радиус" />
+	<label commandName="PythonInteractiveCommand" devLabel="Interactive command to run Python Script..." translation="Интерактивная команда для запуска скрипта Python..." />
+	<label commandName="PythonSequentialCommand" devLabel="Sequential command to run Python Script..." translation="Последовательная команда для запуска скрипта Python..." />
+	<label commandName="RadiusInput1" devLabel="Radius" translation="Радиус" />
+	<label commandName="RadiusInput2" devLabel="Radius" translation="Радиус" />
+	<label commandName="ReanchoringHints" devLabel="Select perpendicular face for re-anchoring" translation="Выберите перпендикулярную грань для повторной анкеровки" />
+	<label commandName="ReanchoringObjectsHints" devLabel="Select new pivot location" translation="Выберите новое место поворота" />
+	<label commandName="RegexString" devLabel="Enter regular expression for selective journaling." translation="Введите регулярное выражение для выборочного ведения журнала." />
+	<label commandName="RemoveOverrideCommand" devLabel="Remove Appearance Override" translation="Удалить переопределение внешнего вида" />
+	<label commandName="RemoveVisibilityOverrideCommand" devLabel="Remove Visibility Overrides" translation="Удалить переопределения видимости" />
+	<label commandName="Reorient" devLabel="Set Pivot" translation="Установить точку поворота" />
+	<label commandName="Rest" devLabel="Rest" translation="Ребро" />
+	<label commandName="RestartSelectionInput" devLabel="Clear Selection" translation="Очистить выбор" />
+	<label commandName="ResultsDeltaGroupInput" devLabel="XYZ Delta" translation="XYZ Дельта" />
+	<label commandName="ResultsGroupInput" devLabel="Results" translation="Результаты" />
+	<label commandName="Reverse" devLabel="Reverse" translation="Реверс" />
+	<label commandName="SanityCheckCommand" devLabel="Sanity check bodies" translation="Органы проверки вменяемости" />
+	<label commandName="SaveAsASMCommand" devLabel="Save As ASM" translation="Сохранить как ASM" />
+	<label commandName="SaveAsSATCommand" devLabel="Save As SAT" translation="Сохранить как SAT" />
+	<label commandName="SecondaryUnitsInput" devLabel="Secondary Units" translation="Вторичные единицы" />
+	<label commandName="SelectSelectionGroupCmd" devLabel="Select" translation="Выбрать" />
+	<label commandName="SelectabilityToggleCmd" devLabel="Selectable/Unselectable" translation="Выбираемый/невыбираемый" />
+	<label commandName="SelectableUnselectableDescription" devLabel="&lt;br&gt;&lt;br&gt;Enables or disables selection of these objects in the canvas" translation="&lt;br&gt; &lt;br&gt; Включает или отключает выбор этих объектов на холсте." />
+	<label commandName="SelectableUnselectableFirstLine" devLabel="&lt;b&gt;Selectable/Unselectable&lt;/b&gt;" translation="&lt;b&gt; Выбираемый/Невыбираемый &lt;/b&gt;" />
+	<label commandName="Selection1ResultsGroupInput" devLabel="Selection 1" translation="Выбор 1" />
+	<label commandName="Selection2ResultsGroupInput" devLabel="Selection 2" translation="Выбор 2" />
+	<label commandName="SelectionFilterBodyDesc" devLabel="Filters selection to bodies." translation="Выбор фильтров по телам." />
+	<label commandName="SelectionFilterComponentDesc" devLabel="Filters selection to components." translation="Выбор фильтров по компонентам." />
+	<label commandName="SelectionFilterFaceEdgeVertexDesc" devLabel="Filters selections to faces, edges or vertices." translation="Фильтрует выборки по граням, ребрам или вершинам." />
+	<label commandName="SelectionIndicator1" devLabel="Selection Indicator" translation="Индикатор выбора" />
+	<label commandName="SelectionIndicator2" devLabel="Selection Indicator" translation="Индикатор выбора" />
+	<label commandName="SelectionInput1" devLabel="Select 1" translation="Выберите 1" />
+	<label commandName="SelectionInput2" devLabel="Select 2" translation="Выберите 2" />
+	<label commandName="SelectionInput3" devLabel="Select 3" translation="Выберите 3" />
+	<label commandName="SelectionTypesInput" devLabel="Selection Filter" translation="Фильтр выбора" />
+	<label commandName="SeparatorInput" devLabel="Separator" translation="Сепаратор" />
+	<label commandName="ShowAffectedFacesCommand" devLabel="Show Affected Faces" translation="Показать затронутые грани" />
+	<label commandName="ShowAllBodiesCmd" devLabel="Show All Bodies" translation="Показать все тела" />
+	<label commandName="ShowAllComponentsCmd" devLabel="Show All Components" translation="Показать все компоненты" />
+	<label commandName="ShowAllComponentsCmdDesc1" devLabel="Turns on the visibility of selected components, including child components." translation="Включает видимость выбранных компонентов, включая дочерние компоненты." />
+	<label commandName="ShowAllGroupMembersCmd" devLabel="Show All" translation="Показать все" />
+	<label commandName="ShowSnapPoints" devLabel="Show Snap Points" translation="Показать точки привязки" />
+	<label commandName="SnapPointSelectedCmdInput" devLabel="SnapPointSelectedCmdInput" translation="SnapPointSelectedCmdInput" />
+	<label commandName="Stop Reorient" devLabel="Done" translation="Готово" />
+	<label commandName="SuppressAppearanceCmd" devLabel="Suppress Appearance Overrides" translation="Подавить переопределения внешнего вида" />
+	<label commandName="SurfTrimBlankAreaHint" devLabel="Select surfaces to remove" translation="Выберите поверхности для удаления" />
+	<label commandName="SurfTrimCutToolSelectHint" devLabel="Select a trimming tool" translation="Выберите инструмент для обрезки" />
+	<label commandName="TRBodyRestructureWarning" devLabel="If you move the following bodies, some assembly relationships will break: &lt;table&gt;%1%&lt;/table&gt;&lt;br/&gt;&lt;br/&gt; Continue moving the bodies anyway? " translation="Если вы переместите следующие тела, некоторые связи в сборках нарушатся: &lt;table&gt; %1% &lt;/table&gt; &lt;br/&gt; &lt;br/&gt; Все равно продолжить перемещение тел?" />
+	<label commandName="TogggleSelectiveJournaling" devLabel="Toggle selective journaling." translation="Переключить выборочное ведение журнала." />
+	<label commandName="Toggle Occuence" devLabel="Toggle to suppress/unsuppress the occurrence" translation="Переключите, чтобы подавить/отменить подавление возникновения" />
+	<label commandName="UpdateSelectionGroupCmd" devLabel="Update Selection Set" translation="Обновить набор выбора" />
+	<label commandName="UpdateSelectionGroupWarning" devLabel="Warning: Nothing selected. Select entities first to update this Selection Set" translation="Внимание: ничего не выбрано. Сначала выберите объекты, чтобы обновить этот набор выбора." />
+	<label commandName="VSCodeDownloadMsg" devLabel="&lt;body style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:13px;&quot;&gt;&lt;p&gt;%1%&lt;/p&gt;&lt;/body&gt;" translation="&lt;body style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:13px;&quot;&gt; &lt;p&gt; %1% &lt;/p&gt; &lt;/body&gt;" />
+	<label commandName="VSCodeDownloadMsgBoxCancelButton" devLabel="Cancel" translation="Отмена" />
+	<label commandName="VSCodeDownloadMsgBoxTitle" devLabel="Download Visual Studio Code" translation="Скачать код Visual Studio" />
+	<label commandName="VSCodeDownloadMsgBoxWebsiteButton" devLabel="Open VS Code website" translation="Открыть веб-сайт VS Code" />
+	<label commandName="WarnTRBodyRestructuringTitle" devLabel="Assembly relationship will break" translation="Отношения сборки разорвутся" />
+	<label commandName="flipTooltip" devLabel="Flips the minimum and maximum motion limits." translation="Меняет местами минимальный и максимальный пределы движения." />
+	<label commandName="infoPOPAlongPathDirectionDesc" devLabel="Orients each pattern instance relative to its position along the path." translation="Ориентирует каждый экземпляр шаблона относительно его положения на пути." />
+	<label commandName="infoPOPIdenticalDesc" devLabel="Orients all pattern instances to match the source object." translation="Ориентирует все экземпляры шаблона в соответствии с исходным объектом." />
+	<label commandName="infoPOPOneDirectionDesc" devLabel="Distributes pattern instances in one direction from the source object along the path." translation="Распределяет экземпляры шаблона в одном направлении от исходного объекта по пути." />
+	<label commandName="infoPOPSymmetricDesc" devLabel="Distributes pattern instances symmetrically in two directions from the source object along the path." translation="Распределяет экземпляры шаблона симметрично в двух направлениях от исходного объекта по пути." />
+	<label commandName="lclzCopyCommandText" devLabel="CopyCommand" translation="КопироватьКоманду" />
+	<label commandName="lclzPasteCommandText" devLabel="PasteCommand" translation="Команда вставки" />
+	<label commandName="lclzVisibilityToggleCmdText" devLabel="Show/Hide" translation="Показать/Скрыть" />
+	<label commandName="maxTooltip" devLabel="Maximum&lt;br&gt;&lt;br&gt;Specify the maximum limit on the range of motion." translation="Максимум &lt;br&gt; &lt;br&gt; Укажите максимальный предел диапазона движения." />
+	<label commandName="minTooltip" devLabel="Minimum&lt;br&gt;&lt;br&gt;Specify the minimum limit on the range of motion." translation="Минимум &lt;br&gt; &lt;br&gt; Укажите минимальный предел диапазона движения." />
+	<label commandName="restTooltip" devLabel="Rest&lt;br&gt;&lt;br&gt;Specify the resting position for components within the range of motion." translation="Rest &lt;br&gt; &lt;br&gt; Укажите положение покоя для компонентов в пределах диапазона движения." />
+	<label commandName="selected" devLabel="selected" translation="выбрано" />
+</Resource>

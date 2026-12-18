@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="SimCFD" devLabel="CFD" translation="CFD" />
+	<label commandName="SimCFDCompressibilityCompressible" devLabel="Compressible" translation="Компрессибель" />
+	<label commandName="SimCFDCompressibilityIncompressible" devLabel="Incompressible" translation="Нихт компрессибель" />
+	<label commandName="SimCFDCompressibilitySubsonic" devLabel="Subsonic" translation="Унтершаль" />
+	<label commandName="SimCFDFailedFluidMaterials1" devLabel="Cannot solve: As least one fluid material is required." translation="Lösung nicht möglich: Mindestens ein Fluidmaterial ist erforderlich." />
+	<label commandName="SimCFDFailedLoads1" devLabel="No boundary condition is applied." translation="Es wird keine Randbedingung angevendet." />
+	<label commandName="SimCFDFailedLoads2" devLabel="Not enough boundary conditions are applied to a fluid body." translation="Никогда не используйте устройство для подачи жидкости." />
+	<label commandName="SimCFDGeneralSettingsAutoConvergenceAssessment" devLabel="Automatic Convergence Assessment" translation="Автоматическая конвергенция" />
+	<label commandName="SimCFDGeneralSettingsAutoforcedConvection" devLabel="AutoforcedConvection" translation="Автопринудительная конвекция" />
+	<label commandName="SimCFDGeneralSettingsCompressibilityValue" devLabel="Total Temp." translation="Gesamttemp." />
+	<label commandName="SimCFDGeneralSettingsConvergenceTolerance" devLabel="Convergence Tolerance (%)" translation="Конвергенцтолерантность (%)" />
+	<label commandName="SimCFDGeneralSettingsFlow" devLabel="Flow" translation="Флусс" />
+	<label commandName="SimCFDGeneralSettingsGravityValue" devLabel="0,0,0" translation="0,0,0" />
+	<label commandName="SimCFDGeneralSettingsHeat" devLabel="Heat" translation="Варме" />
+	<label commandName="SimCFDGeneralSettingsNumberIterations" devLabel="Iterations to run" translation="Дополнительные итерации" />
+	<label commandName="SimCFDGeneralSettingsRadiation" devLabel="Radiation" translation="Стралунг" />
+	<label commandName="SimCFDGravityComponents" devLabel="Components" translation="Компоненты" />
+	<label commandName="SimCFDGravityEarth" devLabel="Earth" translation="Эрде" />
+	<label commandName="SimCFDMeshSettingsEnablePartBased" devLabel="Use Part-based Measure for Assembly Mesh" translation="Bauteilbasierte Messung für Baugruppennetz verwenden" />
+	<label commandName="SimCFDMeshSettingsKeepEnhancementLayers" devLabel="Enhancement Layers" translation="Verbesserungslayer" />
+	<label commandName="SimCFDMeshSettingsMaxTurnAngle" devLabel="Maximum Turn Angle" translation="Макс. Древинкель" />
+	<label commandName="SimCFDMeshSettingsMinSizeFraction" devLabel="Minimum Element Size" translation="Минималистский элемент" />
+	<label commandName="SimCFDMeshSettingsSizeFraction" devLabel="Average Element Size" translation="Дурхшниттль. Элементгрёссе" />
+	<label commandName="SimCFDMeshSettingsSizeFraction2D" devLabel="Average Element Size (2D)" translation="Дурхшниттль. Элементгрёссе (2D)" />
+	<label commandName="SimCFDMeshSettingsThicknessFactor" devLabel="Thickness Factor" translation="Дикенфактор" />
+	<label commandName="SimCannotCreateCloudSolveFiles" devLabel="Cannot create cloud solve files." translation="Cloud-Lösungsdateien können nicht erstellt werden." />
+	<label commandName="SimCannotCreateJob" devLabel="Cannot create job." translation="Job kann nicht erstellt werden." />
+	<label commandName="SimCannotCreateJobAssets" devLabel="Cannot create job assets." translation="Aufgabenposten können nicht erstellt werden." />
+	<label commandName="SimCannotGetAuthorizationJobType" devLabel="Cannot retrieve authorization job type." translation="Autorisierungsjobtyp kann nicht abgerufen werden." />
+	<label commandName="SimCannotGetJobRoot" devLabel="Cannot retrieve job root." translation="Jobstammverzeichnis kann nicht abgerufen werden." />
+	<label commandName="SimCannotGetMeshRevisionId" devLabel="Cannot retrieve mesh revision ID." translation="Die Netzversions-ID не может быть изменен." />
+	<label commandName="SimCannotGetModelRevisionId" devLabel="Cannot retrieve model revision ID." translation="Идентификатор версии модели не может быть изменен." />
+	<label commandName="SimCannotGetStudyId" devLabel="Cannot retrieve study ID." translation="Die Studien-ID не может быть изменен." />
+	<label commandName="SimCannotGetUserId" devLabel="Cannot retrieve user ID." translation="Die Benutzer-ID kann nicht abgerufen werden." />
+	<label commandName="SimCannotInitializeSimulationJobManager" devLabel="Cannot initialize Simulation Job Manager." translation="Менеджер задач моделирования не может быть инициализирован." />
+	<label commandName="SimCannotScheduleJob" devLabel="Cannot schedule job." translation="Job kann nicht geplant werden." />
+	<label commandName="SimCannotSetReconnectCloudSolveReference" devLabel="Cannot set reconnect cloud solve reference." translation="Die Referenz für erneute Verbindung mit der Cloud-Auflösung kann nicht festgelegt werden." />
+	<label commandName="SimCommandUnitSystemName" devLabel="Override Unit System" translation="Einheitensystem überschreiben" />
+	<label commandName="SimInchImperialUnitSystemName" devLabel="U.S. (in)" translation="США (в)" />
+	<label commandName="SimInvalidCFDManifestFile1" devLabel="Invalid CFD manifest file. XMLDeserializeSection - missing node: MeshModel or Results" translation="Ungültige CFD-Manifest-Datei. XMLDeserializeSection – Узел Fehlender: MeshModel или Ergebnisse" />
+	<label commandName="SimInvalidCFDManifestFile10" devLabel="Invalid CFD manifest file - ProcessResultNode - missing MeshFragment" translation="Ungültige CFD-Manifest-Datei – ProcessResultNode – Fehlendes MeshFragment" />
+	<label commandName="SimInvalidCFDManifestFile11" devLabel="Invalid CFD manifest file - ProcessResultNode - missing MeshDB SimField" translation="Ungültige CFD-Manifest-Datei – ProcessResultNode – Fehlendes MeshDB SimField" />
+	<label commandName="SimInvalidCFDManifestFile12" devLabel="Invalid CFD manifest file - ProcessResultSubComponentNode - missing attribute: id or min or max" translation="Ungültige CFD Manifest-Datei – ProcessResultSubComponentNode – Fehlendes Атрибут: ID или мин. или Макс." />
+	<label commandName="SimInvalidCFDManifestFile13" devLabel="Invalid CFD manifest file - ProcessResultSubComponentNode - Invalid field dimension." translation="Ungültige CFD-Manifest-Datei – ProcessResultSubComponentNode – Ungültige Feldabmessung." />
+	<label commandName="SimInvalidCFDManifestFile14" devLabel="Invalid CFD manifest file - Processl2NormNode - missing attribute: min or max" translation="Ungültige CFD-Manifest-Datei – Processl2NormNode – Fehlendes Атрибут: Мин. или Макс." />
+	<label commandName="SimInvalidCFDManifestFile15" devLabel="Invalid CFD manifest file - ProcessAttributeNode - missing attribute: Name or Value" translation="Ungültige CFD-Manifest-Datei – ProcessAttributeNode – Fehlendes Attribut: Имя или значение" />
+	<label commandName="SimInvalidCFDManifestFile2" devLabel="Invalid CFD manifest file. XMLDeserializeSection - missing attribute: Guid" translation="Ungültige CFD-Manifest-Datei. XMLDeserializeSection – Атрибут Fehlendes: GUID" />
+	<label commandName="SimInvalidCFDManifestFile3" devLabel="Invalid CFD manifest file. ProcessBodyMeshNode - missing attribute: path or id or refKey" translation="Ungültige CFD-Manifest-Datei. ProcessBodyMeshNode – Атрибут Fehlendes: Pfad или идентификатор или refKey" />
+	<label commandName="SimInvalidCFDManifestFile4" devLabel="Invalid CFD manifest file. ProcessDomainNode - missing attribute ID or DisplayName or Unit" translation="Ungültige CFD-Manifest-Datei. ProcessDomainNode – идентификатор атрибута или DisplayName или Einheit" />
+	<label commandName="SimInvalidCFDManifestFile5" devLabel="Invalid CFD manifest file. ProcessDomainPointNode - missing attribute: ID or Domain or Value" translation="Ungültige CFD-Manifest-Datei. ProcessDomainPointNode – атрибут Fehlendes: ID или Domäne или Wert" />
+	<label commandName="SimInvalidCFDManifestFile6" devLabel="Invalid CFD manifest file. ProcessSamplePointNode - missing attribute: ID" translation="Ungültige CFD-Manifest-Datei. ProcessSamplePointNode – Атрибут Фелендеса: ID" />
+	<label commandName="SimInvalidCFDManifestFile7" devLabel="Invalid CFD manifest file. ProcessSamplePointNode DomainPoint - missign attribute: ID" translation="Ungültige CFD-Manifest-Datei. ProcessSamplePointNode DomainPoint – Атрибут Fehlendes: ID" />
+	<label commandName="SimInvalidCFDManifestFile8" devLabel="Invalid CFD manifest file. ProcessSamplePointNode - invalid domainsPoint size" translation="Ungültige CFD-Manifest-Datei. ProcessSamplePointNode – подключение доменовPoint-Größe" />
+	<label commandName="SimInvalidCFDManifestFile9" devLabel="Invalid CFD manifest file - ProcessResultNode - missing attribute: BodyIndex or ComponentId or Path or AffectedSide" translation="Ungültige CFD-Manifest-Datei – ProcessResultNode – Атрибут Fehlendes: BodyIndex или ComponentId или AffectedSide" />
+	<label commandName="SimMeshPreviewFailed" devLabel="Unable to preview the mesh" translation="Vorschau des Netzes konnte nicht erstellt werden." />
+	<label commandName="SimMeshPreviewFailedAnErrorOccurred" devLabel="An error occurred while creating the preview" translation="Фелер байм Эрстеллен дер Форшау" />
+	<label commandName="SimMeshPreviewInitFailed" devLabel="An error occurred while setting up the preview." translation="Фелер был Эрстеллен дер Форшау." />
+	<label commandName="SimMeshPreviewNULLController" devLabel="No previewer is available from the registered controller." translation="Это необходимо для регистрации контроллера." />
+	<label commandName="SimMeshingOperationJobPrefix" devLabel="Meshing: " translation="Вернецунг:" />
+	<label commandName="SimMissingManifestsForMeshResultsOrBoth" devLabel="Missing manifests for mesh, results or both." translation="Fehlende Manifeste für Netz, Ergebnisse или Beides." />
+	<label commandName="SimMissingMeshDBs" devLabel="Missing mesh dbs." translation="Netz-Datenbanken nicht vorhanden" />
+	<label commandName="SimMissingMeshDataContainers" devLabel="Mesh data containers are not present. This study is not ready to manage mesh data." translation="Es sind keine Netzdatencontainer vorhanden. Netzdaten können in dieser Studie noch nicht verwaltet werden." />
+	<label commandName="SimMissingMeshManifestForPreviewMesh" devLabel="Missing mesh manifest for preview mesh." translation="Fehlendes Netzmanifest für Netzvorschau." />
+	<label commandName="SimPressure" devLabel="Pressure" translation="Драк" />
+	<label commandName="SimRestartWorkerFailed" devLabel="Cannot restart worker." translation="Arbeiter kann nicht erneut gestartet werden." />
+	<label commandName="SimSICustomUnitSystemName" devLabel="Custom" translation="Бенуцердефинерт" />
+	<label commandName="SimSIMetricUnitSystemName" devLabel="Metric (SI)" translation="Метриш (SI)" />
+	<label commandName="SimSolveMeshErrors" devLabel="Please inspect mesh failures." translation="Prüfen Sie die Netzfehler." />
+	<label commandName="SimSolveMeshWarning" devLabel="Please inspect mesh hints." translation="Prüfen Sie die Netzhinweise." />
+	<label commandName="SimStartWorkerFailed" devLabel="Cannot start worker." translation="Arbeiter kann nicht gestartet werden." />
+	<label commandName="SimStudyIsNotSet" devLabel="Study is not set for the job." translation="Keine Studie für den Job festgelegt" />
+	<label commandName="SimUnitPercentage" devLabel="Percentage" translation="Прозенцац" />
+	<label commandName="SimUnitPieces" devLabel="Pieces" translation="Тейле" />
+	<label commandName="SimUnitsAcceleration" devLabel="Acceleration" translation="Бешлейнигунг" />
+	<label commandName="SimUnitsAngle" devLabel="Angle" translation="Винкель" />
+	<label commandName="SimUnitsCurrent" devLabel="Current" translation="Актуэлл" />
+	<label commandName="SimUnitsElectricalResistance" devLabel="Electrical Resistance" translation="Электрическая широкая трибуна" />
+	<label commandName="SimUnitsEnergy" devLabel="Energy" translation="Энергия" />
+	<label commandName="SimUnitsForce" devLabel="Force" translation="Крафт" />
+	<label commandName="SimUnitsLength" devLabel="Length" translation="Ленге" />
+	<label commandName="SimUnitsMass" devLabel="Mass" translation="Массе" />
+	<label commandName="SimUnitsPower" devLabel="Power" translation="Лейстунг" />
+	<label commandName="SimUnitsPressure" devLabel="Pressure" translation="Драк" />
+	<label commandName="SimUnitsResultPressure" devLabel="Pressure" translation="Драк" />
+	<label commandName="SimUnitsResultVelocity" devLabel="Velocity" translation="Гешвиндигкейт" />
+	<label commandName="SimUnitsTemprature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimUnitsTime" devLabel="Time" translation="Зейт" />
+	<label commandName="SimUnitsVelocity" devLabel="Velocity" translation="Гешвиндигкейт" />
+	<label commandName="SimUnitsVoltage" devLabel="Voltage" translation="Спаннунг" />
+	<label commandName="SimUnitsVolumeFlowRate" devLabel="Flow Rate" translation="Волевенстрем" />
+	<label commandName="SimVelocity" devLabel="Velocity" translation="Гешвиндигкейт" />
+</Resource>

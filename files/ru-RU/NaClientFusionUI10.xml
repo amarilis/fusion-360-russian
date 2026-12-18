@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AddNewOffset" devLabel="New Offset" translation="Новое смещение" />
+	<label commandName="All" devLabel="All" translation="Все" />
+	<label commandName="AllTooltip" devLabel="Extrudes through all visible bodies." translation="Выдавливается через все видимые тела." />
+	<label commandName="AutomaticOffset" devLabel="Automatic" translation="Автоматический" />
+	<label commandName="BREPConversionFailed" devLabel="T-Spline conversion failed" translation="Преобразование Т-сплайна не удалось." />
+	<label commandName="BooleanTypeOperation" devLabel="Operation" translation="Операция" />
+	<label commandName="CTCTangentProgationFailed" devLabel="Cannot compute Tangent Chain. Some geometry in the tangent chain is already selected in other selection set rows. Adjust selection sets before enabling Tangent Chain. " translation="Невозможно вычислить касательную цепь. Некоторая геометрия в цепочке касательных уже выбрана в других строках набора объектов. Настройте наборы объектов перед включением касательной цепочки." />
+	<label commandName="ChamferEdges0" devLabel="%1% Edge" translation="%1% Ребро" />
+	<label commandName="ChamferEdgesMultiple" devLabel="%1% Edges" translation="Рёбра %1%" />
+	<label commandName="ChamferFirstDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="ChamferRowAngleIcon" devLabel="ChamferRowAngleIcon" translation="ФаскаРядУголЗначок" />
+	<label commandName="ChamferRowAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="ChamferRowDistanceOneIcon" devLabel="ChamferRowDistanceOneIcon" translation="ФаскаРядРасстояниеОдинЗначок" />
+	<label commandName="ChamferRowDistanceOneInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="ChamferRowDistanceTwoIcon" devLabel="ChamferRowDistanceTwoIcon" translation="ФаскаРядРасстояниеДваЗначок" />
+	<label commandName="ChamferRowDistanceTwoInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="ChamferRowLabel" devLabel="ChamferRowLabel" translation="ФаскаСтрокаМетка" />
+	<label commandName="ConfigAllDisplayNameKey" devLabel="All" translation="Все" />
+	<label commandName="ConfigFlyParamDetailTooltip" devLabel="Check to configure %1%.&lt;br /&gt;&lt;br /&gt;" translation="Установите флажок, чтобы настроить %1%. &lt;br /&gt; &lt;br /&gt;" />
+	<label commandName="ConfigFlyParamDetailTooltipExpr" devLabel="Expression: %1%&lt;br /&gt;" translation="Выражение: %1% &lt;br /&gt;" />
+	<label commandName="ConfigFlyParamDetailTooltipUserName" devLabel="Parameter: %1%&lt;br /&gt;" translation="Параметр: %1% &lt;br /&gt;" />
+	<label commandName="ConfigFlyParamDetailTooltipValue" devLabel="Value: %1%&lt;br /&gt;" translation="Значение: %1% &lt;br /&gt;" />
+	<label commandName="ConfigSuppressionDisplayNameKey" devLabel="Suppression" translation="Подавление" />
+	<label commandName="ConfigurationsRestrictedMessage" devLabel="Create and manage multiple design variations so that you can improve your design efficiency." translation="Создавайте и управляйте несколькими вариантами дизайна, чтобы повысить эффективность проектирования." />
+	<label commandName="ConfigurationsRestrictedTitle" devLabel="Configurations" translation="Конфигурации" />
+	<label commandName="ContinueOrRevert" devLabel="Do you want to capture the current position of moved components or revert components to their previous positions?" translation="Хотите ли вы зафиксировать текущее положение перемещенных компонентов или вернуть компоненты в прежнее положение?" />
+	<label commandName="ContinueWithRevert" devLabel="Revert Position" translation="Вернуть позицию" />
+	<label commandName="ContinueWithSnapshot" devLabel="Capture Position" translation="Захват позиции" />
+	<label commandName="ConvertToPMDesign" devLabel="Change to Parametric Modeling" translation="Переход к параметрическому моделированию" />
+	<label commandName="ConvertToPMDesignCmdDef" devLabel="Convert to Parametric Modeling desgin" translation="Преобразование в проект параметрического моделирования" />
+	<label commandName="ConvertToPMDesignCmdTooltip" devLabel="&lt;b&gt;Change to Parametric Modeling Mode&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Changes the modeling mode for the design:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Parametric:&lt;/b&gt; Captures parameters and features in the timeline as you create your design.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Direct:&lt;/b&gt; Deletes all parameters and features in the timeline and lets you edit the design more quickly.&lt;/li&gt;&lt;/ul&gt;&lt;b&gt;Current mode: Direct&lt;/b&gt;" translation="&lt;b&gt; Переход в режим параметрического моделирования &lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Изменяет режим моделирования проекта: &lt;ul&gt; &lt;li&gt; &lt;b&gt; Параметрический: &lt;/b&gt; Фиксирует параметры и особенности на временной шкале по мере создания проекта. &lt;/li&gt; &lt;li&gt; &lt;b&gt; Direct: &lt;/b&gt; Удаляет все параметры и функции на временной шкале и позволяет быстрее редактировать дизайн. &lt;/li&gt; &lt;/ul&gt; &lt;b&gt; Текущий режим: Прямой &lt;/b&gt;" />
+	<label commandName="CutBody" devLabel="Body Participating In Cut" translation="Тело, участвующее в разрезе" />
+	<label commandName="CutComponent" devLabel="Component Participating In Cut" translation="Компонент, участвующий в вырезании" />
+	<label commandName="CutType" devLabel="Cut" translation="Вырез" />
+	<label commandName="CutTypeToolTip" devLabel="Cuts an area out of an existing body." translation="Вырезает область из существующего тела." />
+	<label commandName="DirectionType" devLabel="Direction" translation="Направление" />
+	<label commandName="DisableConfigureTab" devLabel="Configure (unavailable) " translation="Настроить (недоступно)" />
+	<label commandName="DisableConfigureTabReason" devLabel="The Configure tab is unavailable because there are no aspects to configure in the current context. " translation="Вкладка «Настроить» недоступна, поскольку в текущем контексте нет аспектов, которые можно настроить." />
+	<label commandName="Distance" devLabel="Distance" translation="Расстояние" />
+	<label commandName="DistanceFieldShell" devLabel="Rounded Shell" translation="Закругленная оболочка" />
+	<label commandName="DistanceFieldShellToolTip" devLabel="Creates rounded offset corners. Use for complex geometry to create a full or partial result that you can modify with surface tools." translation="Создает закругленные смещенные углы. Используйте для сложной геометрии, чтобы создать полный или частичный результат, который можно изменить с помощью инструментов поверхности." />
+	<label commandName="DistanceTooltip" devLabel="Extrudes to a distance that you specify." translation="Выдавливает на указанное вами расстояние." />
+	<label commandName="DynamicControlID" devLabel="DynamicControlID" translation="ДинамическийControlID" />
+	<label commandName="Edit" devLabel="Edit" translation="Правка" />
+	<label commandName="EmptyIDConfigOnFlyRequestHelper" devLabel="Unable to configure" translation="Невозможно настроить" />
+	<label commandName="ExtentsType2" devLabel="Extent Type" translation="Тип экстента" />
+	<label commandName="Extrude" devLabel="Extrude" translation="Выдавливание" />
+	<label commandName="ExtrudeDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="ExtrudeDistanceInputDesc" devLabel="Specify distance to extrude." translation="Укажите расстояние для выдавливания." />
+	<label commandName="ExtrudeProfileInput" devLabel="Profiles" translation="Профили" />
+	<label commandName="ExtrudeProfileInputDesc" devLabel="Select coplanar sketch profiles or faces to extrude." translation="Выберите копланарные профили или грани эскиза для выдавливания." />
+	<label commandName="ExtrudeSide1TaperAngleInput" devLabel="Taper Angle" translation="Угол уклона" />
+	<label commandName="ExtrudeSide1TaperAngleInputDesc" devLabel="Specify angle to taper extrusion." translation="Укажите угол выдавливания конуса." />
+	<label commandName="ExtrudeSide2TaperAngleInput" devLabel="Taper Angle" translation="Угол уклона" />
+	<label commandName="ExtrudeSide2TaperAngleInputDesc" devLabel="Specify angle to taper extrusion." translation="Укажите угол выдавливания конуса." />
+	<label commandName="ExtrudeTaperAngleInput" devLabel="Taper Angle" translation="Угол уклона" />
+	<label commandName="ExtrudeTaperAngleInputDesc" devLabel="Specify angle to taper extrusion." translation="Укажите угол выдавливания конуса." />
+	<label commandName="ExtrudeTypeDesc" devLabel="Extrudes the entire area within selected closed profiles." translation="Выдавливает всю область внутри выбранных закрытых профилей." />
+	<label commandName="ExtrudeTypeInfo" devLabel="Extrude" translation="Выдавливание" />
+	<label commandName="ExtrudeTypeLabel" devLabel="Type" translation="Тип" />
+	<label commandName="FaceEdges0" devLabel="1 Face" translation="1 грань" />
+	<label commandName="FaceEdgesMultiple" devLabel="%1% Faces" translation="%1% Грани" />
+	<label commandName="FeatureAspectTooltipCof" devLabel="Check to configure %1%." translation="Установите флажок, чтобы настроить %1%." />
+	<label commandName="FeatureAspectValueTooltipCof" devLabel="Value" translation="Значение" />
+	<label commandName="FeatureEdges0" devLabel="1 Feature" translation="1 функция" />
+	<label commandName="FeatureEdgesMultiple" devLabel="%1% Features" translation="Особенности %1%" />
+	<label commandName="FlipDirection" devLabel="Flip" translation="Обратить" />
+	<label commandName="FlipDirectionTooltip" devLabel="Flips the extrusion over the selected profile plane." translation="Переворачивает выдавливание относительно выбранной плоскости профиля." />
+	<label commandName="FromObjectStart" devLabel="Object" translation="Объект" />
+	<label commandName="FromObjectStartTooltip" devLabel="Starts extrusion from a face or plane that you select." translation="Начинает выдавливание с выбранной грани или плоскости." />
+	<label commandName="FusionActivateLocalCompCmd" devLabel="Activate" translation="Активировать" />
+	<label commandName="FusionChamfer" devLabel="Chamfer" translation="Фаска" />
+	<label commandName="FusionCmdModifyDistanceSelections3" devLabel="Specify type, direction, thickness, or hold Command to modify selections" translation="Укажите тип, направление, толщину или удерживайте команду, чтобы изменить выбранные значения." />
+	<label commandName="FusionComputeAll" devLabel="Compute All" translation="Пересчитать всё" />
+	<label commandName="FusionCtrlModifyDistanceSelections3" devLabel="Specify type, direction, thickness, or hold Ctrl to modify selections" translation="Укажите тип, направление, толщину или удерживайте клавишу Ctrl, чтобы изменить выделенные области." />
+	<label commandName="FusionExtrudeEdit" devLabel="Edit Feature " translation="Редактировать элемент " />
+	<label commandName="FusionFeatureEdit" devLabel="Edit Feature " translation="Редактировать элемент " />
+	<label commandName="FusionMacModifySelectExtrude" devLabel="Hold Command to modify selection" translation="Удерживайте команду, чтобы изменить выбор" />
+	<label commandName="FusionModifyDistanceSelections3" devLabel="Select a body to shell or faces to remove." translation="Выберите тело для оболочки или грани для удаления." />
+	<label commandName="FusionOffsetFaces" devLabel="Offset Face" translation="Сместить грань" />
+	<label commandName="FusionOffsetFacesEdit" devLabel="Edit Feature " translation="Редактировать элемент " />
+	<label commandName="FusionSelectDistanceExtrude" devLabel="Specify distance and taper angle" translation="Укажите расстояние и угол конуса" />
+	<label commandName="FusionSelectDistanceThinExtrude" devLabel="Specify wall thickness, distance, and taper angle" translation="Укажите толщину стенки, расстояние и угол конуса." />
+	<label commandName="FusionSelectExtrudeToObject" devLabel="Select body, face, plane, or vertex to extrude to" translation="Выберите тело, грань, плоскость или вершину для выдавливания." />
+	<label commandName="FusionSelectFaceForOffset" devLabel="Select face(s) to offset" translation="Выберите грань(и) для смещения" />
+	<label commandName="FusionSelectFaceShell" devLabel="Select faces to remove or body to shell" translation="Выберите грани для удаления или тело для оболочки" />
+	<label commandName="FusionSelectProfileExtrude" devLabel="Select sketch profiles or planar faces to extrude" translation="Выберите профили эскиза или плоские грани для выдавливания." />
+	<label commandName="FusionSelectSketchProfileExtrude" devLabel="Select sketch profiles, sketch curves or planar faces to extrude" translation="Выберите профили эскиза, кривые эскиза или плоские грани для выдавливания." />
+	<label commandName="FusionShellBody" devLabel="Shell" translation="Оболочка" />
+	<label commandName="FusionStatusHandlerASMMissesProcess" devLabel="Rail misses the profile" translation="Рейл не попадает в профиль" />
+	<label commandName="FusionStatusHandlerASMPointProcess" devLabel="self-intersection or bad geometry" translation="самопересечение или плохая геометрия" />
+	<label commandName="FusionStatusHandlerASMSmoothProcess" devLabel="Rail is not smooth" translation="Рельс не гладкий" />
+	<label commandName="FusionSurfaceExtrudeEdit" devLabel="Edit Feature " translation="Редактировать элемент " />
+	<label commandName="FusionWinModifySelectExtrude" devLabel="Hold Ctrl to modify selection" translation="Удерживайте Ctrl, чтобы изменить выделение" />
+	<label commandName="HalfLength" devLabel="Half Length" translation="Половина длины" />
+	<label commandName="HalfLengthTooltip" devLabel="Extrudes the specified distance to each side." translation="Выдавливает указанное расстояние в каждую сторону." />
+	<label commandName="HoleDepthInput" devLabel="Depth" translation="Глубина" />
+	<label commandName="HoleDiameterInput" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="Incorrect_Sketch_Profile_normal" devLabel="The profile normal is reversed. It'll cause extrude direction flip. Try compute-all to recover before creating extrude." translation="Нормальный профиль перевернут. Это приведет к изменению направления выдавливания. Попробуйте выполнить вычисление всего для восстановления перед созданием выдавливания." />
+	<label commandName="InputShellType" devLabel="Shell Type" translation="Тип корпуса" />
+	<label commandName="IntersectType" devLabel="Intersect" translation="Пересечение" />
+	<label commandName="IntersectTypeToolTip" devLabel="Creates a body at the intersection of an existing body and the new body." translation="Создает тело на пересечении существующего тела и нового тела." />
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="JoinType" devLabel="Join" translation="Объединение" />
+	<label commandName="JoinTypeToolTip" devLabel="Combines the new body with an existing body." translation="Объединяет новое тело с существующим телом." />
+	<label commandName="LegacyShell" devLabel="Sharp Shell" translation="Острый снаряд" />
+	<label commandName="LegacyShellToolTip" devLabel="Creates sharp offset corners." translation="Создает острые смещенные углы." />
+	<label commandName="LoftChainingOption" devLabel="Chaining" translation="Цепочка" />
+	<label commandName="LoftChainingOptionDesc" devLabel="Automatically select connected geometry." translation="Автоматический выбор связанной геометрии." />
+	<label commandName="MatchShape2" devLabel="Extend" translation="Удлинить" />
+	<label commandName="MaxSolutionTooltip" devLabel="Extrudes all the way through the selected body." translation="Вытягивает полностью выбранное тело." />
+	<label commandName="MissingExtrudeProfile" devLabel="missing profiles" translation="недостающие профили" />
+	<label commandName="MissingOffsetFaces" devLabel="missing faces" translation="пропавшие грани" />
+	<label commandName="MissingShellFaces" devLabel="missing faces/body" translation="пропавшие грани/тела" />
+	<label commandName="ModifyExistingOffset" devLabel="Modify Existing Feature" translation="Изменить существующий объект" />
+	<label commandName="NewBodyInNewCompType" devLabel="New Component" translation="Новый компонент" />
+	<label commandName="NewBodyInNewCompTypeToolTip" devLabel="Creates a new body in the new component." translation="Создает новое тело в новом компоненте." />
+	<label commandName="NewBodyType" devLabel="New Body" translation="Новое тело" />
+	<label commandName="NewBodyTypeToolTip" devLabel="Creates a new body in the active component." translation="Создает новое тело в активном компоненте." />
+	<label commandName="NewTSplineBodyType" devLabel="New Body" translation="Новое тело" />
+	<label commandName="NewTSplineBodyTypeToolTip" devLabel="Creates a new body in the active component." translation="Создает новое тело в активном компоненте." />
+	<label commandName="OffsetFacesDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="OffsetFacesFacesInput" devLabel="Faces" translation="Грани" />
+	<label commandName="OffsetPlaneStart" devLabel="Offset" translation="Смещение" />
+	<label commandName="OffsetPlaneStartTooltip" devLabel="Starts extrusion a specified offset distance from the profile plane." translation="Начинает выдавливание на указанное расстояние смещения от плоскости профиля." />
+	<label commandName="OffsetType" devLabel="Offset Type" translation="Тип смещения" />
+	<label commandName="OneSide" devLabel="One Side" translation="В одну сторону" />
+	<label commandName="OneSideTooltip" devLabel="Creates an extrusion on one side of the profile plane." translation="Создает выдавливание на одной стороне плоскости профиля." />
+	<label commandName="PositionDlgTitle" devLabel="Capture or revert component positions" translation="Зафиксировать или вернуть позиции компонентов" />
+	<label commandName="PrimitivePlacementInput" devLabel="Placement" translation="Размещение" />
+	<label commandName="ProfilePlaneStart" devLabel="Profile Plane" translation="Профильная плоскость" />
+	<label commandName="ProfilePlaneStartTooltip" devLabel="Starts extrusion from the profile plane." translation="Начинает выдавливание из плоскости профиля." />
+	<label commandName="ProfileStartType" devLabel="Start" translation="Начало" />
+	<label commandName="ReblendRadiusInput" devLabel="Radius" translation="Радиус" />
+	<label commandName="RevertMovesPrompt" devLabel="Some component positions have changed.
+
+" translation="Позиции некоторых компонентов изменились." />
+	<label commandName="RevolveAlongAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="RotateLocalXInput" devLabel="'X' Rotation" translation="Вращение «X»" />
+	<label commandName="RotateLocalYInput" devLabel="'Y' Rotation" translation="Вращение «Y»" />
+	<label commandName="RotateLocalZInput" devLabel="'Z' Rotation" translation="Z-поворот" />
+	<label commandName="SelectStartFromObject" devLabel="Select face, plane, or vertex to extrude from" translation="Выберите грань, плоскость или вершину для выдавливания." />
+	<label commandName="ShellBodyFacesInput" devLabel="Faces/Body" translation="Грани/Тело" />
+	<label commandName="ShellBodyThicknessInsideInput" devLabel="Inside Thickness" translation="Внутренняя толщина" />
+	<label commandName="ShellBodyThicknessInsideInputDesc" devLabel="Specify thickness for inside direction" translation="Укажите толщину для внутреннего направления" />
+	<label commandName="ShellBodyThicknessOutsideInput" devLabel="Outside Thickness" translation="Внешняя толщина" />
+	<label commandName="ShellBodyThicknessOutsideInputDesc" devLabel="Specify thickness for outside direction" translation="Укажите толщину для внешнего направления" />
+	<label commandName="ShellBothDirection" devLabel="Both" translation="Оба" />
+	<label commandName="ShellDirection" devLabel="Direction" translation="Направление" />
+	<label commandName="ShellInsideDirection" devLabel="Inside" translation="Внутри" />
+	<label commandName="ShellOutsideDirection" devLabel="Outside" translation="Снаружи" />
+	<label commandName="ShellTangentOptionInput" devLabel="Tangent Chain" translation="Касательная цепочка" />
+	<label commandName="Side1ExtentsType" devLabel="Extent Type" translation="Тип экстента" />
+	<label commandName="Side1ExtrudeDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="Side1ExtrudeDistanceInputDesc" devLabel="Extrudes to a distance that you specify." translation="Выдавливает на указанное вами расстояние." />
+	<label commandName="Side1Group" devLabel="Side 1" translation="Сторона 1" />
+	<label commandName="Side1MatchShape" devLabel="Extend" translation="Удлинить" />
+	<label commandName="Side1SolutionType" devLabel="Extend" translation="Удлинить" />
+	<label commandName="Side1ThinExtrudeWallLocation" devLabel="Wall Location" translation="Расположение стены" />
+	<label commandName="Side1ThinExtrudeWallThickness" devLabel="Wall Thickness" translation="Толщина стены" />
+	<label commandName="Side1ThinExtrudeWallThicknessDesc" devLabel="Specify wall thickness for thin extrusion." translation="Укажите толщину стенки для тонкой экструзии." />
+	<label commandName="Side1ToObjectOffsetInput" devLabel="Offset" translation="Смещение" />
+	<label commandName="Side1ToObjectOffsetInputDesc" devLabel="Extrudes to a body, face, or plane that you select." translation="Вытягивает к выбранному телу, грани или плоскости." />
+	<label commandName="Side1ToObjectSelectInfo" devLabel="Object" translation="Объект" />
+	<label commandName="Side1ToObjectSelectInfoDesc" devLabel="Select a body, face, or construction object to extrude to." translation="Выберите тело, грань или вспомогательный объект для выдавливания." />
+	<label commandName="Side2ExtentsType" devLabel="Extent Type" translation="Тип экстента" />
+	<label commandName="Side2Group" devLabel="Side 2" translation="Сторона 2" />
+	<label commandName="Side2MatchShape" devLabel="Extend" translation="Удлинить" />
+	<label commandName="Side2SolutionType" devLabel="Extend" translation="Удлинить" />
+	<label commandName="Side2ThinExtrudeWallLocation" devLabel="Wall Location" translation="Расположение стены" />
+	<label commandName="Side2ThinExtrudeWallThickness" devLabel="Wall Thickness" translation="Толщина стены" />
+	<label commandName="Side2ThinExtrudeWallThicknessDesc" devLabel="Specify wall thickness for thin extrusion." translation="Укажите толщину стенки для тонкой экструзии." />
+	<label commandName="Side2ToObjectOffsetInput" devLabel="Offset" translation="Смещение" />
+	<label commandName="Side2ToObjectSelectInfo" devLabel="Object" translation="Объект" />
+	<label commandName="Side2ToObjectSelectInfoDesc" devLabel="Select a body, face, or construction object to extrude to." translation="Выберите тело, грань или вспомогательный объект для выдавливания." />
+	<label commandName="SolutionType" devLabel="Extend" translation="Удлинить" />
+	<label commandName="SphereDiameter" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="SurfaceExtrude" devLabel="Extrude" translation="Выдавливание" />
+	<label commandName="Symmetric" devLabel="Symmetric" translation="Симметрично" />
+	<label commandName="SymmetricDistanceMeasurementType" devLabel="Measurement" translation="Измерение" />
+	<label commandName="SymmetricTooltip" devLabel="Creates identical extrusions on each side of the profile plane." translation="Создает одинаковые выдавливания на каждой стороне плоскости профиля." />
+	<label commandName="TSplinePipeEditEntityModify" devLabel="Modifying this sketch, edge or component will dissolve the Sculpt Pipe feature.  Undo to maintain Sculpt Pipe feature." translation="Изменение этого эскиза, кромки или компонента приведет к удалению элемента «Скульптура трубы».  Отмените действие, чтобы сохранить функцию лепки труб." />
+	<label commandName="TSplineSurfaceCreatedByPipe1" devLabel="Modifying the selected entity will dissolve the Sculpt Pipe feature.  Cancel to maintain Sculpt Pipe feature." translation="Изменение выбранного объекта приведет к отмене элемента «Скульптура трубы».  Отмените, чтобы сохранить функцию лепки труб." />
+	<label commandName="TSplineSurfaceCreatedByPipe2" devLabel="Deleting the selected entity will dissolve the Sculpt Pipe feature.  Undo to maintain Sculpt Pipe feature." translation="Удаление выбранного объекта приведет к отмене элемента «Скульпторная труба».  Отмените действие, чтобы сохранить функцию лепки труб." />
+	<label commandName="TextLegacyCurveFitNotificationFeatureFallback" devLabel="this feature" translation="эта функция" />
+	<label commandName="TextLegacyCurveFitNotificationFontFallback" devLabel="This font" translation="Этот шрифт" />
+	<label commandName="TextLegacyCurveFitNotificationHeading" devLabel="Text outlines rebuilt" translation="Контуры текста перестроены" />
+	<label commandName="TextLegacyCurveFitNotificationLinkText" devLabel="Learn more" translation="Узнать больше" />
+	<label commandName="TextLegacyCurveFitNotificationMessage" devLabel="&lt;b&gt;%1%&lt;/b&gt; contains outlines that Fusion can't use directly. Fusion rebuilt the outlines to work with &lt;b&gt;%2%&lt;/b&gt;, but they may differ slightly from the original font outlines.&lt;br&gt;If the font is custom, try to repair it for more stable and accurate results." translation="&lt;b&gt; %1% &lt;/b&gt; содержит контуры, которые Fusion не может использовать напрямую. Fusion перестроил контуры для работы с &lt;b&gt; %2% &lt;/b&gt;, но они могут немного отличаться от исходных контуров шрифта. &lt;br&gt; Если шрифт собственный, попробуйте восстановить его, чтобы получить более стабильные и точные результаты." />
+	<label commandName="ThinExtrudeTypeDesc" devLabel="Extrudes a thin wall along selected open or closed profiles." translation="Вытягивает тонкую стену вдоль выбранных открытых или закрытых профилей." />
+	<label commandName="ThinExtrudeTypeInfo" devLabel="Thin Extrude" translation="Тонкое выдавливание" />
+	<label commandName="ThinExtrudeWallLocation" devLabel="Wall Location" translation="Расположение стены" />
+	<label commandName="ThinExtrudeWallLocationCenter" devLabel="Center" translation="Центр" />
+	<label commandName="ThinExtrudeWallLocationCenterDesc" devLabel="Centers the extrusion on the profile." translation="Центрирует выдавливание на профиле." />
+	<label commandName="ThinExtrudeWallLocationSide1" devLabel="Side 1" translation="Сторона 1" />
+	<label commandName="ThinExtrudeWallLocationSide1Desc" devLabel="Offsets extrusion to one side of the profile." translation="Смещает выдавливание к одной стороне профиля." />
+	<label commandName="ThinExtrudeWallLocationSide2" devLabel="Side 2" translation="Сторона 2" />
+	<label commandName="ThinExtrudeWallLocationSide2Desc" devLabel="Offsets extrusion to one side of the profile." translation="Смещает выдавливание к одной стороне профиля." />
+	<label commandName="ThinExtrudeWallThickness" devLabel="Wall Thickness" translation="Толщина стены" />
+	<label commandName="ThinExtrudeWallThicknessDesc" devLabel="Specify wall thickness for thin extrusion." translation="Укажите толщину стенки для тонкой экструзии." />
+	<label commandName="ThroughBody" devLabel="Through Body" translation="Через тело" />
+	<label commandName="ToAdjacentFaces" devLabel="To Adjacent Faces" translation="К соседним граням" />
+	<label commandName="ToAdjacentFacesTooltip" devLabel="Extrudes up to the selected face and any adjacent faces." translation="Выдавливание до выбранной грани и всех соседних граней." />
+	<label commandName="ToBody" devLabel="To Body" translation="К телу" />
+	<label commandName="ToBodyTooltip" devLabel="Extrudes up to the faces of the selected body." translation="Выдавливание до граней выбранного тела." />
+	<label commandName="ToNext" devLabel="To Next" translation="До следующего" />
+	<label commandName="ToObject" devLabel="To Object" translation="До объекта" />
+	<label commandName="ToObjectOffsetInput" devLabel="Offset" translation="Смещение" />
+	<label commandName="ToObjectOffsetInputDesc" devLabel="Specify distance to offset extrusion from selected object." translation="Укажите расстояние смещения выдавливания от выбранного объекта." />
+	<label commandName="ToObjectTooltip" devLabel="Extrudes to a body, face, or plane that you select." translation="Вытягивает к выбранному телу, грани или плоскости." />
+	<label commandName="ToSelectedFace" devLabel="To Selected Face" translation="К выбранному лицу" />
+	<label commandName="ToSelectedFaceTooltip" devLabel="Extrudes up to the selected face only." translation="Вытягивает только до выбранной грани." />
+	<label commandName="TwoSides" devLabel="Two Sides" translation="В обе стороны" />
+	<label commandName="TwoSidesTooltip" devLabel="Creates a unique extrusion on each side of the profile plane." translation="Создает уникальное выдавливание на каждой стороне плоскости профиля." />
+	<label commandName="WholeLength" devLabel="Whole Length" translation="Вся длина" />
+	<label commandName="WholeLengthTooltip" devLabel="Extrudes half the specified distance to each side." translation="Выдавливает половину указанного расстояния в каждую сторону." />
+	<label commandName="angleDistanceColumnTooltip" devLabel="Specify angle value." translation="Укажите значение угла." />
+	<label commandName="blockDrivenAspectTooltipCof" devLabel="%1% is configured as it is dependent on %2%." translation="%1% настроен так, как он зависит от %2%." />
+	<label commandName="boxLengthInput" devLabel="Length" translation="Длина" />
+	<label commandName="boxWidthInput" devLabel="Width" translation="Ширина" />
+	<label commandName="chamferAddTCI" devLabel="Add" translation="Добавлять" />
+	<label commandName="chamferAddTableTooltip" devLabel="Add selection set." translation="Добавить набор выбора." />
+	<label commandName="chamferAngleDistanceSelection" devLabel="Distance and Angle" translation="Расстояние и угол" />
+	<label commandName="chamferAngleDistanceTooltip" devLabel="Bevels edges based on a single distance and an angle." translation="Скашивает рёбра на основе одного расстояния и угла." />
+	<label commandName="chamferBlendSelection" devLabel="Blend" translation="Смешивать" />
+	<label commandName="chamferBlendTooltip" devLabel="Blends beveled edges into adjacent faces." translation="Смешивает скошенные рёбра со смежными гранями." />
+	<label commandName="chamferCornerTypeSelection" devLabel="Corner Type" translation="Угловой тип" />
+	<label commandName="chamferCtrlMacModifyDistanceSelections" devLabel="Hold Command to modify selection" translation="Удерживайте команду, чтобы изменить выбор" />
+	<label commandName="chamferCtrlWinModifyDistanceSelections" devLabel="Hold Ctrl to modify selection" translation="Удерживайте Ctrl, чтобы изменить выделение" />
+	<label commandName="chamferDMEdges" devLabel="Edges/Faces" translation="Рёбра/грани" />
+	<label commandName="chamferDefaultCursorPrompt" devLabel="Select edges, faces, or features to chamfer" translation="Выберите кромки, грани или элементы для снятия фаски" />
+	<label commandName="chamferEdgesFacesSelectionCursorPrompt" devLabel="Select edges or faces to chamfer" translation="Выберите ребра или грани для снятия фаски" />
+	<label commandName="chamferEqualDistanceColumnTooltip" devLabel="Distance value is equal." translation="Значение расстояния одинаковое." />
+	<label commandName="chamferEqualDistanceSelection" devLabel="Equal Distance" translation="Равное расстояние" />
+	<label commandName="chamferEqualDistanceTooltip" devLabel="Bevels edges based on an equal distance to each side." translation="Скашивает рёбра на равном расстоянии с каждой стороны." />
+	<label commandName="chamferFlipSelection" devLabel="Flip" translation="Обратить" />
+	<label commandName="chamferFlipTooltip" devLabel="Flips first and second sides of chamfer." translation="Переворачивает первую и вторую стороны фаски." />
+	<label commandName="chamferMiterSelection" devLabel="Miter" translation="Митра" />
+	<label commandName="chamferMiterTooltip" devLabel="Merges beveled edges into a mitered corner point." translation="Объединяет скошенные рёбра в скошенную угловую точку." />
+	<label commandName="chamferPMEdges" devLabel="Edges/Faces/Features" translation="Рёбра/Грани/Элементы" />
+	<label commandName="chamferRemoveTCI" devLabel="Remove" translation="Удалить" />
+	<label commandName="chamferRemoveTableTooltip" devLabel="Remove selection set." translation="Удалить набор выбора." />
+	<label commandName="chamferRowSelection" devLabel="Selection Set" translation="Набор выбора" />
+	<label commandName="chamferSelection" devLabel="Chamfer" translation="Фаска" />
+	<label commandName="chamferSelectionTable" devLabel="SelectionChamferTable" translation="Таблица выбора фаски" />
+	<label commandName="chamferSpecifyAngleDistance" devLabel="Specify chamfer distance and angle" translation="Укажите расстояние и угол фаски" />
+	<label commandName="chamferSpecifyDistance" devLabel="Specify chamfer distance" translation="Укажите расстояние фаски" />
+	<label commandName="chamferSpecifyTwoDistance" devLabel="Specify chamfer distances" translation="Укажите расстояние фаски" />
+	<label commandName="chamferStringDMEdges" devLabel="Select edges or faces to create chamfers." translation="Выберите ребра или грани для создания фасок." />
+	<label commandName="chamferStringPMEdges" devLabel="Select edges, faces, or features to create chamfers." translation="Выберите кромки, грани или элементы для создания фасок." />
+	<label commandName="chamferTangentSelection" devLabel="Tangent Chain" translation="Касательная цепочка" />
+	<label commandName="chamferTangentTooltip" devLabel="Automatically select tangent geometry." translation="Автоматический выбор касательной геометрии." />
+	<label commandName="chamferTooltip" devLabel="Creates a chamfer to join beveled edges at the corner." translation="Создает фаску для соединения скошенных кромок в углу." />
+	<label commandName="chamferTwoDistanceColumnTooltip" devLabel="Specify second distance value." translation="Укажите второе значение расстояния." />
+	<label commandName="chamferTwoDistanceSelection" devLabel="Two Distance" translation="Две дистанции" />
+	<label commandName="chamferTwoDistanceTooltip" devLabel="Bevels edges based on a different distance to each side." translation="Скашивает рёбра на основе разного расстояния до каждой стороны." />
+	<label commandName="chamferTypeSelection" devLabel="Type" translation="Тип" />
+	<label commandName="cutCheckBoxes" devLabel="Check Boxes for Participants" translation="Флажки для участников" />
+	<label commandName="cutParticipantTable" devLabel="Cut Participant Table" translation="Вырезать таблицу участников" />
+	<label commandName="cutTableGroup" devLabel="Objects To Cut" translation="Объекты для вырезания" />
+	<label commandName="cylinderDiameterInput" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="dConfigConfigureTab" devLabel="Configure" translation="Настроить" />
+	<label commandName="dConfigFeatureTab" devLabel="Feature" translation="Особенность" />
+	<label commandName="dConfigTabBar" devLabel="Design Configure Tabbar" translation="Панель настройки дизайна" />
+	<label commandName="disOneInput" devLabel="Distance 1" translation="Расстояние 1" />
+	<label commandName="disTwoInput" devLabel="Distance 2" translation="Расстояние 2" />
+	<label commandName="distanceOneColumnSelection" devLabel="Specify distance value." translation="Укажите значение расстояния." />
+	<label commandName="infoChamferRowAngleIcon" devLabel="infoChamferAngleIcon%1%" translation="информацияФаскаУголЗначок %1%" />
+	<label commandName="infoChamferRowAngleInput" devLabel="infoChamferAngleInput%1%" translation="infoФаскаУголВвод %1%" />
+	<label commandName="infoChamferRowDistanceOneIcon" devLabel="infoChamferDistanceOneIcon%1%" translation="infoChamferDistanceOneIcon %1%" />
+	<label commandName="infoChamferRowDistanceOneInput" devLabel="infoChamferDistanceOneInput%1%" translation="infoChamferDistanceOneInput %1%" />
+	<label commandName="infoChamferRowDistanceTwoIcon" devLabel="infoChamferDistanceTwoIcon%1%" translation="информацияФаскаDistanceTwoIcon %1%" />
+	<label commandName="infoChamferRowDistanceTwoInput" devLabel="infoChamferDistanceTwoInput%1%" translation="infoChamferDistanceTwoInput %1%" />
+	<label commandName="infoChamferRowLabel" devLabel="infoChamferTableRowLabel%1%" translation="infoChamferTableRowLabel %1%" />
+	<label commandName="lclShellTangentChainToolTip" devLabel="Automatically select tangent geometry" translation="Автоматически выбирать касательную геометрию" />
+	<label commandName="lczlExpression" devLabel="Expression: " translation="Выражение:" />
+	<label commandName="lczlParameterName" devLabel="Parameter: " translation="Параметр:" />
+	<label commandName="lczlValue" devLabel="Value: " translation="Значение:" />
+	<label commandName="primitiveHeightInput" devLabel="Height" translation="Высота" />
+	<label commandName="profileStartFromObjectSelectInfo" devLabel="Object" translation="Объект" />
+	<label commandName="profileStartFromObjectSelectInfoDesc" devLabel="Select a face or plane to start extrusion from." translation="Выберите грань или плоскость, с которой нужно начать выдавливание." />
+	<label commandName="profileStartOffsetDesc" devLabel="Specify distance to offset extrusion from profile plane." translation="Укажите расстояние для смещения выдавливания от плоскости профиля." />
+	<label commandName="profileStartOffsetoffset" devLabel="Offset" translation="Смещение" />
+	<label commandName="toObjectSelectInfo" devLabel="Object" translation="Объект" />
+	<label commandName="toObjectSelectInfoDesc" devLabel="Select a body, face, or construction object to extrude to." translation="Выберите тело, грань или вспомогательный объект для выдавливания." />
+</Resource>

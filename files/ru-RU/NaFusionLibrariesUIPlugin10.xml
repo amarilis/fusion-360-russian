@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Add Length" devLabel="Add Length" translation="Добавить длину" />
+	<label commandName="Add Size" devLabel="Add Size" translation="Добавить размер" />
+	<label commandName="AutomaticItem" devLabel="Auto" translation="Авто" />
+	<label commandName="BasicFastenerControllerCreateAndContinueButtonInput" devLabel="Create and continue" translation="Создать и продолжить" />
+	<label commandName="BasicFastenerControllerCreateAndContinueButtonInputTooltipBase" devLabel="Create and continue" translation="Создать и продолжить" />
+	<label commandName="BasicFastenerControllerCreateAndContinueButtonInputTooltipDescription" devLabel="Click to continue placing fasteners." translation="Нажмите, чтобы продолжить размещение крепежей." />
+	<label commandName="BasicFastenerControllerCreateAndContinueCheckMarkInputTooltipBase" devLabel="Click to continue placing fasteners" translation="Нажмите, чтобы продолжить размещение креплений" />
+	<label commandName="BasicFastenerControllerFlipDirectionInput" devLabel="Flip" translation="Обратить" />
+	<label commandName="BasicFastenerControllerFlipDirectionInputTooltipBase" devLabel="Flip Direction" translation="Перевернуть направление" />
+	<label commandName="BasicFastenerControllerFlipDirectionInputTooltipDescription" devLabel="Flips the fastener relative to a sketch point." translation="Переворачивает крепеж относительно точки эскиза." />
+	<label commandName="BasicFastenerControllerPrimarySelectionInput" devLabel="Position" translation="Позиция" />
+	<label commandName="BasicFastenerControllerPrimarySelectionInputCursorPromptComponentSelection" devLabel="Select another fastener" translation="Выбрать другой крепеж" />
+	<label commandName="BasicFastenerControllerPrimarySelectionInputCursorPromptEmptySelection" devLabel="Select a circular edge, a cylindrical face, a sketch point, or another existing fastener" translation="Выберите круговое ребро, цилиндрическую грань, точку эскиза или другой существующий крепеж." />
+	<label commandName="BasicFastenerControllerPrimarySelectionInputCursorPromptGeometrySelection" devLabel="Select a circular edge, a cylindrical face, or a sketch point" translation="Выберите круговое ребро, цилиндрическую грань или точку эскиза." />
+	<label commandName="BasicFastenerControllerPrimarySelectionInputTooltipBase" devLabel="Position" translation="Позиция" />
+	<label commandName="BasicFastenerControllerPrimarySelectionInputTooltipDescription" devLabel="Select a circular edge, a conical or cylindrical face, a sketch point, or an existing fastener." translation="Выберите круговое ребро, коническую или цилиндрическую грань, точку эскиза или существующий крепеж." />
+	<label commandName="BasicFastenerControllerSecondarySelectionInput" devLabel="Secondary Geometry" translation="Вторичная геометрия" />
+	<label commandName="BasicFastenerControllerSecondarySelectionInputCursorPrompt" devLabel="Select a perpendicular planar face" translation="Выберите перпендикулярную плоскую грань" />
+	<label commandName="BasicFastenerControllerSecondarySelectionInputTooltipBase" devLabel="Secondary Geometry" translation="Вторичная геометрия" />
+	<label commandName="BasicFastenerControllerSecondarySelectionInputTooltipDescription" devLabel="Select a perpendicular planar face." translation="Выберите перпендикулярную плоскую грань." />
+	<label commandName="BasicFastenerControllerSelectSimilarInput" devLabel="Select Similar" translation="Выберите похожие" />
+	<label commandName="BasicFastenerControllerSelectSimilarInputTooltipBase" devLabel="Select Similar" translation="Выберите похожие" />
+	<label commandName="BasicFastenerControllerSelectSimilarInputTooltipDescription" devLabel="Inserts fasteners to identical holes or onto identical fasteners on the same plane." translation="Вставляет крепеж в одинаковые отверстия или в идентичные крепежи в одной плоскости." />
+	<label commandName="BoltControllerAutoLengthOptionsGroup" devLabel="Auto Length Options" translation="Параметры автоматической длины" />
+	<label commandName="BoltControllerClearanceFactorTypeInputDiameterItem" devLabel="Diameter" translation="Диаметр" />
+	<label commandName="BoltControllerClearanceFactorTypeInputThreadPitchItem" devLabel="Thread Pitch" translation="Шаг резьбы" />
+	<label commandName="BoltControllerFeatureTab" devLabel="Feature" translation="Особенность" />
+	<label commandName="BoltControllerNutClearanceOptionLabel" devLabel="Nut Clearance" translation="Зазор гайки" />
+	<label commandName="BoltControllerOptionsTab" devLabel="Options" translation="Параметры" />
+	<label commandName="BoltControllerThreadClearanceOptionLabel" devLabel="Thread Clearance" translation="Зазор резьбы" />
+	<label commandName="Close" devLabel="Close" translation="Закрыть" />
+	<label commandName="CommonEditableFastenerControllerDismissOnError" devLabel="Dismiss" translation="Уволить" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerButtonInput" devLabel="Delete Fastener" translation="Удалить крепеж" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerButtonInputTooltipBase" devLabel="Delete Fastener" translation="Удалить крепеж" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerButtonInputTooltipDescription" devLabel="Deletes the selected Fastener." translation="Удаляет выбранный крепеж." />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerCancelButton" devLabel="Cancel" translation="Отмена" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerConfirmationText" devLabel="Do you really want to delete the selected fastener?" translation="Вы действительно хотите удалить выбранный крепеж?" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerConfirmationTitle" devLabel="Delete fastener?" translation="Удалить застежку?" />
+	<label commandName="CommonEditableFastenerController_DeleteFastenerDeleteButton" devLabel="Delete" translation="Удалить" />
+	<label commandName="CommonEditableFastenerController_ModifyFastenerButtonTooltipBase" devLabel="Modify Fastener" translation="Изменить крепеж" />
+	<label commandName="CommonEditableFastenerController_ModifyFastenerButtonTooltipDescription" devLabel="Lets you modify the diameter, length, and other properties of the selected fastener." translation="Позволяет изменить диаметр, длину и другие свойства выбранного крепежа." />
+	<label commandName="CompositeEditorCancelInput" devLabel="Cancel" translation="Отмена" />
+	<label commandName="CompositeEditorCancelInputTooltipBase" devLabel="Cancel" translation="Отмена" />
+	<label commandName="CompositeEditorCancelInputTooltipDescription" devLabel="Cancels editing without changing the values." translation="Отменяет редактирование без изменения значений." />
+	<label commandName="CompositeEditorCancelOnError" devLabel="Dismiss" translation="Уволить" />
+	<label commandName="CompositeEditorEditCustomLengthResultedInDuplicateDeletedText" devLabel="Can't apply changes to the selected member because a deleted member with identical dimensions exists.&lt;br/&gt;&lt;br/&gt;To recover the deleted member click &lt;b&gt;Add Length&lt;/b&gt;." translation="Невозможно применить изменения к выбранному элементу, поскольку существует удаленный элемент с такими же размерами. &lt;br/&gt; &lt;br/&gt; Чтобы восстановить удаленный элемент, нажмите &lt;b&gt; Добавить длину &lt;/b&gt; ." />
+	<label commandName="CompositeEditorEditCustomLengthResultedInDuplicateDeletedTitle" devLabel="Can't create duplicate members" translation="Невозможно создать дубликатов участников" />
+	<label commandName="CompositeEditorEditCustomLengthResultedInDuplicateText" devLabel="The fastener you've specified already exists.&lt;br/&gt;&lt;br/&gt;Change the values to create a unique fastener." translation="Указанный вами крепеж уже существует. &lt;br/&gt; &lt;br/&gt; Измените значения, чтобы создать уникальный крепеж." />
+	<label commandName="CompositeEditorEditCustomLengthResultedInDuplicateTitle" devLabel="Can't create duplicate fasteners" translation="Невозможно создать дубликаты крепежа" />
+	<label commandName="CompositeEditorEditCustomLengthResultedInGeneralFailureText" devLabel="The changes you made are not saved.
+
+Try again." translation="Внесенные вами изменения не сохраняются.
+
+Попробуйте еще раз." />
+	<label commandName="CompositeEditorEditCustomLengthResultedInGeneralFailureTitle" devLabel="Changes not saved" translation="Изменения не сохранены" />
+	<label commandName="CompositeEditorOkButton" devLabel="OK" translation="ОК" />
+	<label commandName="CompositeEditorOkInput" devLabel="Save to Hub Library" translation="Сохранить в Hub Library" />
+	<label commandName="CompositeEditorOkInputTooltipBase" devLabel="Save to Hub Library" translation="Сохранить в Hub Library" />
+	<label commandName="CompositeEditorOkInputTooltipDescription" devLabel="Save the changes to the Hub Library." translation="Сохраните изменения в Hub Library." />
+	<label commandName="CompositeEditorPublishProgress" devLabel="Saving to Hub Library. Press [Esc] to cancel." translation="Сохранение в Hub Library. Нажмите [Esc] для отмены." />
+	<label commandName="CompositeEditor_DuplicateMemberWarning" devLabel="The fastener you’ve specified already exists. Please adjust the unique values * to create a unique fastener." translation="Указанный вами крепеж уже существует. Измените уникальные значения *, чтобы создать уникальную застежку." />
+	<label commandName="CountersunkBoltControllerPrimarySelectionInputCursorPrompt" devLabel="Select a conical face or a circular edge" translation="Выберите коническую грань или круглое ребро." />
+	<label commandName="CountersunkBoltControllerPrimarySelectionInputTooltipDescription" devLabel="Select a conical face or a circular edge." translation="Выберите коническую грань или круглое ребро." />
+	<label commandName="CountersunkRivetControllerPrimarySelectionInputCursorPrompt" devLabel="Select a conical face or a circular edge" translation="Выберите коническую грань или круглое ребро." />
+	<label commandName="CountersunkRivetControllerPrimarySelectionInputTooltipDescription" devLabel="Select a conical face or a circular edge." translation="Выберите коническую грань или круглое ребро." />
+	<label commandName="FastenersAllStacksUpdateCmd" devLabel="Auto Update All Sizes" translation="Автоматическое обновление всех размеров" />
+	<label commandName="FastenersCmdUnavailableBase" devLabel="Insert Fastener (unavailable)" translation="Вставьте застежку (недоступно)" />
+	<label commandName="FastenersCmdUnavailable_ActiveDMFeature_Description" devLabel="Inserting fasteners is not available in Form mode.
+
+To use this tool, return to the Design workspace." translation="Вставка крепежей недоступна в режиме «Форма».
+
+Чтобы использовать этот инструмент, вернитесь в рабочую область «Дизайн»." />
+	<label commandName="FastenersCmdUnavailable_AnyCad_Description" devLabel="Inserting fasteners is not available for designs that come from other CAD applications.
+
+To use this tool, break the component link in the Timeline and reopen the design." translation="Вставка креплений недоступна для проектов, созданных из других приложений САПР.
+
+Чтобы использовать этот инструмент, разорвите ссылку на компонент на временной шкале и снова откройте проект." />
+	<label commandName="FastenersCmdUnavailable_DirectModeling_Description" devLabel="Inserting fasteners is not available in Direct Modeling mode.
+
+To use this tool, switch to Parametric Modeling mode." translation="Вставка крепежа недоступна в режиме прямого моделирования.
+
+Чтобы использовать этот инструмент, переключитесь в режим параметрического моделирования." />
+	<label commandName="FastenersCmdUnavailable_LibraryComponent_Description" devLabel="Inserting fasteners is not available for Library Components.
+
+To use this tool, open a new assembly or hybrid design." translation="Вставка креплений недоступна для компонентов библиотеки.
+
+Чтобы использовать этот инструмент, откройте новую сборку или гибридную конструкцию." />
+	<label commandName="FastenersCmdUnavailable_MissingConnection_Description" devLabel="Inserting fasteners is not available in offline mode.
+
+To use this tool, switch to online mode." translation="Вставка крепежа недоступна в автономном режиме.
+
+Чтобы использовать этот инструмент, переключитесь в онлайн-режим." />
+	<label commandName="FastenersCmdUnavailable_PartDesign_Description" devLabel="Inserting fasteners is not available for part designs.
+
+To use this tool, convert your part design to an assembly or hybrid design." translation="Вставка крепежа недоступна для конструкций деталей.
+
+Чтобы использовать этот инструмент, преобразуйте проект детали в сборку или гибридный проект." />
+	<label commandName="FastenersCmdUnavailable_PersonalHub_Description" devLabel="Inserting fasteners is not available in Personal Storage.
+
+To use this tool, switch to a Fusion hub in the Data Panel." translation="Вставка креплений недоступна в личном хранилище.
+
+Чтобы использовать этот инструмент, переключитесь на концентратор Fusion на панели данных." />
+	<label commandName="FastenersCmdUnavailable_UnsupportedEnvironment_Description" devLabel="Inserting fasteners is not available for this Fusion Environment.
+
+To use this tool, switch to the Solid or Sheet Metal environment." translation="Вставка креплений недоступна для этой среды Fusion.
+
+Чтобы использовать этот инструмент, переключитесь в среду «Тело» или «Листовой металл»." />
+	<label commandName="FastenersEditCommand" devLabel="Edit Fastener" translation="Редактировать крепеж" />
+	<label commandName="FastenersLoadResolvedFamilyProgressTitle" devLabel="Fetching the newest version." translation="Получение последней версии." />
+	<label commandName="FastenersLocationWarningTitle" devLabel="Can't start the tool" translation="Не могу запустить инструмент" />
+	<label commandName="FastenersLocationWarning_1" devLabel="It looks like you don't have access to the %1% project that stores the fasteners.  Contact your project administrator to grant you access.&lt;br/&gt;&lt;br/&gt;&lt;a href='%2%'&gt;Learn More&lt;/a&gt;" translation="Похоже, у вас нет доступа к проекту %1%, в котором хранятся крепежи.  Свяжитесь с администратором проекта, чтобы предоставить вам доступ. &lt;br/&gt; &lt;br/&gt; &lt;a href='%2%'&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="FastenersReplaceCommand" devLabel="Replace Fastener" translation="Заменить крепеж" />
+	<label commandName="FastenersStackUpdateCmd" devLabel="Auto Update Size" translation="Размер автоматического обновления" />
+	<label commandName="FastenersUserFamilyBanner" devLabel="This family has been edited for your Hub." translation="Это семейство было отредактировано для вашего Хаба." />
+	<label commandName="FusionFastenersConn" devLabel="Insert Fastener" translation="Вставить застежку" />
+	<label commandName="FusionManageThreadsLibrary" devLabel="Manage Threads Library" translation="Управление библиотекой потоков" />
+	<label commandName="FusionSheetMetalRulesCopying" devLabel="Your existing sheet metal rules are being migrated to the shared rules library." translation="Существующие правила обработки листового металла переносятся в общую библиотеку правил." />
+	<label commandName="FusionSheetMetalRulesDuplicateTag" devLabel="Duplicate by user:" translation="Дублировать пользователя:" />
+	<label commandName="FusionSheetMetalRulesDuplicatesFound" devLabel="We found %1% rule(s) that already exist in the library. Migrating duplicate rule(s) will create additional copies." translation="Мы обнаружили правила %1%, которые уже существуют в библиотеке. При переносе повторяющихся правил будут созданы дополнительные копии." />
+	<label commandName="FusionSheetMetalRulesIntro" devLabel="You can now share your custom sheet metal rules with your hub users." translation="Теперь вы можете поделиться своими пользовательскими правилами обработки листового металла с пользователями вашего хаба." />
+	<label commandName="FusionSheetMetalRulesLearnMore" devLabel="Learn More" translation="Узнать больше" />
+	<label commandName="FusionSheetMetalRulesLibrary" devLabel="Sheet Metal Rules Library" translation="Библиотека правил обработки листового металла" />
+	<label commandName="FusionSheetMetalRulesLibraryName" devLabel="Shared rules" translation="Общие правила" />
+	<label commandName="FusionSheetMetalRulesMigrateDuplicates" devLabel="Migrate duplicates" translation="Перенос дубликатов" />
+	<label commandName="FusionSheetMetalRulesMigrated" devLabel="Your existing sheet metal rules have been migrated to the shared rules library." translation="Существующие правила обработки листового металла были перенесены в общую библиотеку правил." />
+	<label commandName="FusionSheetMetalRulesMigratingDuplicates" devLabel="The duplicate rule(s) are being migrated to the shared rules library." translation="Повторяющиеся правила переносятся в общую библиотеку правил." />
+	<label commandName="FusionSheetMetalRulesMigrationGenericError" devLabel="We couldn't migrate your existing sheet metal rules to the shared rules library.
+
+Try again later. Your custom sheet metal rules won't be available in the shared library until migration succeeds." translation="Нам не удалось перенести существующие правила обработки листового металла в общую библиотеку правил.
+
+Повторите попытку позже. Ваши пользовательские правила обработки листового металла не будут доступны в общей библиотеке до тех пор, пока миграция не завершится успешно." />
+	<label commandName="FusionSheetMetalRulesMigrationPermissionError" devLabel="We couldn't migrate your existing sheet metal rules to the shared rules library because you don't have permission to create a library in this hub.
+
+Contact your hub administrator to request access, then try again.
+
+If you skip migration, these rules can't be migrated later and will no longer be available." translation="Нам не удалось перенести существующие правила обработки листового металла в общую библиотеку правил, поскольку у вас нет разрешения на создание библиотеки в этом центре.
+
+Обратитесь к администратору хаба, чтобы запросить доступ, а затем повторите попытку.
+
+Если вы пропустите миграцию, эти правила нельзя будет перенести позже, и они больше не будут доступны." />
+	<label commandName="FusionSheetMetalRulesSkip" devLabel="Skip migration" translation="Пропустить миграцию" />
+	<label commandName="FusionSheetMetalRulesSkipDuplicates" devLabel="Skip duplicates" translation="Пропустить дубликаты" />
+	<label commandName="FusionSheetMetalRulesTitle" devLabel="New sheet metal rules library" translation="Новая библиотека правил обработки листового металла" />
+	<label commandName="GenericLibraryItemControllerDescriptionEmpty" devLabel="Description value can't be empty." translation="Значение описания не может быть пустым." />
+	<label commandName="GenericLibraryItemControllerDescriptionInput" devLabel="Description" translation="Описание" />
+	<label commandName="GenericLibraryItemControllerDescriptionInputDisabledTooltipDescription" devLabel="Select geometry to specify the description." translation="Выберите геометрию, чтобы указать описание." />
+	<label commandName="GenericLibraryItemControllerDescriptionInputTooltipBase" devLabel="Description" translation="Описание" />
+	<label commandName="GenericLibraryItemControllerDescriptionInputTooltipDescription" devLabel="Specify the description of the fastener." translation="Укажите описание крепежа." />
+	<label commandName="GenericLibraryItemControllerFailedToLoadFamilyData" devLabel="Can't load the component data. It may be incomplete or of an invalid format.
+
+Select another component." translation="Невозможно загрузить данные компонента. Возможно, он неполный или имеет неверный формат.
+
+Выберите другой компонент." />
+	<label commandName="GenericLibraryItemControllerFinishInput" devLabel="Finish" translation="Готово" />
+	<label commandName="GenericLibraryItemControllerFinishInputTooltipBase" devLabel="Finish" translation="Готово" />
+	<label commandName="GenericLibraryItemControllerFinishInputTooltipDescription" devLabel="Select a surface finish to apply to the fastener." translation="Выберите отделку поверхности для крепления." />
+	<label commandName="GenericLibraryItemControllerLoadingItem" devLabel="Loading..." translation="Загрузка..." />
+	<label commandName="GenericLibraryItemControllerMaterialInput" devLabel="Material" translation="Материал" />
+	<label commandName="GenericLibraryItemControllerMaterialInputTooltipBase" devLabel="Material" translation="Материал" />
+	<label commandName="GenericLibraryItemControllerMaterialInputTooltipDescription" devLabel="Select a material to apply to the fastener." translation="Выберите материал для крепления." />
+	<label commandName="GenericLibraryItemControllerParametersGroup" devLabel="Parameters" translation="Параметры" />
+	<label commandName="GenericLibraryItemControllerPartNumberEmpty" devLabel="Part Number value can't be empty." translation="Значение номера детали не может быть пустым." />
+	<label commandName="GenericLibraryItemControllerPartNumberInput" devLabel="Part Number" translation="Номер детали" />
+	<label commandName="GenericLibraryItemControllerPartNumberInputDisabledTooltipDescription" devLabel="Select geometry to specify the part number" translation="Выберите геометрию, чтобы указать номер детали." />
+	<label commandName="GenericLibraryItemControllerPartNumberInputTooltipBase" devLabel="Part Number" translation="Номер детали" />
+	<label commandName="GenericLibraryItemControllerPartNumberInputTooltipDescription" devLabel="Specify the part number of the fastener." translation="Укажите каталожный номер крепежа." />
+	<label commandName="GenericLibraryItemControllerPropertiesGroup" devLabel="Properties" translation="Свойства" />
+	<label commandName="InsertMcMasterCarrComponentCommand" devLabel="Insert McMaster-Carr Component" translation="Вставить компонент McMaster-Carr" />
+	<label commandName="InsertSimilarFastener" devLabel="Insert Similar Fastener" translation="Вставьте аналогичный крепеж" />
+	<label commandName="Intersection" devLabel="Intersection" translation="Пересечение" />
+	<label commandName="InvisibleObjectWarningMsg" devLabel="The object that you are creating is not visible. Please toggle visibility in the browser." translation="Объект, который вы создаете, не виден. Пожалуйста, включите видимость в браузере." />
+	<label commandName="LengthEditor_Create" devLabel="Add Length" translation="Добавить длину" />
+	<label commandName="LibraryDownloadError" devLabel="Table data are not accessible." translation="Данные таблицы недоступны." />
+	<label commandName="LibraryItemRequestError1" devLabel="Couldn't insert the selected library item. Try again." translation="Не удалось вставить выбранный элемент библиотеки. Попробуйте еще раз." />
+	<label commandName="LibraryUtilsRestrictedMessage" devLabel="A Fusion subscription lets you insert or edit this content. Upgrade to access this content along with additional advanced features." translation="Подписка Fusion позволяет вам вставлять или редактировать этот контент. Обновите версию, чтобы получить доступ к этому контенту и дополнительным расширенным функциям." />
+	<label commandName="LibraryUtilsRestrictedTitle" devLabel="Insert or edit this content" translation="Вставьте или отредактируйте этот контент" />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="Modify Fastener" devLabel="Modify Fastener" translation="Изменить крепеж" />
+	<label commandName="Nonpreferred" devLabel="Nonpreferred (*)" translation="Непредпочтительный (*)" />
+	<label commandName="Nonstandard" devLabel="Nonstandard (**)" translation="Нестандартный (**)" />
+	<label commandName="Ok" devLabel="OK" translation="ОК" />
+	<label commandName="ParameterEditorInputTooltip" devLabel="This value must combine with other * values to define a unique fastener that does not currently exist in the family" translation="Это значение должно сочетаться с другими значениями *, чтобы определить уникальный крепеж, которого в настоящее время нет в семействе." />
+	<label commandName="PrepareUpdFastener" devLabel="Preparing data for fastener %1% of %2%." translation="Подготовка данных для крепежа %1% из %2%." />
+	<label commandName="ProcessingUpdFastener" devLabel="Processing fastener %1% of %2%." translation="Обработка крепежа %1% из %2%." />
+	<label commandName="PropertiesEditorGroupCreate" devLabel="Add Properties" translation="Добавить свойства" />
+	<label commandName="PropertiesEditorGroupDefault" devLabel="Properties Editor" translation="Редактор свойств" />
+	<label commandName="PropertiesEditorGroupEdit" devLabel="Edit Properties" translation="Редактировать свойства" />
+	<label commandName="PublishLibraryItemErrorMessageTitle" devLabel="Can't save &lt;b&gt;Fastener Family&lt;/b&gt; changes" translation="Невозможно сохранить изменения &lt;/b&gt; семейства крепежных изделий &lt;b&gt;." />
+	<label commandName="ResolveFastenerCommand" devLabel="Resolve Fastener" translation="Разрешить застежку" />
+	<label commandName="Retry" devLabel="Retry" translation="Повторить" />
+	<label commandName="RivetControllerTerminationSelectionInput" devLabel="Termination Geometry" translation="Геометрия окончания" />
+	<label commandName="RivetControllerTerminationSelectionInputCursorPrompt" devLabel="Select a perpendicular planar face" translation="Выберите перпендикулярную плоскую грань" />
+	<label commandName="RivetControllerTerminationSelectionInputTooltipBase" devLabel="Termination Geometry" translation="Геометрия окончания" />
+	<label commandName="RivetControllerTerminationSelectionInputTooltipDescription" devLabel="Select a perpendicular planar face." translation="Выберите перпендикулярную плоскую грань." />
+	<label commandName="SheetMetalRuleCopyToHubError" devLabel="Failed to copy %1%" translation="Не удалось скопировать %1%." />
+	<label commandName="SheetMetalRuleCopyToHubSuccess" devLabel="%1% has been copied" translation="%1% был скопирован" />
+	<label commandName="SheetMetalRuleIncompatibleTitle" devLabel="Sheet metal rule isn't compatible" translation="Правило для листового металла несовместимо" />
+	<label commandName="SheetMetalRuleNewerVersionMessage" devLabel="This rule was created in a newer version of Fusion and isn't supported in your current version. Update Fusion to use this rule." translation="Это правило было создано в более новой версии Fusion и не поддерживается в вашей текущей версии. Обновите Fusion, чтобы использовать это правило." />
+	<label commandName="SheetMetalRuleOlderVersionMessage" devLabel="This rule was created in an older version of Fusion and isn't supported in your current version. Update Fusion to use this rule." translation="Это правило было создано в более старой версии Fusion и не поддерживается в вашей текущей версии. Обновите Fusion, чтобы использовать это правило." />
+	<label commandName="SheetMetalRuleSetAsDefaultSuccess" devLabel="%1% has been set as default" translation="%1% установлен по умолчанию." />
+	<label commandName="SheetMetalRuleUnknownVersionMessage" devLabel="This rule isn't supported in your version of Fusion. Update Fusion to use this rule." translation="Это правило не поддерживается в вашей версии Fusion. Обновите Fusion, чтобы использовать это правило." />
+	<label commandName="SheetMetalRuleUnsupportedBanner" devLabel="This rule isn't supported in your version of Fusion. Update Fusion to use it." translation="Это правило не поддерживается в вашей версии Fusion. Обновите Fusion, чтобы использовать его." />
+	<label commandName="SheetMetalRulesLibraryGreaterThanZero" devLabel="Must be greater than 0" translation="Должно быть больше 0" />
+	<label commandName="SheetMetalRulesLibraryOfflineMessage" devLabel="You're currently offline and can't connect to the library. The default rule will be used when you create a new sheet metal component.
+
+Once you're back online, the rules library will be available." translation="Сейчас вы не в сети и не можете подключиться к библиотеке. Правило по умолчанию будет использоваться при создании нового компонента из листового металла.
+
+Как только вы вернетесь в Интернет, библиотека правил станет доступна." />
+	<label commandName="SheetMetalRulesLibraryOfflineTitle" devLabel="Sheet metal rules library isn't available" translation="Библиотека правил обработки листового металла недоступна." />
+	<label commandName="SizeEditor_Create" devLabel="Add Size" translation="Добавить размер" />
+	<label commandName="SizeEditor_Default" devLabel="Size Editor" translation="Редактор размеров" />
+	<label commandName="SizeEditor_DuplicateWarningInput" devLabel="* Combine the values to create a unique fastener" translation="* Объедините значения, чтобы создать уникальную застежку." />
+	<label commandName="SizeEditor_Edit" devLabel="Edit Size" translation="Изменить размер" />
+	<label commandName="ThreadControl_ThreadDesignation" devLabel="Thread Designation" translation="Обозначение резьбы" />
+	<label commandName="ThreadControl_ThreadSize" devLabel="Thread Size" translation="Размер резьбы" />
+	<label commandName="ThreadsLibraryDuplicateKeyProperties" devLabel="Duplicate thread specification found in this hub library. Use a unique combination of size, designation, and class to distinguish it in commands." translation="В этой центральной библиотеке обнаружена повторяющаяся спецификация потока. Используйте уникальную комбинацию размера, обозначения и класса, чтобы выделить его в командах." />
+	<label commandName="ThreadsLibraryPitchMismatch" devLabel="An item with the same size and designation already exists in this library but uses a different pitch. Items that share size and designation must have matching pitch values." translation="Элемент с таким же размером и обозначением уже существует в этой библиотеке, но использует другой шаг. Предметы, имеющие одинаковый размер и обозначение, должны иметь соответствующие значения шага." />
+	<label commandName="ThreadsLibraryRestrictedTitle" devLabel="Threads Library" translation="Библиотека потоков" />
+	<label commandName="ThreadsLibrarySelectionError" devLabel="Thread selection failed unexpectedly." translation="Выбор темы неожиданно не удался." />
+	<label commandName="ThreadsLibrarySelectionImpossibleError" devLabel="Can't apply thread. Please select a thread size or type that matches your geometry." translation="Не могу применить нить. Пожалуйста, выберите размер или тип резьбы, соответствующий вашей геометрии." />
+	<label commandName="ThreadsLibrarySelectionReaderNullError" devLabel="Can't apply thread due to invalid data reader." translation="Невозможно применить нить из-за недействительного считывателя данных." />
+	<label commandName="ThreadsLibrarySelectionSyncError" devLabel="Can't apply thread. Consumption of the data failed." translation="Не могу применить нить. Не удалось получить данные." />
+	<label commandName="ThreadsLibraryTitle" devLabel="Threads Library" translation="Библиотека потоков" />
+	<label commandName="UpdateDocumentSheetMetalRule" devLabel="Sheet metal rule edit" translation="Редактирование правила листового металла" />
+	<label commandName="lclzFasteners1" devLabel="Inserts a fastener into the active document." translation="Вставляет крепеж в активный документ." />
+	<label commandName="lclzFasteners2" devLabel="Use a combination of searching, filtering and browsing to locate a fastener, adjust the settings, and select a geometry (an edge, a face, a sketch point, an existing fastener) or place a fastener anywhere in the canvas to position it." translation="Используйте комбинацию поиска, фильтрации и просмотра, чтобы найти крепеж, настроить параметры и выбрать геометрию (кромку, грань, точку эскиза, существующий крепеж) или разместить крепеж в любом месте холста, чтобы расположить его." />
+	<label commandName="lclzFastenersTipsAndTricksTips" devLabel="Click to expand the list and select a desired fastener. Adjust the fastener settings, such as size or material, and set the position in the active document." translation="Нажмите, чтобы развернуть список и выбрать нужный крепеж. Настройте параметры крепежа, например размер или материал, и задайте положение в активном документе." />
+	<label commandName="lclzFastenersTipsAndTricksTitle" devLabel="fasteners Information" translation="Информация о крепеже" />
+	<label commandName="lclzInsertMcMasterCarrComponentCmd1" devLabel="Insert a McMaster-Carr Component into the active document." translation="Вставьте компонент McMaster-Carr в активный документ." />
+	<label commandName="lclzInsertMcMasterCarrComponentCmd2" devLabel="Browse to the desired component, click the Product Detail CAD icon, select the file type, then click Save." translation="Перейдите к нужному компоненту, щелкните значок CAD «Сведения о продукте», выберите тип файла, затем нажмите «Сохранить»." />
+	<label commandName="lclzInsertMcMasterCarrComponentTipsAndTricksDesc" devLabel="SAT and STEP files are supported. The selected component is added to the active design as a new component." translation="Поддерживаются файлы SAT и STEP. Выбранный компонент добавляется в активный проект как новый компонент." />
+	<label commandName="lclzInsertMcMasterCarrComponentTipsAndTricksTips" devLabel="Browse to the desired component, click the Product Detail CAD icon, select the file type, then click Save." translation="Перейдите к нужному компоненту, щелкните значок CAD «Сведения о продукте», выберите тип файла, затем нажмите «Сохранить»." />
+	<label commandName="lclzInsertMcMasterCarrComponentTipsAndTricksTitle" devLabel="McMaster-Carr Information" translation="Информация о МакМастер-Карре" />
+	<label commandName="lclzLibrariesPlatformWebPage" devLabel="Insert LibrariesPlatform Component" translation="Вставка компонента LibrariesPlatform" />
+	<label commandName="lclzMcMasterCarrWebPage" devLabel="Insert McMaster-Carr Component" translation="Вставить компонент McMaster-Carr" />
+	<label commandName="lclzMcMasterDownloadFailedTitle" devLabel="Unable To Download" translation="Невозможно скачать" />
+	<label commandName="lclzMcMasterPreparingPrefix" devLabel="Importing " translation="Импорт" />
+	<label commandName="lclzMcMasterWebPageError" devLabel="An error occurred during download. Refresh the page and try again." translation="Во время загрузки произошла ошибка. Обновите страницу и повторите попытку." />
+	<label commandName="lclzRefresh" devLabel="Refresh" translation="Обновить" />
+	<label commandName="lclzSheetMetalRulesLibrary1" devLabel="Manage and reuse sheet metal rules across designs." translation="Управляйте и повторно используйте правила обработки листового металла в разных проектах." />
+	<label commandName="lclzSheetMetalRulesLibrary2" devLabel="Create, edit, and save rules in the library to make them accessible in other designs." translation="Создавайте, редактируйте и сохраняйте правила в библиотеке, чтобы сделать их доступными в других проектах." />
+	<label commandName="lclzSheetMetalRulesLibraryTipsAndTricksDesc" devLabel="Rules 'In this design' are local to the active document. Rules in the 'Library' are saved in the cloud." translation="Правила «В этом дизайне» являются локальными для активного документа. Правила в «Библиотеке» сохраняются в облаке." />
+	<label commandName="lclzSheetMetalRulesLibraryTipsAndTricksTips" devLabel="Select a rule and click 'Edit rule' to change values. Right-click on the rule name to duplicate, set default, or delete a rule." translation="Выберите правило и нажмите «Изменить правило», чтобы изменить значения. Щелкните правой кнопкой мыши имя правила, чтобы дублировать, установить правило по умолчанию или удалить правило." />
+	<label commandName="lclzSheetMetalRulesLibraryTipsAndTricksTitle" devLabel="Rules library information" translation="Информация о библиотеке правил" />
+	<label commandName="lclzTimeoutAbort" devLabel="The operation has timed out." translation="Время операции истекло." />
+	<label commandName="lclzUnsupportedFileFromMcMaster-Carr" devLabel="Unsupported file format! Please try the SAT or STEP format file." translation="Неподдерживаемый формат файла! Пожалуйста, попробуйте файл формата SAT или STEP." />
+</Resource>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+</Resource>

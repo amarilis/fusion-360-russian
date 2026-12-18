@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="CopyParameterNameSuffix" devLabel="Copy" translation="Копировать" />
+	<label commandName="DConfigConfigurationRulesToolName" devLabel="Configuration Rules" translation="Правила конфигурации" />
+	<label commandName="DConfigDrivenByRule" devLabel="Driven by rule" translation="Руководствуясь правилом" />
+	<label commandName="DConfigDrivenByRuleDescription" devLabel="This aspect's value is driven by a configuration rule. If you need to edit the rule, use the Configuration Rules tool." translation="Значение этого аспекта определяется правилом конфигурации. Если вам нужно отредактировать правило, воспользуйтесь инструментом «Правила конфигурации»." />
+	<label commandName="DConfigIncrementLabel" devLabel="Increment: " translation="Приращение:" />
+	<label commandName="DConfigLimitedByRule" devLabel="Limited by rule" translation="Ограничено правилом" />
+	<label commandName="DConfigLimitedByRuleDescription" devLabel="This aspect's value is limited by a configuration rule. If you need to edit the rule, use the Configuration Rules tool." translation="Значение этого аспекта ограничено правилом конфигурации. Если вам нужно отредактировать правило, воспользуйтесь инструментом «Правила конфигурации»." />
+	<label commandName="DConfigMaximumLabel" devLabel="Maximum: " translation="Максимум:" />
+	<label commandName="DConfigMinimumLabel" devLabel="Minimum: " translation="Минимум:" />
+	<label commandName="DConfigRuleNameLabel" devLabel="Rule: " translation="Правило:" />
+	<label commandName="DConfigValueViolatesRule" devLabel="Value violates rule" translation="Значение нарушает правило" />
+	<label commandName="DConfigViolationDescription" devLabel="Enter a value that meets the conditions of the rule, or the value will revert to the last valid value." translation="Введите значение, соответствующее условиям правила, иначе значение вернется к последнему допустимому значению." />
+	<label commandName="DeleteUserParamError" devLabel="Parameter deletion failed." translation="Удаление параметра не удалось." />
+	<label commandName="DeleteUserParamErrorDConfigInfo" devLabel="Parameter '%1%' cannot be deleted.  It is used in the expression of another parameter, '%2%', in Design Configuration '%3%'." translation="Параметр «%1%» не может быть удален.  Он используется в выражении другого параметра «%2%» в конфигурации проекта «%3%»." />
+	<label commandName="DeleteUserParamErrorInfo" devLabel="Parameter '%1%' cannot be deleted.  It is used in the expression of another parameter, '%2%'." translation="Параметр «%1%» не может быть удален.  Он используется в выражении другого параметра, «%2%»." />
+	<label commandName="HubParameterDuplicateGroupName" devLabel="A group with this name already exists" translation="Группа с таким названием уже существует" />
+	<label commandName="HubParameterGroupInvalidOp" devLabel="Invalid parameter group operation." translation="Недопустимая операция группы параметров." />
+	<label commandName="HubParameterGroupNameRequired" devLabel="Group name is required" translation="Укажите название группы." />
+	<label commandName="HubParameterGroupNotFound" devLabel="Group was not found." translation="Группа не найдена." />
+	<label commandName="HubParameterInvalidDisplayName" devLabel="Invalid display name." translation="Недопустимое отображаемое имя." />
+	<label commandName="HubParameterInvalidParameterName" devLabel="Invalid parameter name." translation="Недопустимое имя параметра." />
+	<label commandName="HubParameterMissingChanges" devLabel="Missing 'changes' array" translation="Отсутствует массив «изменения»" />
+	<label commandName="HubParameterNameRequired" devLabel="Parameter name is required" translation="Укажите имя параметра." />
+	<label commandName="HubParameterNoParameterTable" devLabel="No parameter table is available" translation="Таблица параметров недоступна" />
+	<label commandName="HubParameterNotFound" devLabel="Parameter not found" translation="Параметр не найден" />
+	<label commandName="HubParameterTable" devLabel="Hub Parameter" translation="Параметр концентратора" />
+	<label commandName="HubParameterTxnAdd" devLabel="Parameter add" translation="Добавить параметр" />
+	<label commandName="HubParameterTxnCommentEdit" devLabel="Parameter comment edit" translation="Редактирование комментария к параметру" />
+	<label commandName="HubParameterTxnDeleteGroup" devLabel="Delete parameter group" translation="Удалить группу параметров" />
+	<label commandName="HubParameterTxnDisplayNameEdit" devLabel="Parameter display name edit" translation="Редактирование отображаемого имени параметра" />
+	<label commandName="HubParameterTxnExpressionEdit" devLabel="Parameter expression edit" translation="Редактирование выражения параметра" />
+	<label commandName="HubParameterTxnFavouriteToggle" devLabel="Parameter favourite toggle" translation="Переключатель избранного параметра" />
+	<label commandName="HubParameterTxnGroupStructure" devLabel="Parameter group structure" translation="Структура группы параметров" />
+	<label commandName="HubParameterTxnMoveParameter" devLabel="move %1%" translation="переместить %1%" />
+	<label commandName="HubParameterTxnMoveParameterToGroup" devLabel="move %1% to %2%" translation="переместить %1% в %2%" />
+	<label commandName="HubParameterTxnRemove" devLabel="Parameter remove" translation="Удаление параметра" />
+	<label commandName="HubParameterTxnUngroupGroup" devLabel="Ungroup parameter group" translation="Разгруппировать группу параметров" />
+	<label commandName="HubParameterTxnUnitEdit" devLabel="Parameter unit edit" translation="Редактирование единицы измерения параметра" />
+	<label commandName="HubParametersDescription" devLabel="Create a new Parameters document for sharing parameters across documents in your Hub." translation="Создайте новый документ параметров для совместного использования параметров в документах в вашем хабе." />
+	<label commandName="HubParametersDocTitle" devLabel="Hub Parameters" translation="Параметры хаба" />
+	<label commandName="InvalidAssetError" devLabel="Invalid asset" translation="Неверный актив" />
+	<label commandName="ParamConfigRuleExpressionNotAllowed" devLabel="Cannot drive this parameter value with an expression because it is referenced in Configuration Rules." translation="Невозможно указать значение этого параметра с помощью выражения, поскольку на него есть ссылка в правилах конфигурации." />
+	<label commandName="ParamConstraintViolation" devLabel="Value violates rule constraint." translation="Значение нарушает ограничение правила." />
+	<label commandName="ParamExpressionEditError" devLabel="Parameter's expression edit failed." translation="Не удалось изменить выражение параметра." />
+	<label commandName="ParamRenameError" devLabel="Parameter rename failed." translation="Переименование параметра не удалось." />
+	<label commandName="ParameterEditErrorStatus1" devLabel="'%1%' can't be used in its own expression because it would create a circular reference." translation="'%1%' нельзя использовать в собственном выражении, поскольку это создаст циклическую ссылку." />
+	<label commandName="ParameterEditErrorStatus2" devLabel="Can't reference '%1%' because it does not exist." translation="Невозможно сослаться на «%1%», поскольку он не существует." />
+	<label commandName="ParameterEditErrorStatus3" devLabel="Can't reference '%1%' because it would create a circular reference between '%1%' and '%2%'" translation="Невозможно ссылаться на «%1%», поскольку это создаст циклическую ссылку между «%1%» и «%2%»." />
+	<label commandName="ParameterEditErrorStatus4" devLabel="Expression failed to parse at character position %1%." translation="Не удалось проанализировать выражение в позиции символа %1%." />
+	<label commandName="ParameterEditErrorStatus5" devLabel="The expression is incomplete." translation="Выражение неполное." />
+	<label commandName="ParameterEditErrorStatus6" devLabel="The expression failed to calculate." translation="Выражение не удалось вычислить." />
+	<label commandName="ParameterEditErrorStatus7" devLabel="Can't reference '%1%' because it would create a circular reference between '%1%' and '%2%' in Design Configuration '%3%'." translation="Невозможно ссылаться на «%1%», поскольку это создаст циклическую ссылку между «%1%» и «%2%» в конфигурации проекта «%3%»." />
+	<label commandName="ParameterEditErrorStatus8" devLabel="The units do not evaluate to the expected type." translation="Единицы не соответствуют ожидаемому типу." />
+	<label commandName="ParameterEditErrorStatus9" devLabel="Expression is empty." translation="Выражение пусто." />
+	<label commandName="ParameterEvaluationError1" devLabel="An invalid number was produced (for example, infinity)." translation="Было получено недопустимое число (например, бесконечность)." />
+	<label commandName="ParameterEvaluationError2" devLabel="Wrong number of arguments to a function or operator." translation="Неверное количество аргументов функции или оператора." />
+	<label commandName="ParameterEvaluationError3" devLabel="The units do not evaluate to the expected type." translation="Единицы не соответствуют ожидаемому типу." />
+	<label commandName="ParameterEvaluationError4" devLabel="Can't calculate expression because it contains a divide by zero." translation="Невозможно вычислить выражение, поскольку оно содержит деление на ноль." />
+	<label commandName="ParameterEvaluationError6" devLabel="A function argument is out of the allowed range of acceptable values." translation="Аргумент функции находится за пределами допустимого диапазона допустимых значений." />
+	<label commandName="ParameterEvaluationError7" devLabel="Expression contains the name of a parameter that can't be used." translation="Выражение содержит имя параметра, который нельзя использовать." />
+	<label commandName="ParameterEvaluationError8" devLabel="Expression failed to evaluate successfully." translation="Выражение не удалось успешно оценить." />
+	<label commandName="ParameterTableDocTitle" devLabel="Parameter Table" translation="Таблица параметров" />
+	<label commandName="RealValueInvalidExpression" devLabel="Invalid expression" translation="Недопустимое выражение" />
+	<label commandName="lclzNewParameterTableDesignDocumentCmd" devLabel="New Parameter Table Design" translation="Новый дизайн таблицы параметров" />
+</Resource>

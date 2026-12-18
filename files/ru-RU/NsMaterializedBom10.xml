@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="Download_File" devLabel="Download file" translation="Скачать файл" />
+	<label commandName="Export_Complete_Notification_Heading" devLabel="Export" translation="Экспорт" />
+	<label commandName="Export_Complete_Notification_Message" devLabel="%1% has been exported to .%2% format. You can now download the file to your device's downloads folder." translation="%1% экспортирован в формат . Формат %2%. Теперь вы можете загрузить файл в папку загрузок вашего устройства." />
+	<label commandName="Export_Failed_Notification_Heading" devLabel="Export" translation="Экспорт" />
+	<label commandName="Export_Failed_Notification_Message" devLabel="Could not export %1%. Please try again." translation="Не удалось экспортировать %1%. Пожалуйста, попробуйте еще раз." />
+</Resource>

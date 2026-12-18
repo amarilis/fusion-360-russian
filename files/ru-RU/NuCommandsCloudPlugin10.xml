@@ -1,0 +1,509 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="A360AddToRenderGalleryCommand" devLabel="Add to render gallery" translation="Добавить в галерею рендеринга" />
+	<label commandName="A360RenderCmd_E1" devLabel="Render Settings Error" translation="Ошибка настроек рендеринга" />
+	<label commandName="A360RenderCmd_E2" devLabel="Render Settings Event Received" translation="Получено событие настроек рендеринга" />
+	<label commandName="A360RenderCmd_E31" devLabel="Preparing local rendering" translation="Подготовка локального рендеринга" />
+	<label commandName="A360RenderCmd_E32" devLabel="Please wait while an image of the document is stored for the local render." translation="Подождите, пока изображение документа сохранится для локального рендеринга." />
+	<label commandName="A360RenderCmd_E33" devLabel="Local rendering started" translation="Начался локальный рендеринг" />
+	<label commandName="A360RenderCmd_E34" devLabel="Once the rendering is complete, click the thumbnail in the rendering gallery to view the full image." translation="После завершения рендеринга щелкните миниатюру в галерее рендеринга, чтобы просмотреть полное изображение." />
+	<label commandName="A360RenderCmd_E41" devLabel="Saving Document" translation="Сохранение документа" />
+	<label commandName="A360RenderCmd_E42" devLabel="Please wait while latest version of the document is saved." translation="Пожалуйста, подождите, пока сохраняется последняя версия документа." />
+	<label commandName="A360RenderCmd_E42_ccy" devLabel="Please wait while latest change of the document is saved." translation="Пожалуйста, подождите, пока сохранится последнее изменение документа." />
+	<label commandName="A360RenderCmd_E43" devLabel="Save for cloud rendering" translation="Сохранить для облачного рендеринга" />
+	<label commandName="A360RenderCmd_E51" devLabel="Cloud rendering started" translation="Облачный рендеринг начат." />
+	<label commandName="A360RenderCmd_E52" devLabel="Once the rendering is complete, click the thumbnail in the rendering gallery to view the full image." translation="После завершения рендеринга щелкните миниатюру в галерее рендеринга, чтобы просмотреть полное изображение." />
+	<label commandName="A360RenderCmd_E54" devLabel="Local rendering failed" translation="Локальный рендеринг не удался" />
+	<label commandName="A360RenderCmd_E55" devLabel="Local rendering failed as the encoding of your system user name is not consistent with the system locale." translation="Не удалось выполнить локальный рендеринг, поскольку кодировка имени пользователя вашей системы не соответствует языковому стандарту системы." />
+	<label commandName="A360RenderCmd_E56" devLabel="Generating configuration" translation="Генерация конфигурации" />
+	<label commandName="A360RenderCmd_E57" devLabel="Please wait while the configuration is being generated." translation="Пожалуйста, подождите, пока создается конфигурация." />
+	<label commandName="A360RenderCmd_E58" devLabel="Upload configuration document timeout, try render later." translation="Тайм-аут загрузки документа конфигурации. Попробуйте выполнить рендеринг позже." />
+	<label commandName="A360RenderCmd_E59" devLabel="Failed to upload %1% in %2% minutes." translation="Не удалось загрузить %1% за %2% минут." />
+	<label commandName="A360RenderCommand" devLabel="Render" translation="Визуализация" />
+	<label commandName="A360ThumbnailPreviewer_E1" devLabel="Render Viewer Error" translation="Ошибка средства просмотра рендеринга" />
+	<label commandName="A360ThumbnailPreviewer_E2" devLabel="Render Viewer Event Received" translation="Получено событие средства просмотра рендеринга" />
+	<label commandName="AANewChatCmd" devLabel="Autodesk Assistant" translation="Ассистент Autodesk" />
+	<label commandName="AANewChatCmdTooltip" devLabel="Autodesk Assistant" translation="Ассистент Autodesk" />
+	<label commandName="AdditionalSettings" devLabel="Additional Settings:" translation="Дополнительные настройки:" />
+	<label commandName="AutoLoginCommand" devLabel="auto login" translation="автоматический вход" />
+	<label commandName="CDE.Choose" devLabel="Use" translation="Использовать" />
+	<label commandName="CDE.FileNotSpecfiedError" devLabel="File is not specified" translation="Файл не указан" />
+	<label commandName="CDE.JsonFormatError" devLabel="Input json argument format error" translation="Ошибка формата входного аргумента json" />
+	<label commandName="CDE.Open" devLabel="Open" translation="Открыть" />
+	<label commandName="CLOUD_LOGOUT_ERR" devLabel="User could not be logged out" translation="Пользователь не смог выйти из системы" />
+	<label commandName="ChangeCDETitleHistory" devLabel="HISTORY" translation="ИСТОРИЯ" />
+	<label commandName="CloseAllDocumentsAndLogoutCommand" devLabel="Close All and Sign Out" translation="Закрыть все и выйти" />
+	<label commandName="CloudLogoutCommand" devLabel="Sign Out of Autodesk 360" translation="Выход из Autodesk 360" />
+	<label commandName="CloudLogoutCommandLog" devLabel="Log off " translation="Выйти из системы" />
+	<label commandName="ConfigExportTypeActiveConfig" devLabel="Active Configuration" translation="Активная конфигурация" />
+	<label commandName="ConfigExportTypeCD" devLabel="Configured Design" translation="Конфигурируемый проект" />
+	<label commandName="ContinueCopy" devLabel="Continue" translation="Продолжить" />
+	<label commandName="CopyDocumentsCommand" devLabel="Copy documents" translation="Копирование документов" />
+	<label commandName="CopySamplesDialogTitle" devLabel="Copy" translation="Копировать" />
+	<label commandName="CreateVersion" devLabel="Create Version" translation="Создать версию" />
+	<label commandName="CreateVersionCDDisableTooltip" devLabel="Create Version (unavailable) 
+To mark the current state of all configurations in this Configured Design
+as a significant iteration, use Create Version in the Data Panel." translation="Создать версию (недоступно) 
+Чтобы отметить текущее состояние всех конфигураций в этом настроенном проекте.
+в качестве важной итерации используйте «Создать версию» на панели данных." />
+	<label commandName="CreateVersionConfigDesignTooltip" devLabel="Create Version (unavailable) 
+Unavailable for Configured Designs." translation="Создать версию (недоступно) 
+Недоступно для настроенных проектов." />
+	<label commandName="CreateVersionDesc1" devLabel="Marks the current state of the design as a significant iteration." translation="Отмечает текущее состояние проекта как значительную итерацию." />
+	<label commandName="CreateVersionDesc2" devLabel="By default, the latest version of your design is the one referenced by other designs. Changes don't appear in external references until you create a new version of your design." translation="По умолчанию последней версией вашего проекта является та, на которую ссылаются другие проекты. Изменения не отображаются во внешних ссылках, пока вы не создадите новую версию своего проекта." />
+	<label commandName="CreateVersionDirtyTooltip" devLabel="Create Version (unavailable) 
+You must save your design before you can version it." translation="Создать версию (недоступно) 
+Вы должны сохранить свой дизайн, прежде чем сможете создать его версию." />
+	<label commandName="CreateVersionEIPTooltip" devLabel="Create Version (unavailable) 
+Cannot create a version when an Edit in Place session 
+is active." translation="Создать версию (недоступно) 
+Невозможно создать версию во время сеанса редактирования на месте. 
+активен." />
+	<label commandName="CreateVersionErrorMsg" devLabel="Unable to create a version for " translation="Невозможно создать версию для" />
+	<label commandName="CreateVersionLocalTooltip" devLabel="Create Version (unavailable) 
+Cannot create a version for locally-saved designs." translation="Создать версию (недоступно) 
+Невозможно создать версию для локально сохраненных проектов." />
+	<label commandName="CreateVersionMultiSelTooltip" devLabel="Create Version (unavailable) 
+Cannot create a version for multiple selections." translation="Создать версию (недоступно) 
+Невозможно создать версию для множественного выбора." />
+	<label commandName="CreateVersionOODTooltip" devLabel="Create Version (unavailable) 
+This design is out of date and can't be versioned." translation="Создать версию (недоступно) 
+Этот дизайн устарел и не может быть изменен." />
+	<label commandName="CreateVersionOfflineTooltip" devLabel="Create Version (unavailable) 
+Unavailable in Offline mode." translation="Создать версию (недоступно) 
+Недоступно в автономном режиме." />
+	<label commandName="CreateVersionPIMTooltip" devLabel="Create Version (unavailable) 
+Service unavailable at the moment: please try again later." translation="Создать версию (недоступно) 
+В данный момент услуга недоступна. Повторите попытку позже." />
+	<label commandName="CreateVersionReadOnlyTooltip" devLabel="Create Version (unavailable) 
+Unavailable for read-only designs." translation="Создать версию (недоступно) 
+Недоступно для проектов, доступных только для чтения." />
+	<label commandName="CreateVersionTooltip" devLabel="Marks the current state of the design as a significant 
+iteration.
+
+By default, the latest version of your design is the 
+one referenced by other designs. Changes don't 
+appear in external references until you create a new 
+version of your design." translation="Отмечает текущее состояние проекта как существенное. 
+итерация.
+
+По умолчанию последней версией вашего дизайна является 
+на него ссылаются другие проекты. Изменения не 
+появляться во внешних ссылках, пока вы не создадите новый 
+вариант вашего дизайна." />
+	<label commandName="CreateVersionUnavailableTooltip" devLabel="Create Version (unavailable) 
+Cannot create a version for this selection." translation="Создать версию (недоступно) 
+Невозможно создать версию для этого выбора." />
+	<label commandName="CreateVersionUploadingTooltip" devLabel="Create Version (unavailable) 
+Cannot create a version while a file is uploading." translation="Создать версию (недоступно) 
+Невозможно создать версию во время загрузки файла." />
+	<label commandName="CreateVersionsAlreadyInProgressMsg" devLabel="You cannot use Create Version because Fusion is already creating a version for this design right now." translation="Вы не можете использовать «Создать версию», поскольку Fusion уже создает версию для этого проекта прямо сейчас." />
+	<label commandName="CreateVersionsAlreadyInProgressTitle" devLabel="Cannot create version" translation="Невозможно создать версию" />
+	<label commandName="DashboardCreateMilestoneCommand" devLabel="Create" translation="Создать" />
+	<label commandName="DashboardUpdateMilestoneCommand" devLabel="Update" translation="Обновить" />
+	<label commandName="DeepCopyDialog_Cancel" devLabel="Cancel" translation="Отмена" />
+	<label commandName="DeepCopyDialog_CannotCopy" devLabel="Cannot Copy (%1%)" translation="Невозможно скопировать (%1%)" />
+	<label commandName="DeepCopyDialog_CannotCopyComponent_Tooltip" devLabel="There is %1% inaccessible document related to this assembly.
+It can be a child component or a drawing that has been deleted or
+is located in a project or folder to which you do not have sufficient
+access. You can contact the project admin to request access." translation="Существует недоступный документ %1%, связанный с этой сборкой.
+Это может быть дочерний компонент или рисунок, который был удален или
+находится в проекте или папке, на которую у вас недостаточно
+доступ. Вы можете связаться с администратором проекта, чтобы запросить доступ." />
+	<label commandName="DeepCopyDialog_CannotCopyComponents_Tooltip" devLabel="There are %1% inaccessible documents related to this assembly.
+These can be child components or drawings that have been deleted or
+are located in a project or folder to which you do not have sufficient
+access. You can contact the project admin to request access." translation="Существуют недоступные документы %1%, относящиеся к этой сборке.
+Это могут быть дочерние компоненты или чертежи, которые были удалены или
+находятся в проекте или папке, на которую у вас недостаточно
+доступ. Вы можете связаться с администратором проекта, чтобы запросить доступ." />
+	<label commandName="DeepCopyDialog_CheckboxIconTooltipDerived" devLabel="One or more child components are derived components and cannot be copied. 
+You can continue copying the parent design and reuse all child components." translation="Один или несколько дочерних компонентов являются производными компонентами и не могут быть скопированы. 
+Вы можете продолжить копирование родительского проекта и повторно использовать все дочерние компоненты." />
+	<label commandName="DeepCopyDialog_Components" devLabel="Components: " translation="Компоненты:" />
+	<label commandName="DeepCopyDialog_ComponentsNotAccessible" devLabel="Documents not accessible: " translation="Документы недоступны:" />
+	<label commandName="DeepCopyDialog_CopyChildComponents" devLabel="Copy external child components" translation="Копирование внешних дочерних компонентов" />
+	<label commandName="DeepCopyDialog_CopyChildComponentsCheckbox_Tooltip" devLabel="Select to copy all child components along with the parent design. 
+Unselect to reuse all child external components." translation="Выберите, чтобы скопировать все дочерние компоненты вместе с родительским проектом. 
+Снимите этот флажок, чтобы повторно использовать все дочерние внешние компоненты." />
+	<label commandName="DeepCopyDialog_CopyRelatedDrawings" devLabel="Copy related drawings" translation="Копирование связанных рисунков" />
+	<label commandName="DeepCopyDialog_CopyRelatedDrawingsCheckbox_Tooltip" devLabel="Select to copy all drawings related to the parent design." translation="Выберите, чтобы скопировать все чертежи, связанные с родительским проектом." />
+	<label commandName="DeepCopyDialog_CopySummary" devLabel="Copy Summary (%1%)" translation="Копировать сводку (%1%)" />
+	<label commandName="DeepCopyDialog_CopySummary_Component_Tooltip" devLabel="1 external component is not latest. It will be copied from
+the point in history which is being referenced by the parent
+assembly or update it before copying the parent assembly." translation="1 внешний компонент не последний. Он будет скопирован из
+точка в истории, на которую ссылается родитель
+сборку или обновите ее перед копированием родительской сборки." />
+	<label commandName="DeepCopyDialog_CopySummary_Components_Tooltip" devLabel="%1% external components are not latest. They will be copied from
+the point in history which is being referenced by the parent
+assembly or update them before copying the parent assembly." translation="Внешние компоненты %1% не новейшие. Они будут скопированы из
+точка в истории, на которую ссылается родитель
+сборку или обновите их перед копированием родительской сборки." />
+	<label commandName="DeepCopyDialog_CopySummary_Drawing_Tooltip" devLabel="The following drawing is out-of-date and cannot be copied. 
+Open it and update before copying.
+ %1%" translation="Следующий рисунок устарел и не может быть скопирован. 
+Откройте его и обновите перед копированием.
+  %1%" />
+	<label commandName="DeepCopyDialog_CopySummary_Drawings_Tooltip" devLabel="The following drawings are out-of-date and cannot be copied. 
+Open them and update before copying.
+ %1%" translation="Следующие рисунки устарели и не могут быть скопированы. 
+Откройте их и обновите перед копированием.
+  %1%" />
+	<label commandName="DeepCopyDialog_CurrentDesignIsConfig_Tooltip" devLabel="%1% is a configured design. Copying child components
+is currently not available for configured designs." translation="%1% — это сконфигурированная конструкция. Копирование дочерних компонентов
+в настоящее время недоступен для настроенных проектов." />
+	<label commandName="DeepCopyDialog_DesignName" devLabel="Parent design: &lt;b&gt;%1%&lt;/b&gt;" translation="Родительский дизайн: &lt;b&gt; %1% &lt;/b&gt;" />
+	<label commandName="DeepCopyDialog_Designs" devLabel="Designs: " translation="Дизайн:" />
+	<label commandName="DeepCopyDialog_Destination" devLabel="Destination" translation="Пункт назначения" />
+	<label commandName="DeepCopyDialog_Drawings" devLabel="Drawings: " translation="Чертежи:" />
+	<label commandName="DeepCopyDialog_Heading" devLabel="&lt;b&gt;Copy&lt;/b&gt;" translation="&lt;b&gt; Копировать &lt;/b&gt;" />
+	<label commandName="DeepCopyDialog_NoComponentsFoundInOtherProject_Tooltip" devLabel="No components found in other projects that can be reused." translation="В других проектах не обнаружено компонентов, которые можно было бы использовать повторно." />
+	<label commandName="DeepCopyDialog_NoRelatedChildComponentsData_Tooltip" devLabel="The parent design has no child components." translation="Родительский проект не имеет дочерних компонентов." />
+	<label commandName="DeepCopyDialog_NoRelatedDrawings_Tooltip" devLabel="No related drawings found." translation="Соответствующих рисунков не обнаружено." />
+	<label commandName="DeepCopyDialog_OK" devLabel="OK" translation="ОК" />
+	<label commandName="DeepCopyDialog_Reuse" devLabel="Reuse Summary (%1%)" translation="Сводка повторного использования (%1%)" />
+	<label commandName="DeepCopyDialog_ReuseComponentsCheckbox_Tooltip" devLabel="Select to reuse child external components that are stored in a
+project different than the parent assembly." translation="Выберите, чтобы повторно использовать дочерние внешние компоненты, хранящиеся в
+проект отличается от родительской сборки." />
+	<label commandName="DeepCopyDialog_ServiceUnavailable_Tooltip" devLabel="&lt;b&gt;Copying related data&lt;/b&gt; is currently not available. A required service is 
+currently offline. Please try again in a few minutes or continue 
+copying %1% without related data." translation="&lt;b&gt; Копирование связанных данных &lt;/b&gt; в настоящее время недоступно. Обязательная услуга – это 
+в настоящее время оффлайн. Пожалуйста, повторите попытку через несколько минут или продолжите. 
+копирование %1% без соответствующих данных." />
+	<label commandName="DeepCopyDialog_UnresolvedComponents_Tooltip" devLabel="External child components cannot be copied because the parent assembly
+contains %1% unresolved components. Open the parent assembly
+then right-click on the unresolved components to see why they're
+unresolved and to resolve them. Or continue copying the parent
+assembly without copying child components." translation="Внешние дочерние компоненты невозможно скопировать, поскольку родительская сборка
+содержит неразрешенные компоненты %1%. Откройте родительскую сборку
+затем щелкните правой кнопкой мыши неразрешенные компоненты, чтобы узнать, почему они
+нерешенные и решить их. Или продолжите копирование родительского
+сборка без копирования дочерних компонентов." />
+	<label commandName="DeepCopyDialog_componentsCountExceeded" devLabel="External child components cannot be copied because the number 
+exceeds the maximum of 200. Uncheck &quot;Copy external child 
+components&quot; to continue copying the parent assembly and reuse all 
+external child components. Or you can use &quot;Export&quot; from the File 
+menu to create an archive of the parent assembly and all external 
+child components." translation="Внешние дочерние компоненты невозможно скопировать, поскольку число 
+превышает максимальное значение 200. Снимите флажок «Копировать внешний дочерний элемент». 
+компоненты», чтобы продолжить копирование родительской сборки и повторно использовать все 
+внешние дочерние компоненты. Или вы можете использовать «Экспорт» из файла 
+меню для создания архива родительской сборки и всех внешних 
+дочерние компоненты." />
+	<label commandName="DeepCopyDialog_componentsNotInCurrentProject" devLabel="Components not in current project: " translation="Компоненты, которых нет в текущем проекте:" />
+	<label commandName="DeepCopyDialog_computeDrawingsProcessTooltip" devLabel="Computing the number of drawings that will be copied. 
+The number will be shown when the process is complete." translation="Подсчет количества рисунков, которые будут скопированы. 
+Номер будет показан после завершения процесса." />
+	<label commandName="DeepCopyDialog_computeProcessTooltip_Tooltip" devLabel="Computing the number of external child components that will be copied. 
+The number will be shown when the process is complete." translation="Вычисление количества внешних дочерних компонентов, которые будут скопированы. 
+Номер будет показан после завершения процесса." />
+	<label commandName="DeepCopyDialog_containsAnyCadComponents" devLabel="&lt;b&gt;%1%&lt;/b&gt; contains components thats are linked to an external CAD source. Copying child components
+ is currently disabled for this scenario." translation="&lt;b&gt; %1% &lt;/b&gt; содержит компоненты, связанные с внешним источником САПР. Копирование дочерних компонентов
+ в настоящее время отключен для этого сценария." />
+	<label commandName="DeepCopyDialog_containsEcadComponents" devLabel="&lt;b&gt;%1%&lt;/b&gt; contains electronics designs as child components. Copying child components
+ is currently not available for designs that have electronics components" translation="&lt;b&gt; %1% &lt;/b&gt; содержит проекты электроники в виде дочерних компонентов. Копирование дочерних компонентов
+ в настоящее время недоступно для конструкций, содержащих электронные компоненты." />
+	<label commandName="DeepCopyDialog_librayComponent" devLabel="Library components: " translation="Компоненты библиотеки:" />
+	<label commandName="DesignReadOnlyBannerAction" devLabel="Make Savable" translation="Сделать доступным для сохранения" />
+	<label commandName="DesignReadOnlyBannerReason" devLabel="Changes are not savable" translation="Изменения не сохраняются" />
+	<label commandName="DoNotShowCheckbox" devLabel="Don't show this again." translation="Не показывай это больше." />
+	<label commandName="ExpiredUserRenewAction" devLabel="Upgrade " translation="Обновление" />
+	<label commandName="ExpiredUserRenewCommand" devLabel="Upgrade to a Fusion Subscription" translation="Обновите подписку Fusion" />
+	<label commandName="ExpiredUserToolbarReadOnlyFileState" devLabel="Read-Only file:" translation="Файл только для чтения:" />
+	<label commandName="ExpiredUserToolbarUnsavebleChangesReason" devLabel="Changes are not savable" translation="Изменения не сохраняются" />
+	<label commandName="ExpiredUserUpgradeAction" devLabel="Renew " translation="Продлить" />
+	<label commandName="ExpiredUserUpgradeCommand" devLabel="Renew Fusion Subscription" translation="Продлить подписку Fusion" />
+	<label commandName="ExportActiveTooltip" devLabel="&lt;b&gt;Active Configuration&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest version of the Active &lt;br&gt;Configuration as a Standard Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="Активная конфигурация &lt;b&gt; &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последнюю версию активной конфигурации &lt;br&gt; в качестве стандартного проектного документа &lt;br&gt; и сохраняет ее на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportActiveTooltipMenu" devLabel="&lt;b&gt;Active Configuration&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest version of the Active &lt;br&gt;Configuration as a Standard Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="Активная конфигурация &lt;b&gt; &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последнюю версию активной конфигурации &lt;br&gt; в качестве стандартного проектного документа &lt;br&gt; и сохраняет ее на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportActiveTooltipMenu_ccy" devLabel="&lt;b&gt;Active Configuration&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest change of the Active &lt;br&gt;Configuration as a Standard Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="Активная конфигурация &lt;b&gt; &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последние изменения активной конфигурации &lt;br&gt; в виде стандартного проектного документа &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportActiveTooltip_HasSIMGD" devLabel="&lt;b&gt;Active Configuration&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest version of the Active Configuration as a Standard Design document and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the location, then click Export.&lt;br&gt;&lt;br&gt;Note: To include related Simulation and Generative Design data, right-click the default component in the browser, and use Save Configuration As." translation="&lt;b&gt; Активная конфигурация &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последнюю версию активной конфигурации как документ стандартного проекта и сохраняет ее на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение, затем нажмите «Экспорт». &lt;br&gt; &lt;br&gt; Примечание. Чтобы включить связанные данные моделирования и генеративного проектирования, щелкните правой кнопкой мыши компонент по умолчанию в браузере и выберите «Сохранить конфигурацию как»." />
+	<label commandName="ExportActiveTooltip_ccy" devLabel="&lt;b&gt;Active Configuration&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest change of the Active &lt;br&gt;Configuration as a Standard Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="Активная конфигурация &lt;b&gt; &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последние изменения активной конфигурации &lt;br&gt; в виде стандартного проектного документа &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportCaption" devLabel="Export" translation="Экспорт" />
+	<label commandName="ExportCmd_Archive" devLabel="Autodesk Fusion Archive Files" translation="Архивные файлы Autodesk Fusion" />
+	<label commandName="ExportDCTooltip" devLabel="&lt;b&gt;Configured Design&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest version of the Configured &lt;br&gt;Design as a separate Configured Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="&lt;b&gt; Конфигурируемый дизайн &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последнюю версию настроенного проекта &lt;br&gt; в отдельный документ настроенного дизайна &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportDCTooltipMenu" devLabel="&lt;b&gt;Configured Design&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest version of the Configured &lt;br&gt;Design as a separate Configured Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="&lt;b&gt; Конфигурируемый дизайн &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последнюю версию настроенного проекта &lt;br&gt; в отдельный документ настроенного дизайна &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportDCTooltipMenu_ccy" devLabel="&lt;b&gt;Configured Design&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest change of the Configured &lt;br&gt;Design as a separate Configured Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="&lt;b&gt; Настроенный дизайн &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последние изменения настроенного проекта &lt;br&gt; в отдельный документ настроенного дизайна &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="ExportDCTooltip_ccy" devLabel="&lt;b&gt;Configured Design&lt;/b&gt;&lt;br&gt;&lt;br&gt;Exports the latest change of the Configured &lt;br&gt;Design as a separate Configured Design document &lt;br&gt;and saves it to your device.&lt;br&gt;&lt;br&gt;Enter a name, select the file type, specify the &lt;br&gt;location, then click Export." translation="&lt;b&gt; Настроенный дизайн &lt;/b&gt; &lt;br&gt; &lt;br&gt; Экспортирует последние изменения настроенного проекта &lt;br&gt; в отдельный документ настроенного дизайна &lt;br&gt; и сохраняет его на устройстве. &lt;br&gt; &lt;br&gt; Введите имя, выберите тип файла, укажите местоположение &lt;br&gt;, затем нажмите «Экспорт»." />
+	<label commandName="FusionVersionsList" devLabel="Versions" translation="Версии" />
+	<label commandName="GoToMyAccountCommand" devLabel="Autodesk Account" translation="Учетная запись Autodesk" />
+	<label commandName="GoToMyProfileCommand" devLabel="My Profile" translation="Мой профиль" />
+	<label commandName="HistoryCommand" devLabel="Show History" translation="Показать историю" />
+	<label commandName="HubDetailsCommand" devLabel="Show Hub Details" translation="Показать детали хаба" />
+	<label commandName="HubDetailsLocalPageCommand" devLabel="Show Hub Details" translation="Показать детали хаба" />
+	<label commandName="HubDetailsRoleAdministrator" devLabel="Hub administrator" translation="Администратор хаба" />
+	<label commandName="HubDetailsRoleContributor" devLabel="Hub contributor" translation="Участник хаба" />
+	<label commandName="HubDetailsRoleMember" devLabel="Hub member" translation="Член хаба" />
+	<label commandName="IncludeDrawingsListItems_FolderPermission" devLabel="(&lt;b&gt; (Insufficient folder access)&lt;/b&gt;)" translation="(&lt;b&gt; (недостаточный доступ к папке) &lt;/b&gt;)" />
+	<label commandName="IncludeDrawingsListItems_IconTooltip_Inaccessible" devLabel="(%1% is not accessible.&lt;br&gt;
+														Contact the administrator of the project or &lt;br&gt;
+														folder to request access.)" translation="(%1% недоступен. &lt;br&gt; 
+														Свяжитесь с администратором проекта или &lt;br&gt; 
+														папку для запроса доступа.)" />
+	<label commandName="IncludeDrawingsListItems_IconTooltip_OutofDate" devLabel="(%1% is out-of-date.&lt;br&gt;
+													  Open the drawing and update in order to copy it.)" translation="(%1% устарел. &lt;br&gt; 
+													  Откройте чертеж и обновите его, чтобы скопировать его.)" />
+	<label commandName="IncludeDrawingsListItems_OutOfDate" devLabel="&lt;b&gt; (Out-of-date)&lt;/b&gt;" translation="&lt;b&gt; (устарело) &lt;/b&gt;" />
+	<label commandName="IncludeDrawingsListItems_ProjectPermission" devLabel="(&lt;b&gt;(Insufficient project access)&lt;/b&gt;)" translation="(&lt;b&gt; (недостаточный доступ к проекту) &lt;/b&gt;)" />
+	<label commandName="IncludeDrawingsTooltip_AllOOD_FeatureFlagOn" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;All related drawings are out-of-date.&lt;br/&gt;Open and update related drawings so they &lt;br/&gt;can be copied with the design.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Все связанные чертежи устарели. &lt;br/&gt; Открывайте и обновляйте связанные чертежи, чтобы их можно было скопировать &lt;br/&gt; вместе с проектом. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_Design_Default" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copies all drawings related to the selected design.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Копирует все чертежи, относящиеся к выбранному проекту. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_Design_Default_v2" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copies related drawings and renames &lt;br/&gt;them to match the new design.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Копирует связанные чертежи и переименовывает их в &lt;br/&gt; в соответствии с новым дизайном. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_LimitExceeded" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;You can only include drawings when you &lt;br/&gt;copy a design with 20 or fewer related &lt;br/&gt;drawings. &lt;br/&gt;There are %1% drawings related to this &lt;br/&gt;design. Reduce the number of drawings &lt;br/&gt;or manually copy them.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Включить чертежи можно только при копировании &lt;br/&gt; проекта с 20 или менее связанными чертежами &lt;br/&gt;.  &lt;br/&gt; Существуют чертежи %1%, относящиеся к конструкции &lt;br/&gt;. Уменьшите количество рисунков &lt;br/&gt; или скопируйте их вручную. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_MultipleDrawingsWithOOD_Base" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copy %1% drawings related to the selected design." translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Копировать чертежи %1%, относящиеся к выбранной конструкции." />
+	<label commandName="IncludeDrawingsTooltip_MultipleOOD" devLabel="&lt;br/&gt;The %1% drawings that are out-of-date &lt;br/&gt;will also be copied.&lt;/p&gt;" translation="&lt;br/&gt; Чертежи %1%, которые являются устаревшими, &lt;br/&gt;, также будут скопированы. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_MultipleOOD_FlagOff" devLabel="&lt;br/&gt;%1% drawings can't be copied because they are out-of-date. Open &lt;br/&gt;and update them so they can be copied &lt;br/&gt;with the design.&lt;/p&gt;" translation="Чертежи &lt;br/&gt; %1% невозможно скопировать, поскольку они устарели. Откройте &lt;br/&gt; и обновите их, чтобы их можно было скопировать с дизайном &lt;br/&gt;. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_NoDrawings" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;There are no drawings related &lt;br/&gt;to the selected design.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Чертежей, связанных с &lt;br/&gt; для выбранной конструкции, нет. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_NoDrawingsFound_historicCopy" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;There are no drawings that reference the &lt;br/&gt;selected design version.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Чертежей, ссылающихся на выбранную версию конструкции &lt;br/&gt;, не существует. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_NoDrawingsFound_historicCopy_ccy" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;There are no drawings that reference the &lt;br/&gt;selected design change.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Чертежей, ссылающихся на выбранное изменение конструкции &lt;br/&gt;, не существует. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_OneDrawingWithOOD_Base" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copy 1 drawing related to the selected design." translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Скопируйте 1 чертеж, относящийся к выбранной конструкции." />
+	<label commandName="IncludeDrawingsTooltip_OneOOD" devLabel="&lt;br/&gt;The 1 drawing that is out-of-date &lt;br/&gt;will also be copied.&lt;/p&gt;" translation="&lt;br/&gt; Также будет скопирован 1 устаревший чертеж &lt;br/&gt;. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_OneOOD_FlagOff" devLabel=" &lt;br/&gt;1 drawing can't be copied because it is out-of-date. Open &lt;br/&gt;and update it so it can be copied with the design.&lt;/p&gt;" translation="Чертеж &lt;br/&gt; 1 невозможно скопировать, поскольку он устарел. Откройте &lt;br/&gt; и обновите его, чтобы его можно было скопировать вместе с дизайном. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_SaveConfigAs_ConfigMember" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Drawings with only the selected configuration as reference will be copied. Drawings with multiple configurations aren't supported for Save Configuration As.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Чертежи, содержащие только выбранную конфигурацию в качестве ссылки, будут скопированы. Чертежи с несколькими конфигурациями не поддерживаются для функции «Сохранить конфигурацию как». &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_SaveConfigAs_ConfigMember_v2" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Drawings that reference this configuration will be &lt;br/&gt;included. However, if any of those drawings reference &lt;br/&gt;multiple configurations, they can't be included.&lt;/p&gt;" translation="&lt;b&gt; включает чертежи &lt;/b&gt; &lt;p&gt; Чертежи, ссылающиеся на эту конфигурацию, будут включены в состав &lt;br/&gt;. Однако если на каком-либо из этих чертежей упоминаются несколько конфигураций &lt;br/&gt;, они не могут быть включены. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_ServiceDown" devLabel="&lt;b&gt;Include Drawings (unavailable)&lt;/b&gt;&lt;p&gt;The service to copy related drawings &lt;br/&gt;is temporarily unavailable. Check the &lt;br/&gt;&lt;a href=&quot;https://health.autodesk.com/&quot;&gt;Autodesk Health Dashboard&lt;/a&gt; or try again &lt;br/&gt;later.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи (недоступно) &lt;/b&gt; &lt;p&gt; Служба копирования связанных чертежей &lt;br/&gt; временно недоступна. Проверьте &lt;br/&gt; &lt;a href=&quot;https://health.autodesk.com/&quot;&gt; Autodesk Health Dashboard &lt;/a&gt; или повторите попытку &lt;br/&gt; позже. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_historicCopy" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copies all drawings that reference the &lt;br/&gt;selected design version.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Копирует все чертежи, относящиеся к выбранной версии проекта &lt;br/&gt;. &lt;/p&gt;" />
+	<label commandName="IncludeDrawingsTooltip_historicCopy_ccy" devLabel="&lt;b&gt;Include Drawings&lt;/b&gt;&lt;p&gt;Copies all drawings that reference the &lt;br/&gt;selected design change.&lt;/p&gt;" translation="&lt;b&gt; Включить чертежи &lt;/b&gt; &lt;p&gt; Копирует все чертежи, которые ссылаются на выбранное изменение конструкции &lt;br/&gt;. &lt;/p&gt;" />
+	<label commandName="JoinTeamByHubIdCommand" devLabel="Join Team By Hub Id" translation="Присоединиться к команде по идентификатору хаба" />
+	<label commandName="JoinTeamCommand" devLabel="Join Team" translation="Присоединяйтесь к команде" />
+	<label commandName="LocalFileExportedCloudUploadFailed" devLabel="Failed to upload the exported file to the cloud. Please try again." translation="Не удалось загрузить экспортированный файл в облако. Пожалуйста, попробуйте еще раз." />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="MilestoneName" devLabel="Milestone" translation="Веха" />
+	<label commandName="MockLoginCommand" devLabel="auto login" translation="автоматический вход" />
+	<label commandName="MultipleDesignsCopied" devLabel="Multiple designs will be copied." translation="Будут скопированы несколько дизайнов." />
+	<label commandName="NeutronRenderGalleryUnavailableHeading" devLabel="Cloud storage for Rendering Gallery is under maintenance." translation="Облачное хранилище для галереи рендеринга находится на техническом обслуживании." />
+	<label commandName="NeutronRenderGalleryUnavailableMessage" devLabel="Images are saved locally while Rendering cloud storage is under maintenance. Save a copy to share or use on another device." translation="Изображения сохраняются локально, пока облачное хранилище Rendering находится на обслуживании. Сохраните копию, чтобы поделиться ею или использовать на другом устройстве." />
+	<label commandName="NewFolderOfflineToolTip" devLabel="You're in offline mode right now.
+Switch to online to create a new folder." translation="Вы сейчас находитесь в автономном режиме.
+Переключитесь в онлайн-режим, чтобы создать новую папку." />
+	<label commandName="NewPartNumber" devLabel="New Part Number" translation="Новый номер детали" />
+	<label commandName="NewPartNumbers" devLabel="New Part Numbers" translation="Новые номера деталей" />
+	<label commandName="NewProjectOfflineToolTip" devLabel="You're in offline mode right now.
+Switch to online to create a new project." translation="Вы сейчас находитесь в автономном режиме.
+Переключитесь в онлайн-режим, чтобы создать новый проект." />
+	<label commandName="OK" devLabel="OK" translation="ОК" />
+	<label commandName="OldUserToTeamFromInviteCommand" devLabel="Old User To Team From Invite" translation="Старый пользователь в команду из приглашения" />
+	<label commandName="OnBoardingCancelMessage" devLabel="Are you sure you want to cancel team onboarding?" translation="Вы уверены, что хотите отменить регистрацию команды?" />
+	<label commandName="OnBoardingCancelMessageTitle" devLabel="Team onboarding" translation="Регистрация команды" />
+	<label commandName="PartNumber" devLabel="Part Number:" translation="Номер детали:" />
+	<label commandName="PartNumber_SameAsOriginal" devLabel="Same as original" translation="То же, что и оригинал" />
+	<label commandName="PersonalHubRetirementCommand" devLabel="Personal HubRetirement" translation="Личный хабУход на пенсию" />
+	<label commandName="PersonalHubRetirementNotificationLinkStartNowButton" devLabel="Start now" translation="Начни сейчас" />
+	<label commandName="PersonalHubRetirementNotificationMsg" devLabel="We're making changes to the way we manage cloud data to make sure your projects remain secure. You need to move your projects to a Fusion team now." translation="Мы вносим изменения в способ управления облачными данными, чтобы обеспечить безопасность ваших проектов. Вам необходимо передать свои проекты команде Fusion прямо сейчас." />
+	<label commandName="PersonalHubRetirementNotificationMsgInInfoPeriod" devLabel="We're making changes to the way we manage cloud data to make sure your projects remain secure. You will need to move your projects to a Fusion team soon." translation="Мы вносим изменения в способ управления облачными данными, чтобы обеспечить безопасность ваших проектов. Вскоре вам нужно будет передать свои проекты команде Fusion." />
+	<label commandName="PersonalHubRetirementNotificationStartButton" devLabel="Start" translation="Начало" />
+	<label commandName="PersonalHubRetirementWarningNotificationTitle" devLabel="Moving to fully featured hubs" translation="Переход к полнофункциональным хабам" />
+	<label commandName="PurchaseCommand" devLabel="Purchase" translation="Покупка" />
+	<label commandName="QTDestinationsDlg_ChangeLocation" devLabel="Change Location" translation="Изменить местоположение" />
+	<label commandName="QTDestinationsDlg_CopyTo" devLabel="Copy to" translation="Копировать в" />
+	<label commandName="QTDestinationsDlg_ReceivingData" devLabel="Receiving data..." translation="Получение данных..." />
+	<label commandName="QTProjectItemFail" devLabel="Transfer failed" translation="Передача не удалась" />
+	<label commandName="QTProjectItemPaused" devLabel="Unable to transfer..." translation="Невозможно перенести..." />
+	<label commandName="QTProjectItemTransfered" devLabel="Transferred" translation="Перенесено" />
+	<label commandName="QTProjectItemTransferring" devLabel="Transferring..." translation="Перенос..." />
+	<label commandName="QTSaveFileOptions_DemoProjectWarning" devLabel="%1% is usually used for trying out project features such as data uploads, project settings, and so on.
+Although you can save your design in %1%, consider using or creating a different project." translation="%1% обычно используется для опробования функций проекта, таких как загрузка данных, настройки проекта и т. д.
+Хотя вы можете сохранить свой проект в %1%, рассмотрите возможность использования или создания другого проекта." />
+	<label commandName="QTSaveFileOptions_NoProjectInstruction" devLabel="No projects available. Create one to save your design." translation="Нет доступных проектов. Создайте его, чтобы сохранить свой дизайн." />
+	<label commandName="QTSaveFileOptions_Save" devLabel="Saving %1% will also save the following related files" translation="При сохранении %1% также будут сохранены следующие связанные файлы." />
+	<label commandName="QTSaveFileOptions_Save_1" devLabel="Save" translation="Сохранить" />
+	<label commandName="QTSaveFileOptions_SendToInventorMessage" devLabel="This file type requires cloud translation, which may take a few minutes." translation="Для этого типа файла требуется облачный перевод, который может занять несколько минут." />
+	<label commandName="QTTeamIntroductionWizardTitle" devLabel="Welcome to Fusion Team" translation="Добро пожаловать в команду Fusion" />
+	<label commandName="QTTransferProjectsWizardTitle" devLabel="Projects transfer" translation="Передача проектов" />
+	<label commandName="QontextLogoutCommand" devLabel="Sign Out" translation="Выйти" />
+	<label commandName="QontextLogoutCommandLog" devLabel="Log off " translation="Выйти из системы" />
+	<label commandName="QuitSignOut-UploadingCloudFile" devLabel="Upload in progress" translation="Идет загрузка" />
+	<label commandName="ReadOnlyPermissionBannerAction" devLabel="Go to Fusion Team" translation="Перейти в команду Fusion" />
+	<label commandName="ReadOnlyPermissionBannerReason" devLabel="Insufficient permission" translation="Недостаточное разрешение" />
+	<label commandName="RelatedDrawings_body" devLabel="The following drawings are related to %1% :" translation="Следующие рисунки относятся к %1%:" />
+	<label commandName="RelatedDrawings_body2" devLabel="&lt;b&gt;%1% of %2%&lt;/b&gt; related drawings can be copied" translation="&lt;b&gt; %1% из %2% Чертежи, связанные с &lt;/b&gt;, можно скопировать." />
+	<label commandName="RelatedDrawings_body3" devLabel="You can only include drawings if the design has 20 or fewer related drawings." translation="Вы можете включать рисунки только в том случае, если в проекте имеется 20 или менее связанных рисунков." />
+	<label commandName="RelatedDrawings_button_Cancel" devLabel="Cancel" translation="Отмена" />
+	<label commandName="RelatedDrawings_button_Include" devLabel="Include Drawings" translation="Включить рисунки" />
+	<label commandName="RelatedDrawings_button_Skip" devLabel="Skip Drawings" translation="Пропустить рисунки" />
+	<label commandName="RelatedDrawings_title" devLabel="Related Drawings" translation="Сопутствующие чертежи" />
+	<label commandName="RenderingGallery" devLabel="Rendering Gallery" translation="Галерея рендеринга" />
+	<label commandName="Retry" devLabel="Retry" translation="Повторить" />
+	<label commandName="SamplesReadOnlyBannerAction" devLabel="Save As" translation="Сохранить как" />
+	<label commandName="SamplesReadOnlyBannerReason" devLabel="Samples are not savable" translation="Образцы не сохраняются" />
+	<label commandName="Samples_ContainsXref" devLabel="The design you are copying contains 1 externally referenced design as component. That design will also be copied to the location you choose." translation="Копируемый вами проект содержит 1 проект, на который есть внешняя ссылка, в качестве компонента. Этот дизайн также будет скопирован в выбранное вами место." />
+	<label commandName="Samples_ContainsXrefs" devLabel="The design you are copying contains %1% externally referenced designs as components. Those designs will also be copied to the location you choose." translation="Копируемый проект содержит в качестве компонентов проекты %1%, на которые имеются внешние ссылки. Эти дизайны также будут скопированы в выбранное вами место." />
+	<label commandName="Samples_CopyBlocked_ServiceDown" devLabel="Copy of sample assembly is temporarily unavailable. Try again later." translation="Копия образца сборки временно недоступна. Повторите попытку позже." />
+	<label commandName="Samples_CopyBlocked_Title" devLabel="Cannot copy" translation="Невозможно скопировать" />
+	<label commandName="Samples_CopyDisabled_Title" devLabel="Cannot copy sample assembly" translation="Невозможно скопировать образец сборки" />
+	<label commandName="Samples_CopyDisabled_Unsupported" devLabel="Copy cannot be conducted on some sample designs. Copy is currently not available for &lt;b&gt;%1%&lt;/b&gt; ." translation="Копирование некоторых образцов дизайна невозможно. Копирование в настоящее время недоступно для &lt;b&gt; %1% &lt;/b&gt;." />
+	<label commandName="SaveAsAndReplaceNewTitle" devLabel="Save As and Replace" translation="Сохранить как и заменить" />
+	<label commandName="SaveAsMultiSelectNameHint" devLabel="New designs will inherit original names" translation="Новые проекты унаследуют оригинальные названия." />
+	<label commandName="SaveAsPNNewPlaceholder" devLabel="System-generated" translation="Генерируется системой" />
+	<label commandName="SaveAsTitleStr" devLabel="Save As" translation="Сохранить как" />
+	<label commandName="SaveFileDialogErrMsg" devLabel="The maximum file name length is 100 characters." translation="Максимальная длина имени файла — 100 символов." />
+	<label commandName="SaveImageAsEXR" devLabel="EXR files" translation="EXR-файлы" />
+	<label commandName="SaveImageAsJPG" devLabel="JPG files" translation="JPG-файлы" />
+	<label commandName="SaveImageAsJPG2" devLabel="JPG files" translation="JPG-файлы" />
+	<label commandName="SaveImageAsPNG" devLabel="PNG files" translation="PNG файлы" />
+	<label commandName="SaveImageAsPNG2" devLabel="PNG files" translation="PNG файлы" />
+	<label commandName="SaveImageAsTIFF" devLabel="TIFF files" translation="TIFF-файлы" />
+	<label commandName="SaveImageAsTIFF2" devLabel="TIFF files" translation="TIFF-файлы" />
+	<label commandName="SaveLocalAlreadyExists" devLabel="%1% already exists." translation="%1% уже существует." />
+	<label commandName="SaveLocalTitle" devLabel="Confirm Save As" translation="Подтвердите сохранение как" />
+	<label commandName="SaveLocalWantToReplace" devLabel="Do you want to replace it?" translation="Вы хотите заменить его?" />
+	<label commandName="SaveVideoAsHTML" devLabel="HTML files" translation="HTML-файлы" />
+	<label commandName="SaveVideoAsMP4" devLabel="MP4 files" translation="Файлы MP4" />
+	<label commandName="SaveVideoAsZIP" devLabel="ZIP files" translation="ZIP-файлы" />
+	<label commandName="ShareFeedbackCommand" devLabel="Share Feedback" translation="Поделиться отзывом" />
+	<label commandName="SharedPartNumber" devLabel="Shared Part Number" translation="Общий номер детали" />
+	<label commandName="SharedPartNumbers" devLabel="Shared Part Numbers" translation="Общие номера деталей" />
+	<label commandName="SignOut-UploadingCloudFile" devLabel="You have data uploads in progress which will be stopped if you sign out.
+
+Uploads will automatically resume next time you sign in to %1%.
+
+Are you sure you want to sign out?" translation="Выполняется загрузка данных, которая будет остановлена, если вы выйдете из системы.
+
+Загрузка автоматически возобновится при следующем входе в %1%.
+
+Вы уверены, что хотите выйти?" />
+	<label commandName="SubscribeNowCommand" devLabel="Subscribe Now" translation="Подпишитесь сейчас" />
+	<label commandName="SwitchInfoPageInfoStr" devLabel="You can switch between Hubs anytime by selecting appropriate Hub in Hubs menu." translation="Вы можете переключаться между хабами в любое время, выбрав соответствующий хаб в меню хабов." />
+	<label commandName="SwitchInfoPageIntroStr" devLabel="&lt;b&gt;Everything is settled.&lt;/b&gt;" translation="&lt;b&gt; Все решено. &lt;/b&gt;" />
+	<label commandName="THContribDisabledContactAdmin" devLabel="Contribution mode on %1 Hub is not allowed therefore it&lt;br/&gt;cannot be selected as target Team Hub for project transfer.&lt;br/&gt;To allow contribution mode please contact %1 Hub administrator." translation="Режим участия на %1 Hub не разрешен, поэтому его &lt;br/&gt; нельзя выбрать в качестве целевого Team Hub для передачи проекта. &lt;br/&gt; Чтобы разрешить режим участия, обратитесь к администратору %1 Hub." />
+	<label commandName="THContribDisabledGoToWeb" devLabel="Go to Web to enable the contribution mode on %1 Hub&lt;br/&gt;otherwise it cannot be selected as target Team Hub for project transfer." translation="Перейдите в Интернет, чтобы включить режим участия на %1 Hub &lt;br/&gt;, в противном случае его нельзя будет выбрать в качестве целевого Team Hub для передачи проекта." />
+	<label commandName="THOIntroduction1PageMessage" devLabel="Fusion Team puts power in your collaboration. Centralise team –- permissions, files, versions, markups and comments all in one place. " translation="Fusion Team усиливает ваше сотрудничество. Централизуйте команду: разрешения, файлы, версии, пометки и комментарии — все в одном месте." />
+	<label commandName="THOIntroduction1PageTitle" devLabel="Why Fusion Team?" translation="Почему Fusion Team?" />
+	<label commandName="THOIntroduction2PageMessage" devLabel="Control who can view and edit team data and safeguard data from download." translation="Контролируйте, кто может просматривать и редактировать данные команды, и защищайте данные от загрузки." />
+	<label commandName="THOIntroduction2PageTitle" devLabel="Role-Based Security" translation="Ролевая безопасность" />
+	<label commandName="THOIntroduction3PageMessage" devLabel="Reference almost any CAD file without translation." translation="Ссылка практически на любой файл САПР без перевода." />
+	<label commandName="THOIntroduction3PageTitle" devLabel="AnyCAD Anywhere" translation="AnyCAD в любом месте" />
+	<label commandName="THOIntroduction4PageMessage" devLabel="Use and re-use designs between projects in Fusion Team." translation="Используйте и повторно используйте проекты между проектами в Fusion Team." />
+	<label commandName="THOIntroduction4PageTitle" devLabel="Cross-Project References" translation="Межпроектные ссылки" />
+	<label commandName="THOIntroduction5PageMessage" devLabel="You only need one Fusion Team, so check with your organisation &lt;br&gt;before creating your team." translation="Вам нужна только одна команда Fusion, поэтому перед созданием команды проконсультируйтесь с вашей организацией &lt;br&gt;." />
+	<label commandName="THOIntroduction5PageTitle" devLabel="Work as a Team" translation="Работайте в команде" />
+	<label commandName="THOIntroductionSetupTeam" devLabel="Setup Fusion Team" translation="Настройка команды Fusion" />
+	<label commandName="THUserContributorContactAdmin" devLabel="Contributor role on %1 Hub doesn't allow you to select it&lt;br/&gt;as target for project transfer.&lt;br/&gt;To change your role please contact %1 Hub administrator." translation="Роль участника в хабе %1 не позволяет вам выбрать его &lt;br/&gt; в качестве целевого объекта для передачи проекта. &lt;br/&gt; Чтобы изменить свою роль, обратитесь к администратору %1 Hub." />
+	<label commandName="THexpiredContactAdmin" devLabel="%1 Hub has been expired therefore it&lt;br/&gt;cannot be selected as target Team Hub for project transfer.&lt;br/&gt;To renew the period please contact %1 Hub administrator." translation="Срок действия %1 Hub истек, поэтому его &lt;br/&gt; нельзя выбрать в качестве целевого Team Hub для переноса проекта. &lt;br/&gt; Чтобы продлить период, обратитесь к администратору %1 Hub." />
+	<label commandName="THexpiredGoToWeb" devLabel="Go to Web to renew %1 Hub period otherwise it cannot be selected as&lt;br/&gt;target Team Hub for project transfer." translation="Перейдите в Интернет, чтобы продлить период %1 Hub, в противном случае его нельзя будет выбрать в качестве целевого Team Hub &lt;br/&gt; для переноса проекта." />
+	<label commandName="TeamIntroductionCommand" devLabel="Team Introduction" translation="Представление команды" />
+	<label commandName="TeamPicker_ErrorMessage" devLabel="We can't seem to connect to the server. Please try again." translation="Кажется, мы не можем подключиться к серверу. Пожалуйста, попробуйте еще раз." />
+	<label commandName="TeamPicker_ErrorTitle" devLabel="Unable to load data" translation="Невозможно загрузить данные" />
+	<label commandName="TeamPicker_ForumHelp" devLabel="If the problem persists, &lt;a href = &quot;%1%&quot;&gt;contact customer support&lt;/a&gt;." translation="Если проблема не устранена, &lt;a href = &quot;%1%&quot;&gt; обратитесь в службу поддержки клиентов &lt;/a&gt;." />
+	<label commandName="TeamPicker_LoadingTitle" devLabel="Connecting to server..." translation="Подключение к серверу..." />
+	<label commandName="TeamPicker_LoadingTitle_JoinInvite" devLabel="Please wait while we connect you to this hub. This may take a few moments..." translation="Пожалуйста, подождите, пока мы подключим вас к этому хабу. Это может занять несколько минут..." />
+	<label commandName="TransferToTeamHubCommand" devLabel="Transfer files from personal to team hub" translation="Перенос файлов из личного в командный хаб" />
+	<label commandName="UpgradesToProjectTypesJobCompletedHeading" devLabel="All projects upgraded." translation="Все проекты обновлены." />
+	<label commandName="UpgradesToProjectTypesJobCompletedMessage" devLabel="Your projects in this hub now support new roles, groups, and folder permissions." translation="Ваши проекты в этом хабе теперь поддерживают новые роли, группы и разрешения для папок." />
+	<label commandName="UpgradesToProjectTypesJobCreatedHeading" devLabel="Upgrades to project types" translation="Обновления типов проектов" />
+	<label commandName="UpgradesToProjectTypesJobCreatedMeassage" devLabel="All Open, Closed, and Secret projects in this hub will automatically be upgraded to Folder-Level projects soon. All data and permissions will be retained." translation="Все открытые, закрытые и секретные проекты в этом центре вскоре будут автоматически обновлены до проектов уровня папки. Все данные и разрешения будут сохранены." />
+	<label commandName="UpgradesToProjectTypesLearnMore" devLabel="Learn more" translation="Узнать больше" />
+	<label commandName="UploadFileFilterAllFiles" devLabel="All Files" translation="Все файлы" />
+	<label commandName="chooseHubNewHubCreationFailed1" devLabel="Oops! Your new Team Hub was not created." translation="Упс! Ваш новый Team Hub не был создан." />
+	<label commandName="chooseHubNewHubCreationFailed3" devLabel="Please try it again or select different Team Hub or &lt;LINK&gt;check the help page&lt;/LINK&gt;." translation="Попробуйте еще раз или выберите другой Team Hub или &lt;LINK&gt;, проверьте страницу справки &lt;/LINK&gt;." />
+	<label commandName="chooseHubNewHubCreationFailed4" devLabel="Please try it again or &lt;LINK&gt;check the help page&lt;/LINK&gt;." translation="Пожалуйста, попробуйте еще раз или &lt;LINK&gt; проверьте страницу справки &lt;/LINK&gt;." />
+	<label commandName="chooseHubNewHubCreationFailed5" devLabel="We are currently unable to create new Team Hub" translation="В настоящее время мы не можем создать новый Team Hub." />
+	<label commandName="chooseHubNewHubOffline1" devLabel="It looks like you lost internet connection." translation="Похоже, вы потеряли подключение к Интернету." />
+	<label commandName="chooseHubNewHubOffline2" devLabel="Before we continue we have to create new Team Hub. " translation="Прежде чем продолжить, нам нужно создать новый Team Hub." />
+	<label commandName="chooseHubNewHubOffline3" devLabel="In order to do that we have to be in online mode." translation="Для этого нам нужно находиться в онлайн-режиме." />
+	<label commandName="chooseHubNewHubOffline4" devLabel="We are unable to create new Team Hub in offline mode." translation="Мы не можем создать новый Team Hub в автономном режиме." />
+	<label commandName="chooseHubPageCreate" devLabel="Create" translation="Создать" />
+	<label commandName="chooseHubPageSelect" devLabel="Select" translation="Выбрать" />
+	<label commandName="chooseHubToMoveHubCreatedStr" devLabel="Great! Your new Team Hub has been successfully created." translation="Большой! Ваш новый Team Hub успешно создан." />
+	<label commandName="chooseHubToMoveToLearnMore" devLabel="Learn more about Team Hubs." translation="Узнайте больше о Центрах групп." />
+	<label commandName="dlgSaveFileOptions_BrowseLocalSave" devLabel="..." translation="..." />
+	<label commandName="dlgSaveFileOptions_CheckLocalSave" devLabel="Save to my computer" translation="Сохранить на свой компьютер" />
+	<label commandName="dlgSaveFileOptions_CheckLocalSaveExport" devLabel="Export to my computer" translation="Экспортировать на мой компьютер" />
+	<label commandName="dlgSaveFileOptions_Copy" devLabel="Copy" translation="Копировать" />
+	<label commandName="dlgSaveFileOptions_DontSave" devLabel="Don't Save" translation="Не сохранять" />
+	<label commandName="dlgSaveFileOptions_ExportAsConfiguredDesigns" devLabel="Export configured components as Configured Designs" translation="Экспорт настроенных компонентов как настроенных проектов." />
+	<label commandName="dlgSaveFileOptions_ExportAsConfiguredDesignsDisabled_tooltip" devLabel="&lt;b&gt;Export As Standard Designs (unavailable)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Cannot export configured components as Standard Designs because this design is a configurable assembly." translation="&lt;b&gt; Экспорт как стандартные конструкции (недоступно) &lt;/b&gt; &lt;br&gt; &lt;br&gt; Невозможно экспортировать настроенные компоненты как стандартные конструкции, поскольку данная конструкция представляет собой конфигурируемую сборку." />
+	<label commandName="dlgSaveFileOptions_ExportAsConfiguredDesigns_tooltip" devLabel="Exports Configured Designs for all configured components in the assembly.&lt;br&gt;&lt;br&gt;Uncheck to export each configured component as a Standard Design." translation="Экспортирует настроенные проекты для всех настроенных компонентов в сборке. &lt;br&gt; &lt;br&gt; Снимите флажок, чтобы экспортировать каждый настроенный компонент как стандартную конструкцию." />
+	<label commandName="dlgSaveFileOptions_IncludeConfigRules" devLabel="Include Configuration Rules" translation="Включить правила конфигурации" />
+	<label commandName="dlgSaveFileOptions_IncludeConfigRules_tooltip" devLabel="Check to include Configuration Rules in the resulting Configured Design." translation="Установите этот флажок, чтобы включить правила конфигурации в полученный настроенный проект." />
+	<label commandName="dlgSaveFileOptions_IncludeDrawings" devLabel="Include Drawings" translation="Включить рисунки" />
+	<label commandName="dlgSaveFileOptions_IncludeDrawings_tooltip" devLabel="Select to also save or copy all drawings related to the parent design." translation="Выберите, чтобы также сохранить или скопировать все чертежи, относящиеся к родительскому проекту." />
+	<label commandName="dlgSaveFileOptions_IncludeMultipleDrawings" devLabel="Include %1% Drawings" translation="Включить чертежи %1%" />
+	<label commandName="dlgSaveFileOptions_Milestone" devLabel="Milestone" translation="Веха" />
+	<label commandName="dlgSaveFileOptions_Milestone_ccy" devLabel="Version" translation="Версия" />
+	<label commandName="dlgSaveFileOptions_Name" devLabel="Name" translation="Имя" />
+	<label commandName="dlgSaveFileOptions_Projects" devLabel="Project" translation="Проект" />
+	<label commandName="dlgSaveFileOptions_ProjectsUpper" devLabel="PROJECT" translation="ПРОЕКТ" />
+	<label commandName="dlgSaveFileOptions_ReplaceAllInstances" devLabel="Replace All Instances" translation="Заменить все экземпляры" />
+	<label commandName="dlgSaveFileOptions_S2I_Assembly" devLabel="Place In Assembly" translation="Место в сборке" />
+	<label commandName="dlgSaveFileOptions_S2I_ExportPart" devLabel="Export as Inventor Part file (.ipt)" translation="Экспортировать как файл детали Inventor (.ipt)" />
+	<label commandName="dlgSaveFileOptions_S2I_Name" devLabel="New Component Name" translation="Новое имя компонента" />
+	<label commandName="dlgSaveFileOptions_S2I_Replace" devLabel="Replace (starting shape)" translation="Заменить (начальная форма)" />
+	<label commandName="dlgSaveFileOptions_S2I_SaveIn" devLabel="New File Location" translation="Новое местоположение файла" />
+	<label commandName="dlgSaveFileOptions_Save" devLabel="Export" translation="Экспорт" />
+	<label commandName="dlgSaveFileOptions_SaveAsReplaceAll_tooltip" devLabel="Replaces all identical instances of the selected component in the assembly." translation="Заменяет все идентичные экземпляры выбранного компонента в сборке." />
+	<label commandName="dlgSaveFileOptions_SaveIn" devLabel="Location" translation="Расположение" />
+	<label commandName="dlgSaveFileOptions_SaveInOptional" devLabel="Save to a project in the cloud" translation="Сохранить в проект в облаке" />
+	<label commandName="dlgSaveFileOptions_SaveInOptionalExport" devLabel="Export to a project in the cloud" translation="Экспорт в проект в облаке" />
+	<label commandName="dlgSaveFileOptions_Title" devLabel="Select Location" translation="Выберите местоположение" />
+	<label commandName="dlgSaveFileOptions_Type" devLabel="Type:" translation="Тип:" />
+	<label commandName="dlgSaveFileOptions_duplicateName_warning" devLabel="This name already exists in this location. Try a different name." translation="Это имя уже существует в этом месте. Попробуйте другое имя." />
+	<label commandName="dlgSaveFileOptions_fixedFolder" devLabel="You can only save this design in this folder." translation="Вы можете сохранить этот дизайн только в этой папке." />
+	<label commandName="dlgSaveFileOptions_hidden_file_warning" devLabel="A file name that starts with &quot;.&quot; will be hidden on your filesystem" translation="Имя файла, начинающееся с &quot;.&quot; будет скрыт в вашей файловой системе" />
+	<label commandName="dlgSaveFileOptions_save_warning" devLabel="You do not have permission to save to this location." translation="У вас нет разрешения на сохранение в этом месте." />
+	<label commandName="dlgSaveFileOptions_warning" devLabel="A file name may not contain any of the following characters" translation="Имя файла не может содержать ни один из следующих символов" />
+	<label commandName="exportRestriction2" devLabel="Need to export to IGES, SAT, DWG or DXF?" translation="Необходимо экспортировать в IGES, SAT, DWG или DXF?" />
+	<label commandName="hubItemContributionDisabled" devLabel="Contribution Disabled" translation="Вклад отключен" />
+	<label commandName="hubItemContributor" devLabel="Contributor" translation="Автор" />
+	<label commandName="hubItemCreationFailed" devLabel="Creation failed" translation="Не удалось создать" />
+	<label commandName="hubItemDone" devLabel="Created" translation="Создано" />
+	<label commandName="hubItemExpired" devLabel="Expired" translation="Срок действия истек" />
+	<label commandName="hubItemFailed" devLabel="Failed" translation="Ошибка" />
+	<label commandName="hubItemPause" devLabel="Unable to create..." translation="Невозможно создать..." />
+	<label commandName="hubItemProgress" devLabel="Creating..." translation="Создание..." />
+	<label commandName="hubItemSwitched" devLabel="Switched" translation="Переключено" />
+	<label commandName="hubItemSwitching" devLabel="Switching..." translation="Переключение..." />
+	<label commandName="lclA360RenderTipsAndTricksTitle" devLabel="Rendering Information" translation="Отображение информации" />
+	<label commandName="lclzA360RenderCommand1" devLabel="Creates a high-quality rendered image of your scene using cloud or local background rendering technology." translation="Создает высококачественное визуализированное изображение вашей сцены с использованием облачной или локальной технологии фонового рендеринга." />
+	<label commandName="lclzA360RenderCommand2" devLabel="Choose the desired image size, settings, cloud or local render, and click Render to start the rendering process. Finished renderings will appear in your Rendering Gallery." translation="Выберите желаемый размер изображения, настройки, облачный или локальный рендеринг и нажмите «Рендеринг», чтобы начать процесс рендеринга. Готовые рендеры появятся в вашей галерее рендеринга." />
+	<label commandName="lclzA360RenderTipsAndTricksDesc" devLabel="Larger, or higher-quality images will require Cloud Credits." translation="Для изображений большего размера или более высокого качества потребуются облачные кредиты." />
+	<label commandName="lclzA360RenderTipsAndTricksTips" devLabel="Select from one of the presets or configure custom settings. Click Render to start the rendering process. A thumbnail is displayed in the Rendering Gallery." translation="Выберите одну из предустановок или настройте собственные параметры. Нажмите «Рендеринг», чтобы начать процесс рендеринга. Миниатюра отображается в галерее рендеринга." />
+	<label commandName="lclzCloudReRenderRegionUnavailable" devLabel="Cloud rendering is no longer available. Use Local Renderer in Render Settings." translation="Облачный рендеринг больше недоступен. Используйте локальный рендерер в настройках рендеринга." />
+	<label commandName="lclzCloudRendererRegionUnavailable" devLabel="Cloud rendering is no longer available. Use Local Renderer to continue rendering." translation="Облачный рендеринг больше недоступен. Используйте Local Renderer для продолжения рендеринга." />
+	<label commandName="lclzCloudRendering1" devLabel="Render Settings" translation="Настройки рендеринга" />
+	<label commandName="lclzCloudRenderingRestrictedMessage" devLabel="Upgrade to a Fusion subscription." translation="Обновите подписку Fusion." />
+	<label commandName="lclzDesignIsUploadingDescription" devLabel=" is being uploaded.&lt;br&gt;&lt;br&gt; &lt;b&gt; Render &lt;/b&gt; will be available once the upload has complete." translation="загружается. &lt;br&gt; &lt;br&gt; &lt;b&gt; Рендеринг &lt;/b&gt; будет доступен после завершения загрузки." />
+	<label commandName="lclzDesignIsUploadingTitle" devLabel="Cannot render while uploading" translation="Невозможно выполнить рендеринг во время загрузки" />
+	<label commandName="lclzFailedToCloudRender" devLabel="The cloud rendering service is unavailable at the moment. This could be due to an unstable network connection, or a temporary server issue. Please try again later." translation="Сервис облачного рендеринга в данный момент недоступен. Это может быть связано с нестабильным сетевым соединением или временной проблемой сервера. Пожалуйста, повторите попытку позже." />
+	<label commandName="lclzGalleryTooltipJobWontUpload" devLabel="Images are saved locally while Rendering cloud storage is under maintenance. Save a copy to share or use on another device." translation="Изображения сохраняются локально, пока облачное хранилище Rendering находится на обслуживании. Сохраните копию, чтобы поделиться ею или использовать на другом устройстве." />
+	<label commandName="lclzLegacy" devLabel="The current design contains imported materials, which are not supported for local rendering at this time. Please replace them or use cloud rendering instead.
+
+%1%" translation="Текущий дизайн содержит импортированные материалы, которые в настоящее время не поддерживаются для локальной визуализации. Пожалуйста, замените их или используйте вместо них облачный рендеринг.
+
+ %1%" />
+	<label commandName="lclzLoadMoreInChooseVersionDialog" devLabel="Load more" translation="Загрузить больше" />
+	<label commandName="lclzNoComponentChosenInChooseVersionDialog" devLabel="No component chosen" translation="Компонент не выбран" />
+	<label commandName="lclzNoMilestoneVersionsInChooseVersionDialog" devLabel="No milestones available" translation="Нет доступных этапов" />
+	<label commandName="lclzNoMilestoneVersionsInChooseVersionDialog_ccy" devLabel="No versions available" translation="Нет доступных версий" />
+	<label commandName="lclzOffLine" devLabel="Cloud rendering is not available when working offline.
+Please check your network connection and try again." translation="Облачный рендеринг недоступен при работе в автономном режиме.
+Пожалуйста, проверьте сетевое соединение и повторите попытку." />
+	<label commandName="lclzPLM360CreateVersionCommandText" devLabel="Create Version" translation="Создать версию" />
+	<label commandName="lclzProgressToCouldRender" devLabel="To check the progress of your rendering, open the Cloud Rendering Gallery." translation="Чтобы проверить ход рендеринга, откройте галерею облачного рендеринга." />
+	<label commandName="lclzRaasLearnMoreMessage" devLabel="Learn more" translation="Узнать больше" />
+	<label commandName="lclzRaasRetiredMessageV2" devLabel="Cloud rendering is no longer available. Use local rendering instead." translation="Облачный рендеринг больше недоступен. Вместо этого используйте локальный рендеринг." />
+	<label commandName="lclzRaasWillRetireMessageV2" devLabel="Cloud rendering will no longer be available in January 2027. Local rendering will remain available." translation="Облачный рендеринг перестанет быть доступен в январе 2027 года. Локальный рендеринг останется доступным." />
+	<label commandName="lclzSaveNewDesign" devLabel="You need to save your design before using the Render tool." translation="Вам необходимо сохранить свой дизайн перед использованием инструмента рендеринга." />
+	<label commandName="lclzVersionOfChooseVersionInput" devLabel="Version" translation="Версия" />
+	<label commandName="lclzlLoad" devLabel="Load" translation="Нагрузка" />
+	<label commandName="lclzlLoading" devLabel="Load......" translation="Загрузить......" />
+	<label commandName="projectSelectorHeader" devLabel="Name" translation="Имя" />
+	<label commandName="saveAsTemplateRestriction" devLabel="Need to save as a  drawing template(*.f2t)?" translation="Нужно сохранить как шаблон чертежа (*.f2t)?" />
+	<label commandName="saveAsXrefTooltip" devLabel="Save As is not available for sample designs with external references.  Use “Copy” in the Data Panel." translation="Функция «Сохранить как» недоступна для образцов проектов с внешними ссылками.  Используйте «Копировать» на панели данных." />
+	<label commandName="selectTeamHub" devLabel="Select one of Team Hubs you want to transfer to project to." translation="Выберите один из Team Hubs, в который вы хотите перенести проект." />
+	<label commandName="transferLinkedProjectsPageTransfer" devLabel="Transfer" translation="Трансфер" />
+	<label commandName="transferProjectsPage" devLabel="Transfer" translation="Трансфер" />
+	<label commandName="transferProjectsPageAllProjError" devLabel="We are currently unable to transfer projects to &lt;b&gt;%1&lt;/b&gt; Hub" translation="В настоящее время мы не можем перенести проекты в &lt;b&gt; %1 &lt;/b&gt; Hub." />
+	<label commandName="transferProjectsPageAllProjErrorRM" devLabel="&lt;b&gt;Oops! None of the projects were transferred to %1 Hub.&lt;/b&gt;&lt;br&gt;" translation="&lt;b&gt; Упс! Ни один из проектов не был перенесен в %1 Hub. &lt;/b&gt; &lt;br&gt;" />
+	<label commandName="transferProjectsPageDone" devLabel="&lt;b&gt;Perfect! All projects have been successfully transferred to %1 Hub.&lt;/b&gt;&lt;br&gt;Just one step to go:)" translation="&lt;b&gt; Идеально! Все проекты были успешно перенесены в %1 Hub. &lt;/b&gt; &lt;br&gt; Остался всего один шаг :)" />
+	<label commandName="transferProjectsPageInfo" devLabel="Here is the place where you can transfer your projects to the &lt;b&gt;%1&lt;/b&gt; Hub.&lt;br&gt;Please note that currently we don't support transferring projects back to Personal Hub.&lt;br&gt;Btw. all unsaved documents from the projects will be automatically saved before transfer.&lt;br&gt;&lt;b&gt;Note:&lt;/b&gt; There are several prerequisites for successful project transfer. %2" translation="Здесь вы можете перенести свои проекты в концентратор &lt;b&gt; %1 &lt;/b&gt;. &lt;br&gt; Обратите внимание, что в настоящее время мы не поддерживаем перенос проектов обратно в Personal Hub. &lt;br&gt; Кстати. все несохраненные документы из проектов будут автоматически сохранены перед переносом. &lt;br&gt; &lt;b&gt; Примечание: &lt;/b&gt; Для успешной передачи проекта существует несколько предпосылок. %2" />
+	<label commandName="transferProjectsPageInfo1" devLabel="Select the projects you would like to transfer to &lt;b&gt;%1&lt;/b&gt; Hub. Please note that currently we don't support transferring projects back to Personal Hub.&lt;br&gt;Btw. all unsaved documents from the projects will be automatically saved before transfer.&lt;br&gt;&lt;b&gt;Note:&lt;/b&gt; There are several prerequisites for successful project transfer. %2" translation="Выберите проекты, которые вы хотите перенести в &lt;b&gt; %1 &lt;/b&gt; Hub. Обратите внимание, что в настоящее время мы не поддерживаем перенос проектов обратно в Personal Hub. &lt;br&gt; Кстати. все несохраненные документы из проектов будут автоматически сохранены перед переносом. &lt;br&gt; &lt;b&gt; Примечание: &lt;/b&gt; Для успешной передачи проекта существует несколько предпосылок. %2" />
+	<label commandName="transferProjectsPageLearnMore" devLabel="Learn more." translation="Узнайте больше." />
+	<label commandName="transferProjectsPageOfflineError" devLabel="We are unable to transfer projects to &lt;b&gt;%1&lt;/b&gt; Hub in offline mode." translation="Мы не можем перенести проекты в &lt;b&gt; %1 &lt;/b&gt; Hub в автономном режиме." />
+	<label commandName="transferProjectsPageOfflineErrorRM" devLabel="&lt;b&gt;It looks like you lost internet connection.&lt;/b&gt;." translation="&lt;b&gt; Похоже, вы потеряли подключение к Интернету. &lt;/b&gt; ." />
+	<label commandName="transferProjectsPageProjError1" devLabel="We are currently unable to transfer &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt; Hub" translation="В настоящее время мы не можем перенести &lt;b&gt; %1 &lt;/b&gt; на &lt;b&gt; %2 &lt;/b&gt; Hub." />
+	<label commandName="transferProjectsPageProjError2" devLabel="We are currently unable to transfer &lt;b&gt;%1&lt;/b&gt; and %2 more to &lt;b&gt;%3&lt;/b&gt; Hub" translation="В настоящее время мы не можем перенести &lt;b&gt; %1 &lt;/b&gt; и еще %2 в концентратор &lt;b&gt; %3 &lt;/b&gt;." />
+	<label commandName="transferProjectsPageProjErrorRM1" devLabel="&lt;b&gt;Oops! %1 project was not transferred to %2 Hub.&lt;/b&gt;" translation="&lt;b&gt; Упс! Проект %1 не был перенесен в хаб %2. &lt;/b&gt;" />
+	<label commandName="transferProjectsPageProjErrorRM2" devLabel="&lt;b&gt;Oops! %1 project and %2 more were not transferred to %3 Hub.&lt;/b&gt;" translation="&lt;b&gt; Упс! %1 проекта и еще %2 не были перенесены в %3 Hub. &lt;/b&gt;" />
+	<label commandName="transferProjectsPageSelectorDescription" devLabel="Transfer all my projects to &lt;b&gt;%1&lt;/b&gt; Hub." translation="Перенесите все мои проекты в &lt;b&gt; %1 &lt;/b&gt; Hub." />
+	<label commandName="transferWizardCreateHubItem" devLabel="Create %1's Team" translation="Создать команду %1" />
+</Resource>

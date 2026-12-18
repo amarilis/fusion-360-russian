@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AlignedDimDirAndLengthSamePriorityAlgo" devLabel="Aligned Dimension Dir And Length Same Priority Algorithm" translation="Алгоритм одинакового приоритета: направление и длина выровненного размера" />
+	<label commandName="AlignedDimGenAlgo" devLabel="Aligned Dimension Generator Algorithm" translation="Алгоритм генератора выровненных измерений" />
+	<label commandName="AlignedDimSameLengthAndEndPointsWithSameXorYPriorityAlgo" devLabel="Aligned Dimension SameLength And EndPoints With Same XorY PriorityAlgo Algorithm" translation="Выровненное измерение с одинаковой длиной и конечными точками с одинаковым алгоритмом приоритета XorY" />
+	<label commandName="AllSheetsMulti" devLabel="All Sheets (Multi-File)" translation="Все листы (несколько файлов)" />
+	<label commandName="AllSheetsSingle" devLabel="All Sheets (Single File)" translation="Все листы (один файл)" />
+	<label commandName="AngularDimEdgeLengthThreshold_ASME" devLabel="Angular dimension Edge length threshold" translation="Угловой размер Порог длины кромки" />
+	<label commandName="AngularDimEdgeLengthThreshold_ISO" devLabel="Angular dimension Edge length threshold" translation="Угловой размер Порог длины кромки" />
+	<label commandName="AngularDimGenAlgo" devLabel="Angular Dimension Generator Algorithm" translation="Алгоритм генератора угловых размеров" />
+	<label commandName="AnimationCreateStoryboardSheet" devLabel="Create Storyboard Sheet" translation="Создать лист раскадровки" />
+	<label commandName="AnimationDefaultPartListLoc" devLabel="Default Parts List Loc" translation="Список деталей по умолчанию" />
+	<label commandName="AnimationIncludePartList" devLabel="Include Parts List" translation="Включить список деталей" />
+	<label commandName="AnimationWithSingleISO" devLabel="Sheet with Single ISO View" translation="Лист с одним видом ISO" />
+	<label commandName="Animationroup" devLabel="Animation" translation="Анимация" />
+	<label commandName="AspectRatio" devLabel="Aspect Ratio" translation="Соотношение сторон" />
+	<label commandName="AutoArrangeDimensions" devLabel="Auto Arrange Dimensions:Main Assembly" translation="Автоматическое расположение размеров:Основная сборка" />
+	<label commandName="AutoArrangeDimensions_Component" devLabel="Auto Arrange Dimensions:Component" translation="Автоматическое расположение размеров:Компонент" />
+	<label commandName="AutoArrangeDimensions_FlatPattern" devLabel="Auto Arrange Dimensions:Sheet Metal Flat Pattern" translation="Автоматическое расположение размеров: Развертка листового металла" />
+	<label commandName="AutoArrangeDimensions_Folded" devLabel="Auto Arrange Dimensions:Sheet Metal Folded" translation="Автоматическое расположение размеров: сложенный листовой металл" />
+	<label commandName="AutoArrangeDimensions_SA" devLabel="Auto Arrange Dimensions:Sub Assembly" translation="Автоматическое расположение размеров:Подузловой узел" />
+	<label commandName="AutoArrangeDimensions_TidyUp" devLabel="Auto Arrange Dimensions:Tidy Up" translation="Автоматическое расположение размеров: Навести порядок" />
+	<label commandName="AutoArrangeGroup" devLabel="Auto Arrange Setings" translation="Настройки автоупорядочения" />
+	<label commandName="AutoBreakGroup" devLabel="Auto Break Setings" translation="Настройки автоматического разрыва" />
+	<label commandName="AutoCenterLine" devLabel="Auto centerline" translation="Авто осевая линия" />
+	<label commandName="AutoCenterLineForHole" devLabel="Holes" translation="Дыры" />
+	<label commandName="AutoCenterLineForRoundCuts" devLabel="Round Cuts" translation="Круглые разрезы" />
+	<label commandName="AutoCenterLineForRoundExtrude" devLabel="Round Extrude" translation="Круглая вытяжка" />
+	<label commandName="AutoCenterLineGroup" devLabel="Auto Centerline Setings" translation="Автоматические настройки осевой линии" />
+	<label commandName="AutoCenterMark" devLabel="Auto centermark" translation="Автоматический центральный маркер" />
+	<label commandName="AutoCenterMarkForFilet" devLabel="Fillet" translation="Скругление" />
+	<label commandName="AutoCenterMarkForHole" devLabel="Holes" translation="Дыры" />
+	<label commandName="AutoCenterMarkForRoundCuts" devLabel="Round Cuts" translation="Круглые разрезы" />
+	<label commandName="AutoCenterMarkForRoundExtrude" devLabel="Round Extrude" translation="Круглая вытяжка" />
+	<label commandName="AutoCenterMarkGroup" devLabel="Auto Centermark Setings" translation="Настройки автоцентрирования" />
+	<label commandName="AutoCenterMarkPattern" devLabel="Pattern" translation="Массив" />
+	<label commandName="AutoCmFilletMaxRadius" devLabel="Fillet Max Radius" translation="Максимальный радиус скругления" />
+	<label commandName="AutoCmFilletMinRadius" devLabel="Fillet Min Radius" translation="Минимальный радиус скругления" />
+	<label commandName="AutoCutGroup" devLabel="Auto Cut Setings" translation="Настройки автоматической обрезки" />
+	<label commandName="AutoDrawingGenerationGoup" devLabel="Automated Drawing Generation" translation="Автоматизированное создание чертежей" />
+	<label commandName="AutoHoleNote" devLabel="Auto Hole Note" translation="Автоматическое отверстие Примечание" />
+	<label commandName="AutoHoletGroup" devLabel="Auto Hole Note Setings" translation="Автоматические настройки примечаний по отверстию" />
+	<label commandName="AutoNestGroup" devLabel="Auto Nest Setings" translation="Настройки автоматического размещения" />
+	<label commandName="AutoRotateForManualView" devLabel="Enable for Manual View" translation="Включить просмотр вручную" />
+	<label commandName="AutoRotateGroup" devLabel="Auto Rotate Setings" translation="Настройки автоматического поворота" />
+	<label commandName="AutoScaleFitOption" devLabel="Fit Option" translation="Подходит вариант" />
+	<label commandName="AutoScaleFitOption_MOVE_TO_BIGGER_SHEET" devLabel="Move To Bigger Sheet" translation="Перейти на больший лист" />
+	<label commandName="AutoScaleFitOption_NO_OP" devLabel="None" translation="Нет" />
+	<label commandName="AutoScaleFitOption_SCALE_DOWN" devLabel="Scale Down" translation="Уменьшить масштаб" />
+	<label commandName="AutoScaleGroup" devLabel="Auto Scale Setings" translation="Настройки автоматического масштабирования" />
+	<label commandName="AutoSheetSizeGroup" devLabel="Auto Sheet Size Setings" translation="Автоматические настройки размера листа" />
+	<label commandName="AutoViewGroup" devLabel="Auto View Setings" translation="Настройки автоматического просмотра" />
+	<label commandName="BreakDistance_ASME" devLabel="Break Distance" translation="Расстояние разрыва" />
+	<label commandName="BreakDistance_ISO" devLabel="Break Distance" translation="Расстояние разрыва" />
+	<label commandName="CellMapBasedLoopGeneratorAlgorithm" devLabel="Loop Generator Algorithm" translation="Алгоритм генератора контуров" />
+	<label commandName="CenterMarkDimGenAlgo" devLabel="Center Mark Dim Genrator Algorithm" translation="Алгоритм генератора Center Mark Dim" />
+	<label commandName="ChamferDimGenAlgo" devLabel="Chamfer Dimension Generator Algorithm" translation="Алгоритм генератора размеров фаски" />
+	<label commandName="ChamferDimPriorityAlgo" devLabel="Chamfer Dimension Priority Algorithm" translation="Алгоритм приоритета размера фаски" />
+	<label commandName="CircularDimGenAlgorithm" devLabel="Circular Dim Algorithm" translation="Алгоритм кругового затемнения" />
+	<label commandName="CompISOWithOrthoViews" devLabel="Add ISO View with Ortho Views" translation="Добавьте вид ISO с ортогональными видами" />
+	<label commandName="CompSheetCreate" devLabel="Create Component Sheet" translation="Создать лист компонента" />
+	<label commandName="CompWithOrthoViews" devLabel="Sheet With Orthogonal Views" translation="Лист с ортогональными видами" />
+	<label commandName="ComponentGroup" devLabel="Component" translation="Компонент" />
+	<label commandName="CurrentSheet" devLabel="Current Sheet" translation="Текущий лист" />
+	<label commandName="DXFFilter2010" devLabel="AutoCAD 2010 Drawing (*.dxf)" translation="Чертеж AutoCAD 2010 (*.dxf)" />
+	<label commandName="DXFFilter2013" devLabel="AutoCAD 2013 Drawing (*.dxf)" translation="Чертеж AutoCAD 2013 (*.dxf)" />
+	<label commandName="DiffenentXYPriorityReducingAlgo" devLabel="Diffenent XY Priority Reducing Algorithm" translation="Другой алгоритм снижения приоритета XY" />
+	<label commandName="DimToDimDistance" devLabel="Dim to Dim Distance" translation="Расстояние от тусклого до тусклого" />
+	<label commandName="DimensionAlgos" devLabel="Disabled Dimension Algorithms" translation="Отключенные алгоритмы измерений" />
+	<label commandName="DimensionEdgeGeneratorAlgorithm" devLabel="Edge Generator Algorithm" translation="Алгоритм генератора ребер" />
+	<label commandName="DimensionGroup" devLabel="Dimension Settings" translation="Настройки размеров" />
+	<label commandName="DimensionPointGeneratorAlgorithm" devLabel="Point Generator Algorithm" translation="Алгоритм генератора точек" />
+	<label commandName="DimensionPriorityModifierByStrategyAlgo" devLabel="Dimension Priority Modifier By Strategy" translation="Модификатор приоритета измерения по стратегии" />
+	<label commandName="DimensionRange" devLabel="Dimension Range (0-100)" translation="Диапазон размеров (0–100)" />
+	<label commandName="DimensionRegionBasedFilterAlgorithm" devLabel="Dimension Region Based Filter Algorithm" translation="Алгоритм фильтрации на основе области измерения" />
+	<label commandName="DrawingFormat" devLabel="Format" translation="Формат" />
+	<label commandName="DrawingSheets" devLabel="Sheets" translation="Листы" />
+	<label commandName="EdgeDimGenAlgo" devLabel="Edge Dim Generator Algorithm" translation="Алгоритм генератора Edge Dim" />
+	<label commandName="EnableInterviewDatums" devLabel="Enable Interview datums" translation="Включить данные интервью" />
+	<label commandName="ExistingDimGeneratorAlgorithm" devLabel="Existing Dimension Generator Algorithm" translation="Существующий алгоритм генератора измерений" />
+	<label commandName="ForceNestISO" devLabel="Force Nest Isometric -1Dont 0UL 1UR 2LL 3LR 4UC 5LC 6MC" translation="Force Nest Изометрия -1Dont 0UL 1UR 2LL 3LR 4UC 5LC 6MC" />
+	<label commandName="FusDocAutoBreak" devLabel="Auto Break" translation="Автоматический перерыв" />
+	<label commandName="FusDocAutoDimension" devLabel="Auto Dimension" translation="Авторазмер" />
+	<label commandName="FusDocAutoRotate" devLabel="Auto Rotate" translation="Автоматический поворот" />
+	<label commandName="FusDocAutomaticDimension" devLabel="Automatic Dimension" translation="Автоматическое измерение" />
+	<label commandName="FusDocBaselineDimension" devLabel="Baseline Dimension" translation="Базовый размер" />
+	<label commandName="FusDocBodiesForAutoRotate" devLabel="Maximum Number Of Bodies For Auto Rotate" translation="Максимальное количество тел для автоматического поворота" />
+	<label commandName="FusDocChainDimension" devLabel="Chain Dimension" translation="Размер цепи" />
+	<label commandName="FusDocCircularPatternDimensions" devLabel="Circular Pattern Dimensions" translation="Размеры кругового узора" />
+	<label commandName="FusDocCustomLineWidth1" devLabel="0.00mm" translation="0,00 мм" />
+	<label commandName="FusDocCustomLineWidth10" devLabel="0.35mm" translation="0,35 мм" />
+	<label commandName="FusDocCustomLineWidth11" devLabel="0.40mm" translation="0,40 мм" />
+	<label commandName="FusDocCustomLineWidth12" devLabel="0.50mm" translation="0,50 мм" />
+	<label commandName="FusDocCustomLineWidth13" devLabel="0.53mm" translation="0,53 мм" />
+	<label commandName="FusDocCustomLineWidth14" devLabel="0.60mm" translation="0,60 мм" />
+	<label commandName="FusDocCustomLineWidth15" devLabel="0.70mm" translation="0,70 мм" />
+	<label commandName="FusDocCustomLineWidth16" devLabel="0.80mm" translation="0,80 мм" />
+	<label commandName="FusDocCustomLineWidth17" devLabel="0.90mm" translation="0,90 мм" />
+	<label commandName="FusDocCustomLineWidth18" devLabel="1.00mm" translation="1,00 мм" />
+	<label commandName="FusDocCustomLineWidth19" devLabel="1.06mm" translation="1,06 мм" />
+	<label commandName="FusDocCustomLineWidth2" devLabel="0.05mm" translation="0,05 мм" />
+	<label commandName="FusDocCustomLineWidth20" devLabel="1.20mm" translation="1,20 мм" />
+	<label commandName="FusDocCustomLineWidth21" devLabel="1.40mm" translation="1,40 мм" />
+	<label commandName="FusDocCustomLineWidth22" devLabel="1.58mm" translation="1,58 мм" />
+	<label commandName="FusDocCustomLineWidth23" devLabel="2.00mm" translation="2,00 мм" />
+	<label commandName="FusDocCustomLineWidth24" devLabel="2.11mm" translation="2,11 мм" />
+	<label commandName="FusDocCustomLineWidth3" devLabel="0.09mm" translation="0,09 мм" />
+	<label commandName="FusDocCustomLineWidth4" devLabel="0.13mm" translation="0,13 мм" />
+	<label commandName="FusDocCustomLineWidth5" devLabel="0.15mm" translation="0,15 мм" />
+	<label commandName="FusDocCustomLineWidth6" devLabel="0.18mm" translation="0,18 мм" />
+	<label commandName="FusDocCustomLineWidth7" devLabel="0.20mm" translation="0,20 мм" />
+	<label commandName="FusDocCustomLineWidth8" devLabel="0.25mm" translation="0,25 мм" />
+	<label commandName="FusDocCustomLineWidth9" devLabel="0.30mm" translation="0,30 мм" />
+	<label commandName="FusDocDefaultSheetSizeValue0" devLabel="A0 (1189mm x 841mm)" translation="А0 (1189 x 841 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue1" devLabel="A1 (841mm x 594mm)" translation="А1 (841 х 594 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue10" devLabel="D (34in x 22in)" translation="Г (34 x 22 дюйма)" />
+	<label commandName="FusDocDefaultSheetSizeValue11" devLabel="E (44in x 34in)" translation="Е (44 x 34 дюйма)" />
+	<label commandName="FusDocDefaultSheetSizeValue2" devLabel="A2 (594mm x 420mm)" translation="А2 (594 х 420 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue3" devLabel="A3 (420mm x 297mm)" translation="А3 (420 х 297 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue4" devLabel="A4 (210mm x 297mm)" translation="А4 (210 х 297 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue5" devLabel="A4 (297mm x 210mm)" translation="А4 (297 х 210 мм)" />
+	<label commandName="FusDocDefaultSheetSizeValue6" devLabel="A (8.5in x 11in)" translation="А (8,5 x 11 дюймов)" />
+	<label commandName="FusDocDefaultSheetSizeValue7" devLabel="A (11in x 8.5in)" translation="А (11 х 8,5 дюйма)" />
+	<label commandName="FusDocDefaultSheetSizeValue8" devLabel="B (17in x 11in)" translation="Б (17 х 11 дюймов)" />
+	<label commandName="FusDocDefaultSheetSizeValue9" devLabel="C (22in x 17in)" translation="С (22 x 17 дюймов)" />
+	<label commandName="FusDocDimensionDirection1" devLabel="Bottom left" translation="Внизу слева" />
+	<label commandName="FusDocDimensionDirection2" devLabel="Bottom right" translation="Внизу справа" />
+	<label commandName="FusDocDimensionDirection3" devLabel="Top left" translation="Вверху слева" />
+	<label commandName="FusDocDimensionDirection4" devLabel="Top right" translation="Вверху справа" />
+	<label commandName="FusDocDimensionHDirection" devLabel="Dimension Datum" translation="База размеров" />
+	<label commandName="FusDocDimensionStrategy" devLabel="Dimension Strategy" translation="Стратегия измерения" />
+	<label commandName="FusDocFacesForAutoRotate" devLabel="Maximum Number Of Faces For Auto Rotate" translation="Максимальное количество граней для автоматического поворота" />
+	<label commandName="FusDocHighlightDimensionset" devLabel="Highlight Dimensionset" translation="Выделить набор размеров" />
+	<label commandName="FusDocInterLoopDimensionStrategy" devLabel="Inter Loop Dimension Strategy" translation="Стратегия межконтурного измерения" />
+	<label commandName="FusDocMinimumIndividualBreakPercentage" devLabel="Minimum Individual Break Percentage" translation="Минимальный процент индивидуальных перерывов" />
+	<label commandName="FusDocMinimumTotalBreakPercentage" devLabel="Minimum Total Break Percentage" translation="Минимальный общий процент перерывов" />
+	<label commandName="FusDocOrdinateDimension" devLabel="Ordinate Dimension" translation="Ординатный размер" />
+	<label commandName="FusDocOverallDimension" devLabel="Overall Dimension" translation="Габаритные размеры" />
+	<label commandName="FusDocPreferHnTNoteOverDims" devLabel="Prefer hole and thread note over dimensions" translation="Отдавайте предпочтение отверстиям и резьбе, а не размерам." />
+	<label commandName="FusDocPreferSymmetricDims" devLabel="Prefer Symmetric Dims for Symmertic Part" translation="Предпочитайте симметричные размеры для симметричной детали" />
+	<label commandName="FusDocPreferredSheetSize" devLabel="Preferred Sheet Sizes" translation="Предпочтительные размеры листов" />
+	<label commandName="FusDocSymmetricDimension" devLabel="Symmetric Dimension" translation="Симметричное измерение" />
+	<label commandName="FusDocSymmetricWithBaseLineDimension" devLabel="Symmetric With Baseline Dimension" translation="Симметрично с базовым размером" />
+	<label commandName="FusDocSymmetricWithOrdinateDimension" devLabel="Symmetric With Ordinate Dimension" translation="Симметричный с ординатным размером" />
+	<label commandName="FusDocTextHeightASME0" devLabel="0.07in" translation="0,07 дюйма" />
+	<label commandName="FusDocTextHeightASME1" devLabel="0.1in" translation="0,1 дюйма" />
+	<label commandName="FusDocTextHeightASME2" devLabel="0.12in" translation="0,12 дюйма" />
+	<label commandName="FusDocTextHeightASME3" devLabel="0.24in" translation="0,24 дюйма" />
+	<label commandName="FusDocTextHeightASME4" devLabel="0.35in" translation="0,35 дюйма" />
+	<label commandName="FusDocTextHeightASME5" devLabel="0.5in" translation="0,5 дюйма" />
+	<label commandName="FusDocTextHeightASME6" devLabel="0.75in" translation="0,75 дюйма" />
+	<label commandName="FusDocTextHeightISO0" devLabel="1.8mm" translation="1,8 мм" />
+	<label commandName="FusDocTextHeightISO1" devLabel="2.5mm" translation="2,5 мм" />
+	<label commandName="FusDocTextHeightISO2" devLabel="3.5mm" translation="3,5 мм" />
+	<label commandName="FusDocTextHeightISO3" devLabel="5mm" translation="5 мм" />
+	<label commandName="FusDocTextHeightISO4" devLabel="7mm" translation="7 мм" />
+	<label commandName="FusDocTextHeightISO5" devLabel="10mm" translation="10 мм" />
+	<label commandName="FusDocTextHeightISO6" devLabel="14mm" translation="14 мм" />
+	<label commandName="FusDocTextHeightISO7" devLabel="20mm" translation="20 мм" />
+	<label commandName="FusionDocAutoCutView" devLabel="Auto Cut View" translation="Автоматический вырез" />
+	<label commandName="FusionDocAutoDetailedView" devLabel="Auto Detailed View" translation="Автоматический подробный просмотр" />
+	<label commandName="FusionDocAutoNest" devLabel="Auto Nest" translation="Авто Гнездо" />
+	<label commandName="FusionDocAutoScale" devLabel="Auto Scale" translation="Автоматическое масштабирование" />
+	<label commandName="FusionDocAutoSectionalView" devLabel="Auto Sectional View" translation="Автоматический вид в разрезе" />
+	<label commandName="FusionDocAutoView" devLabel="Auto View" translation="Автоматический просмотр" />
+	<label commandName="FusionDocAutoViewMaxBodiesToConsider" devLabel="Max Bodies To Consider for Auto View" translation="Максимальное количество тел, которые следует учитывать при автоматическом просмотре" />
+	<label commandName="FusionDocAutoViewPercentDiffInViews" devLabel="Percentage Difference In Views" translation="Процентная разница в просмотрах" />
+	<label commandName="FusionDocCreateIsometricView" devLabel="Isometric View" translation="Изометрический вид" />
+	<label commandName="FusionDocForcePreferredIsoView" devLabel="Force Preferred Isometric View" translation="Принудительно выбрать предпочтительный изометрический вид" />
+	<label commandName="FusionDocOnlyConsiderVisibleEdges" devLabel="Only Consider Visible Edges Auto View" translation="Учитывать только видимые рёбра. Автоматический просмотр." />
+	<label commandName="FusionDocSingleBodySection" devLabel="Only Single Body Sectional View" translation="Только вид в разрезе одного тела" />
+	<label commandName="GeneralGroup" devLabel="General Settings" translation="Общие настройки" />
+	<label commandName="HoleAndThreadNoteGeneratorAlgo" devLabel="Hole And Thread Note Generator Algorithm" translation="Алгоритм создания примечаний к отверстиям и резьбам" />
+	<label commandName="HorizontalBaseLineDimGenAlgorithm" devLabel="Horizontal Base Line Dim Algorithm" translation="Алгоритм затемнения горизонтальной базовой линии" />
+	<label commandName="HorizontalChainDimGenAlgorithm" devLabel="Horizontal Chain Dim Algorithm" translation="Алгоритм уменьшения горизонтальной цепи" />
+	<label commandName="InputRange" devLabel="Range" translation="Диапазон" />
+	<label commandName="InterLoopDimGeneratorAlgo" devLabel="InterLoop Dim Generator Algorithm" translation="Алгоритм генератора яркости InterLoop" />
+	<label commandName="InterViewDimensionFungibleAlgorithm" devLabel="Inter View Dimension Fungible Algorithm" translation="Взаимозаменяемый алгоритм измерения межпредставления" />
+	<label commandName="Isometric View Preference ASME" devLabel="Isometric View Preference 0TR 1TL 2BL 3BR" translation="Предпочтение изометрического вида 0TR 1TL 2BL 3BR" />
+	<label commandName="Isometric View Preference ISO" devLabel="Isometric View Preference 0TR 1TL 2BL 3BR" translation="Предпочтение изометрического вида 0TR 1TL 2BL 3BR" />
+	<label commandName="LinearUnitFormat0" devLabel="Decimal" translation="Десятичный" />
+	<label commandName="LinearUnitFormat1" devLabel="Fractional" translation="Дробный" />
+	<label commandName="LinearUnitFormat2" devLabel="Engineering" translation="Инженерное дело" />
+	<label commandName="LinearUnitFormat3" devLabel="Architectural" translation="Архитектурный" />
+	<label commandName="LoopSymmetryGeneratorAlgorithm" devLabel="Loop Symmetry Generator Algorithm" translation="Алгоритм генератора петлевой симметрии" />
+	<label commandName="MainASMGroup" devLabel="Main Assembly" translation="Основная сборка" />
+	<label commandName="MainASMISOGroup" devLabel="Main Assembly ISO" translation="Основная сборка ISO" />
+	<label commandName="MainASMOrthoGroup" devLabel="Main Assembly Ortho" translation="Основная сборка Орто" />
+	<label commandName="MainASMSheetCreate" devLabel="Create Main Assembly" translation="Создать основную сборку" />
+	<label commandName="MainAsmISOPartList" devLabel="Include Parts List" translation="Включить список деталей" />
+	<label commandName="MainAsmOrthoPartList" devLabel="Include Parts List" translation="Включить список деталей" />
+	<label commandName="MainAsmOrthoPartListLocation" devLabel="Default Parts List Location" translation="Расположение списка деталей по умолчанию" />
+	<label commandName="MainAsmSheetOrthoViesw" devLabel="Sheet with Ortho Views" translation="Лист с ортофотопланами" />
+	<label commandName="MainAsmSheetPartListLocation" devLabel="Default Parts List Location" translation="Расположение списка деталей по умолчанию" />
+	<label commandName="MainAsmSheetSingleISOView" devLabel="Sheet with Single ISO View" translation="Лист с одним видом ISO" />
+	<label commandName="MaxBodiesToDimension" devLabel="Max Bodies To Dimension" translation="Максимальное количество тел для измерения" />
+	<label commandName="MaxNumberOfDims" devLabel="Max Number of Dimensions" translation="Максимальное количество измерений" />
+	<label commandName="MinLeaderLength_ASME" devLabel="Minimum Leader Length" translation="Минимальная длина выноски" />
+	<label commandName="MinLeaderLength_ISO" devLabel="Minimum Leader Length" translation="Минимальная длина выноски" />
+	<label commandName="MinMovementForArrangeAnnotation" devLabel="Minimum Movement For Arrange Annotation" translation="Минимальное движение для размещения аннотации" />
+	<label commandName="MoveDimsWithNoCommonEdgeAndDifferentZToYellowZone" devLabel="Move Dims With No Common Edge And DifferentZ To YellowZone" translation="Переместить димы без общего рёбра и DifferentZ в желтую зону" />
+	<label commandName="MoveRadialDimsWithSmallArcLengthAndAngleToYellowZoneAlgo" devLabel="Move Radial Dims With Small Arc Length And Angle To Yellow Zone" translation="Переместите радиальные размеры с небольшой длиной дуги и углом к желтой зоне" />
+	<label commandName="OrdinateDimGenAlgorithm" devLabel="Ordinate Dim Generator Algorithm" translation="Алгоритм генератора ординатного затемнения" />
+	<label commandName="OverallDimsGeneratorAlgo" devLabel="Overall Dim Generator Algorithm" translation="Общий алгоритм генератора яркости" />
+	<label commandName="PaddAsPerAnnotations" devLabel="Padd As Per Annotations" translation="Падд согласно аннотациям" />
+	<label commandName="PaddAsPerDetails" devLabel="Padd As Per Details" translation="Падд согласно деталям" />
+	<label commandName="PartListLoc1" devLabel="Bottom Left" translation="Внизу слева" />
+	<label commandName="PartListLoc2" devLabel="Bottom Right" translation="Внизу справа" />
+	<label commandName="PartListLoc3" devLabel="Top Left" translation="Вверху слева" />
+	<label commandName="PartListLoc4" devLabel="Top Right" translation="Вверху справа" />
+	<label commandName="PreferHZ" devLabel="Prefer Horizontal" translation="Предпочитаю горизонтальную" />
+	<label commandName="ProjecteAnd3dLengthCheckAlgorithm" devLabel="Projected And 3d Length Check Algorithm" translation="Алгоритм проверки прогнозируемой и трехмерной длины" />
+	<label commandName="RadialArcAnglehreshold_ASME" devLabel="Radial Arc Angle threshold" translation="Порог радиального угла дуги" />
+	<label commandName="RadialArcLengthThreshold_ASME" devLabel="Radial Arc length threshold" translation="Порог длины радиальной дуги" />
+	<label commandName="RadialArcLengthThreshold_ISO" devLabel="Radial Arc length threshold" translation="Порог длины радиальной дуги" />
+	<label commandName="Range" devLabel="Range (Multi-File)" translation="Диапазон (многофайловый)" />
+	<label commandName="RedundantDimensionRemovalAlgorithm" devLabel="Redundant Dimension Removal Algorithm(Graph)" translation="Алгоритм удаления избыточных измерений (график)" />
+	<label commandName="RelativeSmallDim" devLabel="Relative small dim percentage" translation="Относительно небольшой процент затемнения" />
+	<label commandName="RelativelySmallDimWithDifferentXorYAlgo" devLabel="Relatively Small Dims With Different XY Algorithm" translation="Относительно небольшие размеры с другим алгоритмом XY" />
+	<label commandName="RemoveDimsInTemplateWorkflow" devLabel="Remove Quick Dims In Template Workflow" translation="Удалить быстрые затемнения в рабочем процессе шаблона" />
+	<label commandName="RemoveDisassociatedDims" devLabel="Remove Disassociated Dims" translation="Удалить несвязанные диммы" />
+	<label commandName="RunAutoCmdsDuringTests" devLabel="Run Auto-Cmds during automation tests" translation="Запускайте Auto-Cmds во время тестов автоматизации" />
+	<label commandName="SameCircularDimFungibilityAlgo" devLabel="Same Circular Dim Fungibility Algorithm" translation="Тот же алгоритм взаимозаменяемости кругового затемнения" />
+	<label commandName="SameLoopCheckerAlgorithm" devLabel="Same Loop Checker Algorithm" translation="Тот же алгоритм проверки цикла" />
+	<label commandName="SameLoopFungibilityAlgo" devLabel="Same Loop Fungibility Algorithm" translation="Алгоритм взаимозаменяемости одного и того же цикла" />
+	<label commandName="SelectedSheets" devLabel="Selected Sheets (Multi-File)" translation="Выбранные листы (несколько файлов)" />
+	<label commandName="SheetMetalFlatGroup" devLabel="Sheet Metal : Flat" translation="Листовой металл: Плоский" />
+	<label commandName="SheetMetalFlatPCreateSheet" devLabel="SheetMetal: Flat Pattern" translation="Листовой металл: Развертка" />
+	<label commandName="SheetMetalFlatPISOWithOrthoViews" devLabel="Add Folded Metal Isometric View" translation="Добавить изометрический вид сложенного металла" />
+	<label commandName="SheetMetalFlatPIncludeBendTable" devLabel="Include Bend Table" translation="Включить таблицу сгибов" />
+	<label commandName="SheetMetalFlatPIncludeBendTableLoc" devLabel="Bend Table Location" translation="Расположение стола сгиба" />
+	<label commandName="SheetMetalFlatPWithOrthoViews" devLabel="SheetMetal: Sheet With Orthogonal Views" translation="SheetMetal: лист с ортогональными видами" />
+	<label commandName="SheetMetalFoldedCreateSheet" devLabel="Create Sheet" translation="Создать лист" />
+	<label commandName="SheetMetalFoldedGroup" devLabel="Sheet Metal : Folded" translation="Листовой металл: Сложенный" />
+	<label commandName="SheetMetalFoldedISOWithOrthoViews" devLabel="Add ISO View with Ortho Views" translation="Добавьте вид ISO с ортогональными видами" />
+	<label commandName="SheetMetalFoldedWithOrthoViews" devLabel="Sheet With Orthogonal Views" translation="Лист с ортогональными видами" />
+	<label commandName="SimilarHoleIdentifierAlgo" devLabel="Similar Hole Identifier Algorithm" translation="Аналогичный алгоритм идентификации отверстий" />
+	<label commandName="SliderValue" devLabel="Slider Value" translation="Значение ползунка" />
+	<label commandName="SmallDimPriorityModifierAlgo" devLabel="Small Dimension Priority Modifier" translation="Модификатор приоритета малых размеров" />
+	<label commandName="SmallDimThreshold_ASME" devLabel="Small dimension threshold" translation="Порог малого размера" />
+	<label commandName="SmallDimThreshold_ISO" devLabel="Small dimension threshold" translation="Порог малого размера" />
+	<label commandName="SubASMCreateSheetOrtho" devLabel="Sheet with Ortho Views" translation="Лист с ортофотопланами" />
+	<label commandName="SubASMGroup" devLabel="Sub Assemblies" translation="Подузлы" />
+	<label commandName="SubASMISOGroup" devLabel="Sub Assemblies ISO" translation="Подузлы ISO" />
+	<label commandName="SubASMOrthoGroup" devLabel="Sub Assemblies Ortho" translation="Подузлы Орто" />
+	<label commandName="SubASMOrthoPartListLocation" devLabel="Default Parts List Location" translation="Расположение списка деталей по умолчанию" />
+	<label commandName="SubASMSheetCreate" devLabel="Create Sub Assembly" translation="Создать подсборку" />
+	<label commandName="SubASMSheetISOPartList" devLabel="Include Parts List" translation="Включить список деталей" />
+	<label commandName="SubASMSheetOrthoPartList" devLabel="Include Parts List" translation="Включить список деталей" />
+	<label commandName="SubASMSheetSingleISO" devLabel="Sheet with Single ISO View" translation="Лист с одним видом ISO" />
+	<label commandName="SubASmSheetISOPartListLocation" devLabel="Default Parts List Location" translation="Расположение списка деталей по умолчанию" />
+	<label commandName="SymmetricDimsGeneratorAlgo" devLabel="Symmetric Dim Generator Algorithm" translation="Алгоритм симметричного генератора яркости" />
+	<label commandName="SymmetricRecipeSettingAlgo" devLabel="Symmetric Recipe Setting Algorithm" translation="Симметричный алгоритм настройки рецепта" />
+	<label commandName="SymmetricWithBaselineDimsGenerator" devLabel="Symmetric With Baseline Dim Generator Algorithm" translation="Симметрично с алгоритмом генератора базовой яркости" />
+	<label commandName="SymmetryDimFungibilityAlgo" devLabel="Symmetry Dim Fungibility Algorithm" translation="Алгоритм взаимозаменяемости Symmetry Dim" />
+	<label commandName="TangencyPointPriorityAlgo" devLabel="G1 Continuity Algorithm" translation="Алгоритм непрерывности G1" />
+	<label commandName="TemplateGroup" devLabel="Template Setings" translation="Настройки шаблона" />
+	<label commandName="TextHeightCustom" devLabel="Custom" translation="Пользовательский" />
+	<label commandName="TextHeightLarge" devLabel="Large" translation="Большой" />
+	<label commandName="TextHeightMedium" devLabel="Medium" translation="Средний" />
+	<label commandName="TextHeightSmall" devLabel="Small" translation="Маленький" />
+	<label commandName="ThreeEdgesIntersectionDimPriorityAlgo" devLabel="Three Edges Intersection DimPriority Algorithm" translation="Алгоритм DimPriority пересечения трех ребер" />
+	<label commandName="TurnedComponentDimPriorityAlgo" devLabel="Turned Component Dim Priority Algorithm" translation="Алгоритм приоритета затемнения превращенного компонента" />
+	<label commandName="UniqueSectionGeneratorAlgorithm" devLabel="Unique Section Generator Algorithm" translation="Уникальный алгоритм генератора секций" />
+	<label commandName="UniqueSectionPriorityReducingAlgo" devLabel="Unique Section Dim Priority Reducing Algorithm" translation="Уникальный алгоритм снижения приоритета затемнения секции" />
+	<label commandName="VerticalBaseLineDimGenAlgorithm" devLabel="Vertical Base Line Dim Algorithm" translation="Алгоритм затемнения вертикальной базовой линии" />
+	<label commandName="VerticalChainDimGenAlgorithm" devLabel="Vertical Chain Dim Algorithm" translation="Алгоритм уменьшения вертикальной цепи" />
+	<label commandName="ViewDefaultPadding" devLabel="View Default Padding val * textHeight" translation="Просмотр заполнения по умолчанию val * textHeight" />
+	<label commandName="ViewNestCorner" devLabel="View Nest corner 0UL 1UR 2LL 3LR 4UC 5LC 6MC" translation="Вид углового гнезда 0UL 1UR 2LL 3LR 4UC 5LC 6MC" />
+	<label commandName="ViewNestDirection" devLabel="View Nest Direction 0-HZ" translation="Просмотр направления гнезда 0-HZ" />
+	<label commandName="ViewPreference_ASME" devLabel="Auto View Preference 0T 1L 2B 3R" translation="Предпочтения автоматического просмотра 0T 1L 2B 3R" />
+	<label commandName="ViewPreference_ISO" devLabel="Auto View Preference 0T 1L 2B 3R" translation="Предпочтения автоматического просмотра 0T 1L 2B 3R" />
+	<label commandName="minDistToDim_ASME" devLabel="Minimum distance to dimension (ASME)" translation="Минимальное расстояние до размера (ASME)" />
+	<label commandName="minDistToDim_ISO" devLabel="Minimum distance to dimension (ISO)" translation="Минимальное расстояние до размера (ISO)" />
+</Resource>

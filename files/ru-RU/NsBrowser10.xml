@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="AlignMate" devLabel=" (Align)" translation="(Выровнять)" />
+	<label commandName="AlignTangent" devLabel=" (Tangent)" translation="(Касательная)" />
+	<label commandName="AlignTransitional" devLabel=" (Transitional)" translation="(переходный)" />
+	<label commandName="AngleMate" devLabel=" (Angle)" translation="(Угол)" />
+	<label commandName="AppearanceCIStr" devLabel="AppearanceCI" translation="Внешний видCI" />
+	<label commandName="AppearanceStr" devLabel="Appearance" translation="Внешний вид" />
+	<label commandName="AssemblyContainsOOSContextReferencesMessage_OAL" devLabel="The assembly contains one or more out-of-date&lt;br&gt;references. Click Refresh in the application bar&lt;br&gt;to see them." translation="Сборка содержит одну или несколько устаревших ссылок &lt;br&gt;. Нажмите «Обновить» на панели приложения &lt;br&gt;, чтобы увидеть их." />
+	<label commandName="BodiesBrowserLabel" devLabel="Bodies" translation="Тела" />
+	<label commandName="BrokenContextMessage" devLabel="The component has child reference errors. 
+Open the child component in its own tab, then 
+ right-click the errors to fix them." translation="Компонент имеет ошибки ссылок на дочерние элементы. 
+Откройте дочерний компонент на отдельной вкладке, затем 
+ щелкните правой кнопкой мыши ошибки, чтобы исправить их." />
+	<label commandName="BrokenContextRootMessage" devLabel="The design contains one or more errors. 
+Expand browser nodes to locate errors, then right-click 
+to resolve errors or open components in their own tab first." translation="Проект содержит одну или несколько ошибок. 
+Разверните узлы браузера, чтобы найти ошибки, затем щелкните правой кнопкой мыши. 
+чтобы устранить ошибки или сначала открыть компоненты на отдельной вкладке." />
+	<label commandName="BrowserConstructionLabel" devLabel="Construction" translation="Вспомогательная геометрия" />
+	<label commandName="BrowserSelectionGroupsLabel" devLabel="Selection Sets" translation="Наборы выбора" />
+	<label commandName="ComponentInstanceSelectTooltip" devLabel="%1% is grounded to %2%." translation="%1% заземлен на %2%." />
+	<label commandName="ComponentInstanceUnselectTooltip" devLabel="%1% is grounded to %2%.&lt;br&gt;&lt;br&gt;%3% is Unselectable." translation="%1% заземлен на %2%. &lt;br&gt; &lt;br&gt; %3% нельзя выбрать." />
+	<label commandName="ComponentInstanceUnselectTooltipInfo" devLabel="%1% is Unselectable." translation="%1% не подлежит выбору." />
+	<label commandName="ConstraintAngle" devLabel="Angle: " translation="Угол:" />
+	<label commandName="ConstraintAnglePosition" devLabel="Angle position: " translation="Угловое положение:" />
+	<label commandName="ConstraintMaxOnly" devLabel="Max: %1%" translation="Макс: %1%" />
+	<label commandName="ConstraintMinMax" devLabel="Min: %1%, Max: %2%" translation="Мин: %1%, Макс: %2%" />
+	<label commandName="ConstraintMinOnly" devLabel="Min: %1%" translation="Мин: %1%" />
+	<label commandName="ConstraintOffsetPosition" devLabel="Offset position: " translation="Позиция смещения:" />
+	<label commandName="ConstraintOffsetValue" devLabel="Offset: " translation="Смещение:" />
+	<label commandName="ContactSetsLabelAll" devLabel="Contact: all" translation="Контакт: все" />
+	<label commandName="ContactSetsLabelNone" devLabel="Contact: off" translation="Контакт: выключен" />
+	<label commandName="ContactSetsLabelSets" devLabel="Contact: sets" translation="Контакт: наборы" />
+	<label commandName="ContextFolderTooltip" devLabel="Cached objects from a dissolved Assembly Context" translation="Кэшированные объекты из растворенного контекста сборки" />
+	<label commandName="DirectOODXRefMessage" devLabel="The component has out of date references. 
+To update, use Get Latest in the Design workspace." translation="Компонент имеет устаревшие ссылки. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="DirectOOSContextRefreshMessage_OAL" devLabel="Changes have been made to this component. &lt;br&gt;Click Refresh in the application bar to see them." translation="В этот компонент были внесены изменения.  &lt;br&gt; Нажмите «Обновить» на панели приложения, чтобы увидеть их." />
+	<label commandName="DisableAllContactCmdTooltip" devLabel="No contact" translation="Нет контакта" />
+	<label commandName="DisabledBulbInXrefdDoc" devLabel="Visibility cannot be changed." translation="Видимость изменить нельзя." />
+	<label commandName="EditJointDOFLimitsCmdTooltip" devLabel="Edit Motion Limits&lt;br&gt;&lt;br&gt;Lets you enable, disable, and edit the motion limits associated with this joint." translation="Редактировать ограничения движения &lt;br&gt; &lt;br&gt; Позволяет включать, отключать и редактировать ограничения движения, связанные с этим соединениеом." />
+	<label commandName="EditOffsetLimitsCmdTooltip" devLabel="&lt;b&gt;Edit Offset Limits&lt;/b&gt;&lt;br&gt;&lt;br&gt;Edit the minimum and maximum limit values." translation="&lt;b&gt; Изменение пределов смещения &lt;/b&gt; &lt;br&gt; &lt;br&gt; Изменение минимального и максимального предельных значений." />
+	<label commandName="EnableAllContactCmdTooltip" devLabel="All bodies contact" translation="Все органы обращаются" />
+	<label commandName="EnableContactSetsCmdTooltip" devLabel="Contact within sets" translation="Контакт внутри наборов" />
+	<label commandName="IndirectOODXRefMessage" devLabel="The component has out of date references. 
+Use &lt;b&gt;Get All Latest&lt;/b&gt; in the &lt;b&gt;Application Bar&lt;/b&gt; 
+or open the child component in its own tab." translation="Компонент имеет устаревшие ссылки. 
+Используйте &lt;b&gt;. Получите все последние версии &lt;/b&gt; в панели приложений &lt;b&gt;. &lt;/b&gt;.  
+или откройте дочерний компонент на отдельной вкладке." />
+	<label commandName="JointOriginsBrowserLabel" devLabel="Joint Origins" translation="Совместное происхождение" />
+	<label commandName="JointsBrowserLabel" devLabel="Joints" translation="Соединениеы" />
+	<label commandName="LockJointDOFCmdTooltip" devLabel="Lock Motion &lt;br&gt;&lt;br&gt;Locks this degree of motion and prevents it from moving until you unlock it." translation="Lock Motion &lt;br&gt; &lt;br&gt; Блокирует эту степень движения и предотвращает его перемещение, пока вы его не разблокируете." />
+	<label commandName="MatesBrowserLabel" devLabel="Constraints" translation="Закрепления" />
+	<label commandName="MidplaneMate" devLabel=" (Center)" translation="(Центр)" />
+	<label commandName="MissingChildXRef" devLabel="Nested unresolved components 
+Expand to resolve components nested in this assembly." translation="Вложенные неразрешенные компоненты 
+Разверните, чтобы разрешить компоненты, вложенные в эту сборку." />
+	<label commandName="MissingDerivedBrowserTooltip" devLabel="Unresolved component.&lt;br&gt;%1%" translation="Неразрешенный компонент. &lt;br&gt; %1%" />
+	<label commandName="MotionStudiesBrowserLabel" devLabel="Motion Studies" translation="Исследования движения" />
+	<label commandName="NamedLights" devLabel="Lights" translation="Свет" />
+	<label commandName="NamedViews" devLabel="Named Views" translation="Именованные представления" />
+	<label commandName="OALOODChildCompMessage" devLabel="Changes have been made to this component. Click Refresh in the application bar to see them." translation="В этот компонент были внесены изменения. Нажмите «Обновить» на панели приложения, чтобы увидеть их." />
+	<label commandName="OALRefreshAndOODReferencesMessage" devLabel="Changes have been made to external references. Click Refresh in the application bar to see them." translation="Изменения коснулись внешних ссылок. Нажмите «Обновить» на панели приложения, чтобы увидеть их." />
+	<label commandName="OODCompMessage1" devLabel="The Component is out of date. 
+To update, use Get Latest in the Design workspace." translation="Компонент устарел. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="OODReferencesMessage" devLabel="The design contains one or more out-of-date references 
+Use Get All Latest or expand browser nodes to update objects individually." translation="Дизайн содержит одну или несколько устаревших ссылок. 
+Используйте «Получить все последние» или разверните узлы браузера, чтобы обновлять объекты по отдельности." />
+	<label commandName="OOSCompMessage1" devLabel="The component has out-of-date assembly contexts. 
+Use &lt;b&gt;Get All Latest&lt;/b&gt; in the &lt;b&gt;Application Bar&lt;/b&gt; 
+or open the parent component in its own tab." translation="Компонент имеет устаревшие контексты сборки. 
+Используйте &lt;b&gt;. Получите все последние версии &lt;/b&gt; в панели приложений &lt;b&gt;. &lt;/b&gt;.  
+или откройте родительский компонент на отдельной вкладке." />
+	<label commandName="OOSCompMessageRoot" devLabel="The design contains one or more out-of-date references 
+Use Get All Latest or expand browser nodes to update objects individually." translation="Дизайн содержит одну или несколько устаревших ссылок. 
+Используйте «Получить все последние» или разверните узлы браузера, чтобы обновлять объекты по отдельности." />
+	<label commandName="OOSCompMessageRoot_OAL" devLabel="The design contains one or more out-of-date references 
+Use Update or expand browser nodes to update objects individually." translation="Дизайн содержит одну или несколько устаревших ссылок. 
+Используйте «Обновить или развернуть узлы браузера», чтобы обновлять объекты по отдельности." />
+	<label commandName="OOSPcbCompMessage1" devLabel="PCB 3D out of sync with PCB 2D. 
+To update, use Get Latest in the Design workspace." translation="PCB 3D не синхронизирован с PCB 2D. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="ObsoleteConfigMessage" devLabel="Configuration Deleted 
+Expand to see one or more Configured Components whose Configurations have been deleted from their Configured Design." translation="Конфигурация удалена 
+Разверните, чтобы увидеть один или несколько настроенных компонентов, конфигурации которых были удалены из их настроенного проекта." />
+	<label commandName="ObsoleteConfigurationTooltip" devLabel="Configuration Deleted
+This Configuration has been deleted from the Configured Design.
+If you switch or delete this Configured Component, you cannot reference this one again later." translation="Конфигурация удалена
+Эта конфигурация была удалена из настроенного проекта.
+Если вы переключите или удалите этот настроенный компонент, вы не сможете снова ссылаться на него позже." />
+	<label commandName="OverrideVisibilityInXrefdDoc" devLabel="Visibility Overriden in %1%" translation="Переопределение видимости в %1%" />
+	<label commandName="PhysicalMaterialStr" devLabel="Physical Material" translation="Физический материал" />
+	<label commandName="PlasticRuleStr" devLabel="Plastic Rule" translation="Пластиковое правило" />
+	<label commandName="PropertiesStr" devLabel="Properties" translation="Свойства" />
+	<label commandName="RefreshAndDirectOODXRefMessage" devLabel="The component has out of date references. 
+Refresh to consume the latest change or version." translation="Компонент имеет устаревшие ссылки. 
+Обновите, чтобы использовать последние изменения или версии." />
+	<label commandName="RefreshAndIndirectOODXRefMessage" devLabel="The component has out of date references. 
+Use &lt;b&gt;Refresh&lt;/b&gt; in the &lt;b&gt;Application Bar&lt;/b&gt; 
+or open the child component in its own tab." translation="Компонент имеет устаревшие ссылки. 
+Используйте &lt;b&gt; Обновить &lt;/b&gt; в панели приложений &lt;b&gt; &lt;/b&gt;  
+или откройте дочерний компонент на отдельной вкладке." />
+	<label commandName="RelationshipsBrowserLabel" devLabel="Relationships" translation="Отношения" />
+	<label commandName="ReloadAndOODxRefsMessage" devLabel="New version of this design is available and it has out of date external references. 
+To update, use Get Latest in the Design workspace." translation="Доступна новая версия этого дизайна, которая имеет устаревшие внешние ссылки. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="ReloadAndOODxRefsMessage_ccy" devLabel="New change to this design is available and it has out of date external references. 
+To update, use Get Latest in the Design workspace." translation="Доступны новые изменения в этом проекте, и они имеют устаревшие внешние ссылки. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="ReloadAndOODxRefsMessage_oal" devLabel="New version to this design is available and it has out of date external references. 
+To update, use Refresh in the Design workspace." translation="Доступна новая версия этого проекта, но она имеет устаревшие внешние ссылки. 
+Для обновления используйте «Обновить» в рабочей области «Дизайн»." />
+	<label commandName="ReloadAndOODxRefsMessage_oal_ccy" devLabel="New change to this design is available and it has out of date external references. 
+To update, use Refresh in the Design workspace." translation="Доступны новые изменения в этом проекте, и они имеют устаревшие внешние ссылки. 
+Для обновления используйте «Обновить» в рабочей области «Дизайн»." />
+	<label commandName="ReloadMessage" devLabel="New version of this design is available. 
+To update, use Get Latest in the Design workspace." translation="Доступна новая версия этого дизайна. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="ReloadMessage_ccy" devLabel="A new change to this design is available. 
+To update, use Get Latest in the Design workspace." translation="Доступно новое изменение в этом дизайне. 
+Для обновления используйте «Получить последнюю версию» в рабочей области «Дизайн»." />
+	<label commandName="ReturningChildXRef" devLabel="Nested unresolved components 
+Expand to view the status of unresolved components nested in this assembly." translation="Вложенные неразрешенные компоненты 
+Разверните, чтобы просмотреть состояние неразрешенных компонентов, вложенных в эту сборку." />
+	<label commandName="RigidGroupsBrowserLabel" devLabel="Rigid Groups" translation="Жесткие группы" />
+	<label commandName="RigidSubAssemblyAdditionalTooltip" devLabel="&lt;br&gt;&lt;br&gt;%1% is a Rigid Subassembly." translation="&lt;br&gt; &lt;br&gt; %1% — это жесткий узел." />
+	<label commandName="RigidSubAssemblyTooltip" devLabel="%1%&lt;br&gt;&lt;br&gt;%2% is a Rigid Subassembly." translation="%1% &lt;br&gt; &lt;br&gt; %2% — это жесткий узел." />
+	<label commandName="SelectSelectionGroupCmdTooltip" devLabel="Select" translation="Выбрать" />
+	<label commandName="SelectedConfigurationStr" devLabel="Insert" translation="Вставка" />
+	<label commandName="SheetBodyUnselectTooltip" devLabel="%1% is Unselectable.&lt;br&gt;&lt;br&gt;Right-click &gt; Selectable to enable selection." translation="%1% не подлежит выбору. &lt;br&gt; &lt;br&gt; Щелкните правой кнопкой мыши &gt; Возможность выбора, чтобы включить выбор." />
+	<label commandName="SheetMetalRuleStr" devLabel="Sheet Metal Rule" translation="Правило листового металла" />
+	<label commandName="SketchesBrowserLabel" devLabel="Sketches" translation="Эскизы" />
+	<label commandName="SolidBodyUnselectTooltip" devLabel="%1% is Unselectable.&lt;br&gt;&lt;br&gt;Right-click &gt; Selectable to enable selection." translation="%1% не подлежит выбору. &lt;br&gt; &lt;br&gt; Щелкните правой кнопкой мыши &gt; Возможность выбора, чтобы включить выбор." />
+	<label commandName="SuppressContactSetCmdTooltip" devLabel="Suppress contact set" translation="Подавить набор контактов" />
+	<label commandName="SurfaceBodyUnselectTooltip" devLabel="%1% is Unselectable.&lt;br&gt;&lt;br&gt;Right-click &gt; Selectable to enable selection." translation="%1% не подлежит выбору. &lt;br&gt; &lt;br&gt; Щелкните правой кнопкой мыши &gt; Возможность выбора, чтобы включить выбор." />
+	<label commandName="TangentRelationshipsBrowserLabel" devLabel="Tangent Relationships" translation="Касательные отношения" />
+	<label commandName="UnlockJointDOFCmdTooltip" devLabel="Unlock Motion &lt;br&gt;&lt;br&gt;Unlock this degree of motion to move it." translation="Разблокировать движение &lt;br&gt; &lt;br&gt; Разблокируйте эту степень движения, чтобы переместить его." />
+	<label commandName="UnsavedDocumentLabel" devLabel="(Unsaved)" translation="(Не сохранено)" />
+	<label commandName="UnselectableFolderTooltip" devLabel="Bodies is Unselectable.&lt;br&gt;&lt;br&gt;Right-click &gt; Selectable to enable selection." translation="Тела не могут быть выбраны. &lt;br&gt; &lt;br&gt; Щелкните правой кнопкой мыши &gt; Возможность выбора, чтобы включить выбор." />
+	<label commandName="UnsuppressContactSetCmdTooltip" devLabel="Unsuppress contact set" translation="Отменить подавление набора контактов" />
+	<label commandName="UpdateSelectionGroupCmdTooltip" devLabel="Update" translation="Обновить" />
+	<label commandName="VersionOOSChildGuidingTooltip" devLabel="This component contains one or more &lt;br&gt;children that have new changes &lt;br&gt;available. Expand this component to &lt;br&gt;find them." translation="Этот компонент содержит один или несколько дочерних элементов &lt;br&gt;, в которых доступны новые изменения &lt;br&gt;. Разверните этот компонент до &lt;br&gt; и найдите их." />
+	<label commandName="VisibilityStr" devLabel="Visibility" translation="Видимость" />
+	<label commandName="XRefMissingTooltip" devLabel="Unresolved component.&lt;br&gt;%1%" translation="Неразрешенный компонент. &lt;br&gt; %1%" />
+	<label commandName="XRefUnresolvedTooltip" devLabel="Unresolved component.&lt;br&gt;%1%" translation="Неразрешенный компонент. &lt;br&gt; %1%" />
+</Resource>

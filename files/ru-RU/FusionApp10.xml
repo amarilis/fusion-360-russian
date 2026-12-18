@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="DiagnosticsGatherToolFailed" devLabel="Gathering of diagnostic logs failed" translation="Не удалось собрать журналы диагностики." />
+	<label commandName="SafeModeGatherTool" devLabel="Your %1% log files have been collected in 
+ %2%
+ %3%
+
+These log files help %1% Support diagnose product issues." translation="Ваши файлы журналов %1% собраны в 
+  %2% 
+  %3% 
+
+Эти файлы журналов помогают службе поддержки %1% диагностировать проблемы с продуктом." />
+	<label commandName="SafeModeGatherToolTitle" devLabel="Fusion Service Utility - Diagnostic Log Files" translation="Утилита Fusion Service — файлы журнала диагностики" />
+	<label commandName="lclzExpirationMessage" devLabel="Licensing for this product has expired." translation="Срок действия лицензии на этот продукт истек." />
+	<label commandName="lclzSafeModeClose" devLabel="Close Fusion Service Utility" translation="Закрыть сервисную утилиту Fusion" />
+	<label commandName="lclzSafeModeContact" devLabel="Contact Support" translation="Обратиться в службу поддержки" />
+	<label commandName="lclzSafeModeDesc" devLabel="Please choose an option below." translation="Пожалуйста, выберите вариант ниже." />
+	<label commandName="lclzSafeModeGather" devLabel="Gather System Info" translation="Сбор информации о системе" />
+	<label commandName="lclzSafeModeGatherCancelButton" devLabel="Stop" translation="Останавливаться" />
+	<label commandName="lclzSafeModeGatherCancelMessage" devLabel="Do you want to stop collection?" translation="Вы хотите остановить сбор?" />
+	<label commandName="lclzSafeModeGatherClose" devLabel="Return to Menu" translation="Вернуться в меню" />
+	<label commandName="lclzSafeModeGatherOpen" devLabel="Open File Location" translation="Открыть местоположение файла" />
+	<label commandName="lclzSafeModeGatherOpenLinux" devLabel="Open File Location" translation="Открыть местоположение файла" />
+	<label commandName="lclzSafeModeGatherShow" devLabel="Show in Finder" translation="Показать в Finder" />
+	<label commandName="lclzSafeModeGatherWait" devLabel="Gathering system info, please wait ..." translation="Сбор информации о системе, пожалуйста, подождите..." />
+	<label commandName="lclzSafeModeLaunch" devLabel="Launch Fusion" translation="Запустить Fusion" />
+	<label commandName="lclzSafeModeLearnMore" devLabel="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Fusion-360-Safe-Mode&quot;&gt;Learn more&lt;/a&gt;" translation="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Fusion-360-Safe-Mode&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeName" devLabel="Fusion Service Utility" translation="Сервисная утилита Fusion" />
+	<label commandName="lclzSafeModeNetwork" devLabel="Network Diagnostic Test" translation="Диагностический тест сети" />
+	<label commandName="lclzSafeModeNetworkClose" devLabel="Return to Menu" translation="Вернуться в меню" />
+	<label commandName="lclzSafeModeNetworkHeader" devLabel="Network Diagnostic Test" translation="Диагностический тест сети" />
+	<label commandName="lclzSafeModeNetworkLearnMore" devLabel="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Network-Diagnostic-Test-Command-from-Fusion-360-Safe-Mode&quot;&gt;Learn more&lt;/a&gt;" translation="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Network-Diagnostic-Test-Command-from-Fusion-360-Safe-Mode&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeNetworkName" devLabel="Fusion Service Utility - Network Diagnostic Test" translation="Утилита Fusion Service — диагностический тест сети" />
+	<label commandName="lclzSafeModeNetworkResultError" devLabel="Diagnostic testing has encountered potential network connectivity issues. Please make sure access to all ports and domains is available before next Fusion launch. &lt;a href=&quot;https://knowledge.autodesk.com/article/Fusion-360-cannot-access-the-services-through-proxy&quot;&gt;Learn more&lt;/a&gt;" translation="Диагностическое тестирование выявило потенциальные проблемы с сетевым подключением. Перед следующим запуском Fusion убедитесь, что доступ ко всем портам и доменам доступен.  &lt;a href=&quot;https://knowledge.autodesk.com/article/Fusion-360-cannot-access-the-services-through-proxy&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeNetworkResultSuccess" devLabel="There is no network connectivity issue." translation="Проблем с подключением к сети нет." />
+	<label commandName="lclzSafeModeNetworkStart" devLabel="Start" translation="Начало" />
+	<label commandName="lclzSafeModeNetworkStatusColumn" devLabel="Status" translation="Состояние" />
+	<label commandName="lclzSafeModeNetworkStatusDone" devLabel="Network diagnostic testing is done." translation="Диагностическое тестирование сети выполнено." />
+	<label commandName="lclzSafeModeNetworkStatusInProgress" devLabel="Network diagnostic testing is in progress." translation="Выполняется диагностическое тестирование сети." />
+	<label commandName="lclzSafeModeNetworkStatusInitial" devLabel="Please click &quot;Start&quot; to start network diagnostic testing." translation="Нажмите «Пуск», чтобы начать диагностическое тестирование сети." />
+	<label commandName="lclzSafeModeNetworkStop" devLabel="Stop" translation="Останавливаться" />
+	<label commandName="lclzSafeModeRepair" devLabel="Repair Fusion" translation="Ремонт Фьюжн" />
+	<label commandName="lclzSafeModeRepairLearnMore" devLabel="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Repair-Fusion-360-Command-from-Fusion-360-Safe-Mode&quot;&gt;Learn more&lt;/a&gt;" translation="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Repair-Fusion-360-Command-from-Fusion-360-Safe-Mode&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeRepairMessage" devLabel="Are you sure you want to repair Fusion?
+
+All cache data will be removed. Fusion service utility 
+will exit when repair starts. Please wait.
+" translation="Вы уверены, что хотите отремонтировать Fusion?
+
+Все данные кэша будут удалены. Сервисная утилита Fusion 
+выйдет, когда начнется ремонт. Пожалуйста, подождите." />
+	<label commandName="lclzSafeModeRepairMessage2" devLabel="We have detected another instance of Fusion running. It will be closed automatically if you proceed with the repair." translation="Мы обнаружили еще один запущенный экземпляр Fusion. Он закроется автоматически, если вы продолжите ремонт." />
+	<label commandName="lclzSafeModeReset" devLabel="Reset Fusion" translation="Сбросить Fusion" />
+	<label commandName="lclzSafeModeResetCancel" devLabel="Return to Menu" translation="Вернуться в меню" />
+	<label commandName="lclzSafeModeResetKeepUserCredential" devLabel="Keep user credential" translation="Сохраняйте учетные данные пользователя" />
+	<label commandName="lclzSafeModeResetKeepUserData" devLabel="Keep offline user data" translation="Храните данные офлайн-пользователей" />
+	<label commandName="lclzSafeModeResetLearnMore" devLabel="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Reset-Fusion-360-Command-from-Fusion-360-Safe-Mode&quot;&gt;Learn more&lt;/a&gt;" translation="&lt;a href=&quot;https://knowledge.autodesk.com/article/Overview-of-Reset-Fusion-360-Command-from-Fusion-360-Safe-Mode&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeResetMessage" devLabel="Are you sure you want to reset Fusion? 
+
+All cache data will be removed after reset." translation="Вы уверены, что хотите сбросить Fusion? 
+
+Все данные кэша будут удалены после сброса." />
+	<label commandName="lclzSafeModeResetOK" devLabel="Yes, Proceed" translation="Да, продолжить" />
+	<label commandName="lclzSafeModeTitle" devLabel="Service Utility Menu" translation="Меню сервисных утилит" />
+	<label commandName="lclzSafeModeUninstall" devLabel="Uninstall Fusion" translation="Удалить Fusion" />
+	<label commandName="lclzSafeModeUninstallLearnMore" devLabel="&lt;a href=&quot;https://knowledge.autodesk.com/article/How-to-do-a-clean-uninstall-of-Autodesk-Fusion-360&quot;&gt;Learn more&lt;/a&gt;" translation="&lt;a href=&quot;https://knowledge.autodesk.com/article/How-to-do-a-clean-uninstall-of-Autodesk-Fusion-360&quot;&gt; Узнать больше &lt;/a&gt;" />
+	<label commandName="lclzSafeModeUninstallMessage" devLabel="Are you sure you want to uninstall Fusion?
+
+All cache data will be removed. Fusion service 
+utility will exit when uninstall starts.
+" translation="Вы уверены, что хотите удалить Fusion?
+
+Все данные кэша будут удалены. Сервис Фьюжн 
+Утилита закроется, когда начнется удаление." />
+	<label commandName="lclzSafeModeUninstallerName" devLabel="Remove %1%" translation="Удалить %1%" />
+	<label commandName="lclzTutorialCatDesc1" devLabel="Learn different design techniques to create various parts of the lamp." translation="Изучите различные приемы дизайна для создания различных частей лампы." />
+	<label commandName="lclzTutorialCatDesc2" devLabel="Take the lamp design further by adding joints and realistic materials." translation="Улучшите дизайн лампы, добавив соединениеы и реалистичные материалы." />
+	<label commandName="lclzTutorialCatDesc3" devLabel="Make it real by using various manufacturing workflows to fabricate the lamp design." translation="Сделайте это реальным, используя различные производственные процессы для изготовления конструкции лампы." />
+	<label commandName="lclzTutorialCatDesc4" devLabel="Learn how to manage projects, collaborate with team members, and share designs with clients." translation="Узнайте, как управлять проектами, сотрудничать с членами команды и делиться проектами с клиентами." />
+	<label commandName="lclzTutorialCatFabricate" devLabel="FABRICATE" translation="ИЗГОТОВИТЬ" />
+	<label commandName="lclzTutorialCatForm" devLabel="FORM" translation="ФОРМА" />
+	<label commandName="lclzTutorialCatFunction" devLabel="FUNCTION" translation="ФУНКЦИЯ" />
+	<label commandName="lclzTutorialCatManage" devLabel="MANAGE" translation="УПРАВЛЯТЬ" />
+	<label commandName="lclzTutorialType3Axis" devLabel="3 AXIS MACHINE" translation="3-ОСЕВАЯ МАШИНА" />
+	<label commandName="lclzTutorialType3DPrint" devLabel="3D PRINT" translation="3D ПЕЧАТЬ" />
+	<label commandName="lclzTutorialTypeAnimate" devLabel="ANIMATE" translation="АНИМАТ" />
+	<label commandName="lclzTutorialTypeAssemble" devLabel="ASSEMBLE" translation="СОБЕРИТЬ" />
+	<label commandName="lclzTutorialTypeBasic" devLabel="PART DESIGN" translation="ДИЗАЙН ЧАСТИ" />
+	<label commandName="lclzTutorialTypeDesc1" devLabel="Design the foundation of your lamp with basic solid modeling tools." translation="Спроектируйте основу лампы с помощью основных инструментов твердотельного моделирования." />
+	<label commandName="lclzTutorialTypeDesc10" devLabel="Prep your design and 3D print with our easy-to-use 3D print utility." translation="Подготовьте свой дизайн и 3D-печать с помощью нашей простой в использовании утилиты 3D-печати." />
+	<label commandName="lclzTutorialTypeDesc11" devLabel="Create and save a sketch as DXF format to use for laser cutting." translation="Создайте и сохраните эскиз в формате DXF для использования при лазерной резке." />
+	<label commandName="lclzTutorialTypeDesc111" devLabel="Set up and simulate a CAM toolpath of a lamp base plate." translation="Настройте и смоделируйте траекторию CAM для опорной пластины лампы." />
+	<label commandName="lclzTutorialTypeDesc12" devLabel="Set up a more advanced 3 Axis toolpath and simulate how the lamp base will be machined." translation="Настройте более сложную 3-осевую траекторию инструмента и смоделируйте, как будет обрабатываться цоколь лампы." />
+	<label commandName="lclzTutorialTypeDesc13" devLabel="Invite collaborators to a new design and keep track of new versions." translation="Приглашайте соавторов к новому дизайну и следите за новыми версиями." />
+	<label commandName="lclzTutorialTypeDesc14" devLabel="Bring an external part into your design and archive the final assembly." translation="Добавьте внешнюю деталь в свой проект и заархивируйте окончательную сборку." />
+	<label commandName="lclzTutorialTypeDesc15" devLabel="Get a quick overview of how to get around Fusion and navigate around your design." translation="Получите краткий обзор того, как работать с Fusion и ориентироваться в своем дизайне." />
+	<label commandName="lclzTutorialTypeDesc16" devLabel="Create basic 3D geometry using 3 different modeling techniques." translation="Создайте базовую 3D-геометрию, используя 3 различных метода моделирования." />
+	<label commandName="lclzTutorialTypeDesc2" devLabel="Add a sophisticated lamp switch based on it's on-off position." translation="Добавьте сложный переключатель лампы в зависимости от ее положения «включено-выключено»." />
+	<label commandName="lclzTutorialTypeDesc3" devLabel="Use sketches to draw and model a power cord for the lamp model." translation="С помощью эскизов нарисуйте и смоделируйте шнур питания для модели лампы." />
+	<label commandName="lclzTutorialTypeDesc4" devLabel="Use various sculpt tools to create a stylized lamp shade." translation="Используйте различные инструменты для лепки, чтобы создать стилизованный абажур." />
+	<label commandName="lclzTutorialTypeDesc5" devLabel="Render the lamp and make it look real with built-in ray tracing technology." translation="Визуализируйте лампу и сделайте ее реальной с помощью встроенной технологии трассировки лучей." />
+	<label commandName="lclzTutorialTypeDesc6" devLabel="Add simple joints between components and assemble the final lamp design." translation="Добавьте простые соединения между компонентами и соберите окончательную конструкцию лампы." />
+	<label commandName="lclzTutorialTypeDesc7" devLabel="Animate an exploded view, assembly and disassembly process of the lamp." translation="Анимируйте разобранный вид, процесс сборки и разборки светильника." />
+	<label commandName="lclzTutorialTypeDesc8" devLabel="Determine how the design will deform under various structural loads and boundary conditions." translation="Определите, как конструкция будет деформироваться при различных нагрузках на конструкцию и граничных условиях." />
+	<label commandName="lclzTutorialTypeDesc9" devLabel="Examine how design behaves under various vibrational or modal frequencies" translation="Изучите, как конструкция ведет себя при различных вибрационных или модальных частотах." />
+	<label commandName="lclzTutorialTypeFreeform" devLabel="FREEFORM DESIGN" translation="СВОБОДНЫЙ ДИЗАЙН" />
+	<label commandName="lclzTutorialTypeLasercut" devLabel="LASER CUT" translation="ЛАЗЕРНАЯ РЕЗКА" />
+	<label commandName="lclzTutorialTypeMachine" devLabel="MACHINE" translation="МАШИНА" />
+	<label commandName="lclzTutorialTypeModelingBasics" devLabel="MODELING BASICS" translation="ОСНОВЫ МОДЕЛИРОВАНИЯ" />
+	<label commandName="lclzTutorialTypeRender" devLabel="RENDER" translation="ОКАЗЫВАТЬ" />
+	<label commandName="lclzTutorialTypeSave" devLabel="SAVE" translation="СОХРАНЯТЬ" />
+	<label commandName="lclzTutorialTypeSimmodal" devLabel="MODAL FREQUENCIES" translation="МОДАЛЬНЫЕ ЧАСТОТЫ" />
+	<label commandName="lclzTutorialTypeSketech" devLabel="SKETCH DESIGN" translation="ЭСКИЗНЫЙ ДИЗАЙН" />
+	<label commandName="lclzTutorialTypeStatic" devLabel="STATIC STRESS" translation="СТАТИЧЕСКОЕ НАПРЯЖЕНИЕ" />
+	<label commandName="lclzTutorialTypeTopDown" devLabel="TOP-DOWN DESIGN" translation="ДИЗАЙН СВЕРХУ ВНИЗ" />
+	<label commandName="lclzTutorialTypeUpload" devLabel="UPLOAD" translation="ЗАГРУЗИТЬ" />
+	<label commandName="lclzTutorialTypeWorkspace" devLabel="INTRO TO WORKSPACES" translation="ВВЕДЕНИЕ В РАБОЧИЕ ПРОСТРАНСТВА" />
+</Resource>

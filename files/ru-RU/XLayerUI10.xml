@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Resource>
+	<label commandName="RetryButton" devLabel="Retry" translation="Повторить" />
+	<label commandName="ScriptAuthorUnknown" devLabel="Unknown" translation="Неизвестно" />
+	<label commandName="ScriptFutureLoadWarning" devLabel="In the next major Fusion update, you will need to install a new version of the Add-In: '%1%' from '%2%' due to some internal changes being made to the Fusion API." translation="В следующем крупном обновлении Fusion вам потребуется установить новую версию надстройки: «%1%» из «%2%» из-за некоторых внутренних изменений, внесенных в API Fusion." />
+	<label commandName="ScriptFutureLoadWarningLearnMore" devLabel="Learn More" translation="Узнать больше" />
+	<label commandName="ScriptFutureLoadWarningTitle" devLabel="API Warning!" translation="API Внимание!" />
+	<label commandName="ScriptLoadError" devLabel="Due to some internal changes made to the Fusion API, the Add-In: '%1%' from '%2%' cannot be loaded. You need to install a new version of the Add-In that is compatible with this version of Fusion." translation="Из-за некоторых внутренних изменений, внесенных в Fusion API, надстройку: «%1%» из «%2%» невозможно загрузить. Вам необходимо установить новую версию надстройки, совместимую с этой версией Fusion." />
+	<label commandName="ScriptLoadErrorLearnMore" devLabel="Learn More" translation="Узнать больше" />
+	<label commandName="ScriptLoadErrorTitle" devLabel="API Error!" translation="Ошибка API!" />
+	<label commandName="TypeScriptExternalNavigationAllowAlways" devLabel="Always allow domain" translation="Всегда разрешать домен" />
+	<label commandName="TypeScriptExternalNavigationAllowOnce" devLabel="Allow once" translation="Разрешить один раз" />
+	<label commandName="TypeScriptExternalNavigationDeny" devLabel="Deny" translation="Отрицать" />
+	<label commandName="TypeScriptExternalNavigationMessage" devLabel="The script &quot;%1%&quot; requests to open this link in your system browser or external handler:&lt;br&gt;&lt;br&gt;&lt;b&gt;%2%&lt;/b&gt;&lt;br&gt;&lt;br&gt;Choose how to proceed." translation="Скрипт «%1%» запрашивает открытие этой ссылки в системном браузере или внешнем обработчике: &lt;br&gt; &lt;br&gt; &lt;b&gt; %2% &lt;/b&gt; &lt;br&gt; &lt;br&gt; Выберите, как действовать." />
+	<label commandName="TypeScriptExternalNavigationTitle" devLabel="Script external navigation" translation="Скрипт внешней навигации" />
+	<label commandName="TypeScriptFileAccessAllowAlwaysPathFmt" devLabel="Always allow %1%" translation="Всегда разрешать %1%" />
+	<label commandName="TypeScriptFileAccessAllowOncePathFmt" devLabel="Allow %1% once" translation="Разрешить %1% один раз" />
+	<label commandName="TypeScriptFileAccessDenyPathFmt" devLabel="Deny %1%" translation="Запретить %1%" />
+	<label commandName="TypeScriptFileAccessKindPhraseRead" devLabel="read" translation="читать" />
+	<label commandName="TypeScriptFileAccessKindPhraseWrite" devLabel="write" translation="писать" />
+	<label commandName="TypeScriptFileAccessMessage" devLabel="The script &quot;%1%&quot; requests &lt;b&gt;%3%&lt;/b&gt; access to this path:&lt;br&gt;&lt;br&gt;&lt;b&gt;%2%&lt;/b&gt;&lt;br&gt;&lt;br&gt;Choose how to proceed." translation="Сценарий «%1%» запрашивает у &lt;b&gt; %3% &lt;/b&gt; доступ к следующему пути: &lt;br&gt; &lt;br&gt; &lt;b&gt; %2% &lt;/b&gt; &lt;br&gt; &lt;br&gt; Выберите, как действовать." />
+	<label commandName="TypeScriptFileAccessTitle" devLabel="Script file access" translation="Доступ к файлу сценария" />
+	<label commandName="TypeScriptFileAccessUnknownScript" devLabel="Unknown script" translation="Неизвестный сценарий" />
+	<label commandName="TypeScriptHttpRequestAllowAlways" devLabel="Always allow" translation="Всегда разрешать" />
+	<label commandName="TypeScriptHttpRequestAllowOnce" devLabel="Allow once" translation="Разрешить один раз" />
+	<label commandName="TypeScriptHttpRequestDeny" devLabel="Deny" translation="Отрицать" />
+	<label commandName="TypeScriptHttpRequestMessage" devLabel="The script &quot;%1%&quot; requests network access to this domain:&lt;br&gt;&lt;br&gt;&lt;b&gt;%2%&lt;/b&gt;&lt;br&gt;&lt;br&gt;Choose how to proceed." translation="Скрипт «%1%» запрашивает сетевой доступ к этому домену: &lt;br&gt; &lt;br&gt; &lt;b&gt; %2% &lt;/b&gt; &lt;br&gt; &lt;br&gt; Выберите, как действовать." />
+	<label commandName="TypeScriptHttpRequestTitle" devLabel="Script network access" translation="Скрипт доступа к сети" />
+	<label commandName="TypeScriptTextCommandAllowAlways" devLabel="Always allow" translation="Всегда разрешать" />
+	<label commandName="TypeScriptTextCommandAllowOnce" devLabel="Allow once" translation="Разрешить один раз" />
+	<label commandName="TypeScriptTextCommandDeny" devLabel="Deny" translation="Отрицать" />
+	<label commandName="TypeScriptTextCommandMessage" devLabel="The script &quot;%1%&quot; requests to run this text command:&lt;br&gt;&lt;br&gt;&lt;b&gt;%2%&lt;/b&gt;&lt;br&gt;&lt;br&gt;Choose how to proceed." translation="Скрипт «%1%» запрашивает следующую текстовую команду: &lt;br&gt; &lt;br&gt; &lt;b&gt; %2% &lt;/b&gt; &lt;br&gt; &lt;br&gt; Выберите, как действовать." />
+	<label commandName="TypeScriptTextCommandTitle" devLabel="Script text command" translation="Текстовая команда сценария" />
+	<label commandName="WorkspaceSuffix" devLabel="Workspace" translation="Рабочая среда" />
+</Resource>
